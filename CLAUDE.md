@@ -51,7 +51,7 @@ Rodinná vstupenka musí pokrýt **aspoň 3 děti** (od 24. 11. 2026; místa 2 +
   Lehkost a humor („s velkou rodinou to někdy může být trochu náročné :)“), vždy laskavě.
 - Čísla jen občas jako zajímavost („Věděli jste, že…?“), max. jedno na post; zdroj `docs/research/vicedetne-rodiny-statistika.md`.
 - Ústřední výzva: „Zkuste všichni vyrazit někam na rodinné vstupné.“
-- Každý post s odkazem na web (FB: URL s `utm_source=facebook&utm_campaign=<téma>`, IG: adresa + „odkaz je i v biu“).
+- Každý post s odkazem na web (FB: URL s `utm_source=facebook&utm_campaign=<téma>`, IG: adresa + „odkaz je i v biu“). Výjimka: textové posty se zajímavostmi a skrytými triky k místům smí být bez odkazu.
 - Neshazovat menší rodiny ani bezdětné, nepolitické, bez osobních příběhů. Novinky na webu zapisovat do `marketing/log-inovaci.md`.
 
 ## Bezpečnost
