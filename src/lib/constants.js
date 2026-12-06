@@ -77,46 +77,43 @@ export const CATEGORY_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.value,
 // ── Úrovně míst (klíče jsou interní; v UI jen ikona + počet dětí, názvy úrovní nepoužíváme) ──
 // name = interní/kampaňový název (brand/brand.md), na webu se neukazuje.
 export const TIERS = {
-  gold: { key: 'gold', name: 'Všichni dovnitř', label: '2 + všechny děti', short: '∞', rank: 3 },
-  silver: { key: 'silver', name: 'Plná posádka', label: '2 + 5 dětí', short: '2 + 5', rank: 2 },
-  base: { key: 'base', name: 'Čtyřlístek', label: '2 + 4 děti', short: '2 + 4', rank: 1 },
-  three: { key: 'three', name: '2 + 3 děti', label: '2 + 3 děti', short: '2 + 3', rank: 0 },
+  gold: { key: 'gold', name: 'Všichni dovnitř', label: 'neomezeně dětí + 2 dospělí', short: 'vše', rank: 3 },
+  silver: { key: 'silver', name: 'Plná posádka', label: '5 dětí + 2 dospělí', short: '5', rank: 2 },
+  base: { key: 'base', name: 'Čtyřlístek', label: '4 děti + 2 dospělí', short: '4', rank: 1 },
+  three: { key: 'three', name: '3 děti + 2 dospělí', label: '3 děti + 2 dospělí', short: '3', rank: 0 },
 }
 
 // „Děti zdarma“: rodinná vstupenka se nekupuje, platí se jen dospělí
 export const kidsFree = (v) => v?.family_policy === 'unlimited' && v.price_family == null && v.price_child === 0
 
-// Text odznaku stejným zápisem jako filtr a ceníky: „2 + 4 děti“, „2 + všechny děti do 15 let“,
-// „2 + 3–4 děti“ (od 3 dětí). Kde se rodinná vstupenka nekupuje a děti mají vstup zdarma: „děti zdarma“.
+// Text odznaku, všude stejný zápis „počet dětí + dospělí“: „4 děti + 2 dospělí“,
+// „neomezeně dětí do 15 let + 2 dospělí“, „3–4 děti + 2 dospělí“ (od 3 dětí).
+// Kde se rodinná vstupenka nekupuje a děti mají vstup zdarma: „děti zdarma“.
 export function tierLabel(v) {
   const t = tierOf(v)
   if (!t) return null
-  const a = v.adults_in_family_ticket || 2
+  const a = pluralAdults(v.adults_in_family_ticket || 2)
   const age = v.kids_age_limit ? ` do ${v.kids_age_limit} let` : ''
   if (t.key === 'gold') {
     if (kidsFree(v)) return v.kids_age_limit ? `děti do ${v.kids_age_limit} let zdarma` : 'děti zdarma'
-    return v.min_children > 1 ? `${a} + všechny děti, od ${v.min_children}` : `${a} + všechny děti${age}`
+    return v.min_children > 1 ? `neomezeně dětí (od ${v.min_children}) + ${a}` : `neomezeně dětí${age} + ${a}`
   }
   const max = Number(v.max_children)
-  return v.min_children > 1 && v.min_children < max ? `${a} + ${v.min_children}–${pluralKids(max)}` : `${a} + ${pluralKids(max)}`
+  return v.min_children > 1 && v.min_children < max ? `${v.min_children}–${pluralKids(max)} + ${a}` : `${pluralKids(max)} + ${a}`
 }
 
-// Filtr „Rodinná vstupenka pro“ (?vstupenka=4|5|vsechny): jde o balíček, ne o počet dětí v autě.
-// Kumulativní: „2 + 5“ ukáže vstupenky aspoň pro 5 dětí včetně neomezených.
-// Výjimka: vstupenka 2 + 4 s doplatkem za další dítě se ukáže pod „2 + 5“ (cena i s doplatkem),
-// pod „2 + všechny děti“ ne.
-export const TICKET_FILTERS = [
-  { value: '3', label: '2 + 3', min: 3, kids: 3, chip: 'Vstupenka 2 + 3 a víc' },
-  { value: '4', label: '2 + 4', min: 4, kids: 4, chip: 'Vstupenka 2 + 4 a víc' },
-  { value: '5', label: '2 + 5', min: 5, kids: 5, chip: 'Vstupenka 2 + 5 a víc' },
-  { value: 'vsechny', label: '2 + všechny děti', min: Infinity, kids: null, chip: 'Vstupenka pro všechny děti' },
-]
-export const parseTicket = (s) => TICKET_FILTERS.find((t) => t.value === s) || null
+// Výběr „Kolik vás pojede?“ (?deti=N): počet dětí v rodině, ne typ vstupenky.
+// Ukáže místa, kde jedna rodinná vstupenka pokryje N dětí (kumulativně, včetně neomezených).
+// Poslední volba je „6 a víc“: pro 6+ dětí vychází prakticky jen neomezené vstupenky.
+// Výjimka: vstupenka pro 4 děti s doplatkem za další dítě se ukáže i pro 5 (cena i s doplatkem).
+export const KIDS_CHOICES = [3, 4, 5, 6]
+export const kidsChoiceOf = (n) => (n == null ? null : n >= 6 ? 6 : KIDS_CHOICES.includes(n) ? n : null)
+// Staré odkazy ?vstupenka=3|4|5|vsechny
+export const legacyTicketKids = (s) => ({ 3: 3, 4: 4, 5: 5, vsechny: 6 })[s] || null
 export function ticketCovers(v, t) {
   if (!t) return true
   if (v.family_policy === 'unlimited') return true
   if (v.max_children == null) return false
-  // Vstupenka 2 + 4, ke které jde dokoupit páté dítě (Zoo Praha, Kroměříž…), patří i pod „2 + 5“
   if (v.extra_child_price != null && Number(v.max_children) + 1 >= t.min) return true
   return Number(v.max_children) >= t.min
 }
@@ -233,12 +230,12 @@ export function sourceDate(s) {
   return m[2] ? `${Number(m[2])}/${m[1]}` : m[1]
 }
 
-// Popis rodinné vstupenky jednou větou: „2 dospělí + až 5 dětí“
+// Popis rodinné vstupenky jednou větou: „až 5 dětí + 2 dospělí“
 export function familyTicketSummary(v) {
   const a = v.adults_in_family_ticket || 2
-  const kids = v.family_policy === 'unlimited' ? 'všechny děti' : `až ${pluralKids(v.max_children)}`
+  const kids = v.family_policy === 'unlimited' ? 'neomezeně dětí' : `až ${pluralKids(v.max_children)}`
   const age = v.kids_age_limit ? ` do ${v.kids_age_limit} let` : ''
-  return `${pluralAdults(a)} + ${kids}${age}`
+  return `${kids}${age} + ${pluralAdults(a)}`
 }
 
 // ── Kalkulačka „Kolik zaplatíme my?“ ────────────────────────────────────────

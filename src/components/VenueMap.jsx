@@ -5,21 +5,17 @@ import { Link } from 'react-router-dom'
 import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
-import goldSvg from '../../brand/icons/tier-gold.svg?raw'
-import silverSvg from '../../brand/icons/tier-silver.svg?raw'
-import baseSvg from '../../brand/icons/tier-base.svg?raw'
-import threeSvg from '../../brand/icons/tier-three.svg?raw'
 import TierBadge from './TierBadge'
 import { TIERS, tierOf, tierLabel, formatPrice, familyQuote, pluralKids, QUOTE_KIDS, CATEGORY_LABEL } from '../lib/constants'
 import { useMonth } from '../lib/useMonth'
 
-const ICON_SVG = { gold: goldSvg, silver: silverSvg, base: baseSvg, three: threeSvg }
 const CZ_CENTER = [49.8, 15.5]
 
-// Špendlík jako HTML (divIcon): barva podle úrovně z brand tokenů, uvnitř ikona úrovně.
+// Špendlík jako HTML (divIcon): barva podle úrovně z brand tokenů, uvnitř počet dětí („4“, „vše“).
+// Postavičky se do špendlíku nevejdou, legenda pod mapou vypíše celé „4 děti + 2 dospělí“.
 const icons = Object.fromEntries(Object.keys(TIERS).map((k) => [k, L.divIcon({
   className: 'map-pin-wrap',
-  html: `<span class="map-pin map-pin--${k}">${ICON_SVG[k]}</span>`,
+  html: `<span class="map-pin map-pin--${k}"><b>${TIERS[k].short}</b></span>`,
   iconSize: [34, 34],
   iconAnchor: [17, 32],
   popupAnchor: [0, -28],
@@ -61,7 +57,7 @@ export default function VenueMap({ venues, kids = null }) {
                   <TierBadge venue={v} />
                   <p className="map-popup-name"><Link to={`/misto/${v.slug}/${kids ? `?deti=${kids}` : ''}`}>{v.name}</Link></p>
                   <p className="meta">{[CATEGORY_LABEL[v.category], v.city].filter(Boolean).join(' · ')}</p>
-                  {q.price != null && <p className="map-popup-price">2 dospělí + {pluralKids(q.kids)}: <strong>{q.price === 0 ? 'zdarma' : formatPrice(q.price)}</strong></p>}
+                  {q.price != null && <p className="map-popup-price">{pluralKids(q.kids)} + 2 dospělí: <strong>{q.price === 0 ? 'zdarma' : formatPrice(q.price)}</strong></p>}
                 </div>
               </Popup>
             </Marker>
@@ -72,7 +68,7 @@ export default function VenueMap({ venues, kids = null }) {
       <ul className="map-legend" aria-label="Legenda mapy">
         {Object.keys(TIERS).filter((k) => located.some((v) => v.tier === k)).map((k) => (
           <li key={k}>
-            <span className={`map-pin map-pin--${k} map-pin--sm`} aria-hidden="true" dangerouslySetInnerHTML={{ __html: ICON_SVG[k] }} />
+            <span className={`map-pin map-pin--${k} map-pin--sm`} aria-hidden="true"><b>{TIERS[k].short}</b></span>
             {TIERS[k].label}
           </li>
         ))}

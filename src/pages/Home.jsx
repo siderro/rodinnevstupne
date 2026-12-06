@@ -1,14 +1,15 @@
-import { lazy, Suspense, useMemo } from 'react'
+import { lazy, Suspense, useEffect, useMemo } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { getVenues, getVenueBySlug } from '../lib/venues'
 import { getLatestRelease } from '../lib/novinky'
-import { KRAJE, CATEGORIES, CATEGORY_LABEL, TICKET_FILTERS, parseTicket, ticketCovers, pluralKids, isClosed, krajFull, krajLocative, formatDate } from '../lib/constants'
+import { KRAJE, CATEGORIES, CATEGORY_LABEL, KIDS_CHOICES, legacyTicketKids, parseKids, ticketCovers, pluralKids, isClosed, krajFull, krajLocative, formatDate } from '../lib/constants'
 import { homeMeta, krajPath, byTierThenName } from '../lib/seo'
 import { useHead } from '../lib/useHead'
 import { useMonth } from '../lib/useMonth'
 import VenueCard from '../components/VenueCard'
 import NearbyKraje, { nearbyFor } from '../components/NearbyKraje'
 import ViewToggle from '../components/ViewToggle'
+import FamilyPicker from '../components/FamilyPicker'
 import { trackOnce, trackDebounced } from '../lib/track'
 
 // Leaflet se stáhne až po přepnutí na mapu (samostatný chunk)
@@ -20,11 +21,20 @@ export default function Home() {
   const { data: venues, demo } = getVenues()
   const [params, setParams] = useSearchParams()
 
-  // Všechny filtry žijí v URL: /?kraj=Vysočina&kat=zoo,hrad&vstupenka=5&q=…
+  // Všechny filtry žijí v URL: /?deti=5&kraj=Vysočina&kat=zoo,hrad&q=…
   const kraj = params.get('kraj') || ''
   const kats = (params.get('kat') || '').split(',').filter(Boolean)
-  const ticket = parseTicket(params.get('vstupenka'))
-  const deti = ticket?.kids || null // pro výpočet ceny na kartách
+  // Počet dětí: filtr i výpočet ceny na kartách. Staré odkazy ?vstupenka=… převedeme.
+  const legacy = params.get('vstupenka')
+  const deti = parseKids(params.get('deti')) || legacyTicketKids(legacy)
+  const ticket = deti ? { min: deti } : null
+  useEffect(() => {
+    if (legacy == null) return
+    const next = new URLSearchParams(params)
+    next.delete('vstupenka')
+    if (deti && !next.get('deti')) next.set('deti', deti)
+    setParams(next, { replace: true })
+  }, [legacy])
   const q = params.get('q') || ''
   const view = params.get('zobrazeni') === 'mapa' ? 'mapa' : 'seznam'
   useHead(homeMeta())
@@ -60,7 +70,7 @@ export default function Home() {
   // Shoda se všemi filtry kromě vynechaného (pro počty na čipech a tlačítka v prázdném stavu)
   const matches = (v, skip = null) => (skip === 'kraj' || !kraj || v.kraj === kraj)
     && (skip === 'kat' || !kats.length || kats.includes(v.category))
-    && (skip === 'vstupenka' || ticketCovers(v, ticket))
+    && (skip === 'deti' || ticketCovers(v, ticket))
     && (skip === 'q' || !nq || hay(v).includes(nq))
   const countWithout = (skip) => venues.filter((v) => matches(v, skip)).length
 
@@ -69,9 +79,19 @@ export default function Home() {
   const filtered = useMemo(() => {
     const last = (v) => (v.tier === 'three' ? 2 : 0) + (isClosed(v, month) ? 1 : 0)
     return venues.filter((v) => matches(v)).sort((a, b) => last(a) - last(b))
-  }, [venues, kraj, kats.join(','), ticket, nq, month])
+  }, [venues, kraj, kats.join(','), deti, nq, month])
+  const kidsCounts = useMemo(() => Object.fromEntries(KIDS_CHOICES.map((n) => [n,
+    venues.filter((v) => matches(v, 'deti') && ticketCovers(v, { min: n })).length])), [venues, kraj, kats.join(','), nq])
+  const pickKids = (n) => {
+    update({ deti: n || '' })
+    if (n) trackOnce(`deti-${n}`)
+  }
+  const toResults = (e) => {
+    e.preventDefault()
+    document.getElementById('vysledky')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
   const katCounts = useMemo(() => Object.fromEntries(CATEGORIES.map((c) => [c.value,
-    venues.filter((v) => v.category === c.value && matches(v, 'kat')).length])), [venues, kraj, ticket, nq])
+    venues.filter((v) => v.category === c.value && matches(v, 'kat')).length])), [venues, kraj, deti, nq])
   // Typy, které v katalogu zatím nemají žádné místo, nenabízíme
   const shownCats = CATEGORIES.filter((c) => kats.includes(c.value) || venues.some((v) => v.category === c.value))
   // Hledané slovo, které je vlastně kraj („jihomoravsky“) → nabídneme filtr kraje
@@ -80,21 +100,21 @@ export default function Home() {
   const applied = [
     kraj && { key: 'kraj', label: `Kraj: ${kraj}`, clear: () => update({ kraj: '' }) },
     ...kats.map((k) => ({ key: `kat-${k}`, label: CATEGORY_LABEL[k] || k, clear: () => toggleKat(k) })),
-    ticket && { key: 'vstupenka', label: ticket.chip, clear: () => update({ vstupenka: '' }) },
+    deti && { key: 'deti', label: `${pluralKids(deti)} + 2 dospělí`, clear: () => update({ deti: '' }) },
     q && { key: 'q', label: `„${q}“`, clear: () => update({ q: '' }) },
   ].filter(Boolean)
 
   const countLabel = (n) => (n === 1 ? '1 místo' : n >= 2 && n <= 4 ? `${n} místa` : `${n} míst`)
-  // „12 míst v Praze pro 5 dětí“
+  // „12 míst v Praze pro 5 dětí + 2 dospělé“
   const countLine = (n) => [countLabel(n), kraj ? krajLocative(kraj) : 'po celé ČR',
-    ticket && (ticket.kids ? `se vstupenkou 2 + ${ticket.kids} a víc` : 'se vstupenkou pro všechny děti')].filter(Boolean).join(' ')
+    deti && `pro ${pluralKids(deti)} + 2 dospělé`].filter(Boolean).join(' ')
   // Tlačítka, která z prázdného výsledku vedou k nenulovému (nanejvýš 3, podle počtu)
   // Sousední kraje: při 0 výsledcích otevřeně, při 1–3 (bez hledání) sbaleně. Typ místa se neuvolňuje.
   const nearby = useMemo(() => {
     if (!kraj || filtered.length > 3 || (filtered.length > 0 && q)) return null
     const n = nearbyFor(kraj, venues, (v) => (!kats.length || kats.includes(v.category)) && ticketCovers(v, ticket))
     return n.total ? n : null
-  }, [venues, kraj, kats.join(','), ticket, nq, filtered.length])
+  }, [venues, kraj, kats.join(','), deti, nq, filtered.length])
   const krajLink = (k) => {
     const next = new URLSearchParams(params)
     next.set('kraj', k)
@@ -104,25 +124,36 @@ export default function Home() {
   const relax = [
     kraj && { label: 'Celá ČR', n: countWithout('kraj'), patch: { kraj: '' } },
     kats.length > 0 && { label: kraj ? `Všechny typy ${krajLocative(kraj)}` : 'Všechny typy míst', n: countWithout('kat'), patch: { kat: [] } },
-    ticket && { label: 'Jakákoli rodinná vstupenka', n: countWithout('vstupenka'), patch: { vstupenka: '' } },
+    deti && { label: 'Bez ohledu na počet dětí', n: countWithout('deti'), patch: { deti: '' } },
     q && { label: 'Zrušit hledání', n: countWithout('q'), patch: { q: '' } },
   ].filter((r) => r && r.n > 0).sort((a, b) => b.n - a.n).slice(0, 3)
 
   return (
     <>
       <section className="hero hero--home">
-        <div className="hero-text">
+        <div className="hero-top">
           <h1>Kam na výlet, když je dětí spousta</h1>
-          <p className="hero-sub">Rodinné vstupné aspoň pro 3 děti, s ověřenou cenou.</p>
-          <p className="lead">
-            Místa po celé ČR. U každého uvádíme cenu pro celou rodinu, odkud ji máme a kdy jsme
-            ji ověřili.
-          </p>
+          {/* Kresba jako od dítěte: mapa ČR s výlety a rodina se sedmi dětmi (brand/illustration/gen-hero.py).
+              Vykresluje se maskou v barvě textu, takže sedí i v tmavém režimu. Čistě dekorativní, na mobilu skrytá. */}
+          <div className="hero-art" aria-hidden="true"
+            style={{ '--hero-art': `url(${import.meta.env.BASE_URL}hero-cr.svg)` }} />
         </div>
-        {/* Kresba jako od dítěte: mapa ČR s výlety a rodina se sedmi dětmi (brand/illustration/gen-hero.py).
-            Vykresluje se maskou v barvě textu, takže sedí i v tmavém režimu. Čistě dekorativní. */}
-        <div className="hero-art" aria-hidden="true"
-          style={{ '--hero-art': `url(${import.meta.env.BASE_URL}hero-cr.svg)` }} />
+
+        {/* Hlavní volba: kolik vás pojede a kam. Hledání a typ místa jsou níž jako upřesnění. */}
+        <div className="hero-panel">
+          <p className="hero-claim">Rodinné vstupné aspoň pro 3 děti, s ověřenou cenou.</p>
+          <h2 className="hero-q" id="lbl-deti">Kolik vás pojede?</h2>
+          <FamilyPicker value={deti} counts={kidsCounts} onChange={pickKids} />
+          <div className="hero-where">
+            <label className="hero-q" htmlFor="kraj-select">Kam jedete?</label>
+            <select id="kraj-select" value={kraj} onChange={(e) => update({ kraj: e.target.value })}>
+              <option value="">Celá ČR</option>
+              {KRAJE.map((k) => <option key={k} value={k}>{krajFull(k)}</option>)}
+            </select>
+            <a className="hero-cta" href="#vysledky" onClick={toResults}>Ukázat {countLabel(filtered.length)}</a>
+          </div>
+          <p className="hero-note">Ceny počítáme pro vaši rodinu. U každé uvádíme zdroj a datum ověření.</p>
+        </div>
       </section>
 
       {demo && (
@@ -132,35 +163,12 @@ export default function Home() {
         </div>
       )}
 
-      <section className="filters" aria-label="Filtry">
-        <div className="filters-row">
-          <label className="field field--search">
-            <span className="sr-only">Hledat</span>
-            <input type="search" placeholder="Hledat podle názvu nebo města" value={q}
-              onChange={(e) => update({ q: e.target.value })} />
-          </label>
-          <label className="field">
-            <span className="sr-only">Kraj</span>
-            <select value={kraj} onChange={(e) => update({ kraj: e.target.value })}>
-              <option value="">Všechny kraje</option>
-              {KRAJE.map((k) => <option key={k} value={k}>{k}</option>)}
-            </select>
-          </label>
-        </div>
-
-        <div className="filters-group">
-          <span className="filters-label" id="lbl-vstupenka">Rodinná vstupenka pro</span>
-          <div className="segmented" role="radiogroup" aria-labelledby="lbl-vstupenka">
-            {TICKET_FILTERS.map((t) => (
-              <button key={t.value} type="button" role="radio" aria-checked={ticket === t}
-                aria-label={t.kids ? `2 dospělé a aspoň ${pluralKids(t.kids)}` : '2 dospělé a všechny děti'}
-                className={ticket === t ? 'is-on' : ''} onClick={() => update({ vstupenka: ticket === t ? '' : t.value })}>
-                {t.label}
-              </button>
-            ))}
-          </div>
-          <p className="filters-hint">Jedna vstupenka pro celou rodinu. Místa, kde se platí za každé dítě zvlášť, v katalogu nejsou.</p>
-        </div>
+      <section className="filters" aria-label="Upřesnit výběr">
+        <label className="field field--search">
+          <span className="sr-only">Hledat</span>
+          <input type="search" placeholder="Hledat podle názvu nebo města" value={q}
+            onChange={(e) => update({ q: e.target.value })} />
+        </label>
 
         <div className="filters-group">
           <span className="filters-label" id="lbl-kat">Typ místa</span>
@@ -191,7 +199,7 @@ export default function Home() {
           )}
         </div>
       )}
-      <div className="results-head">
+      <div className="results-head" id="vysledky">
         <p className="count" aria-live="polite">{countLine(filtered.length)}</p>
         <ViewToggle value={view} onChange={(v) => update({ zobrazeni: v === 'mapa' ? 'mapa' : '' })} />
       </div>

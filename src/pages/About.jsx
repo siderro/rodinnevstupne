@@ -29,8 +29,8 @@ export default function About() {
         údaj ověřili. Údaje starší než rok označujeme „Ověřte před návštěvou“.
       </p>
       <ul className="tier-legend">
-        <li><strong>2 + 3 děti</strong>, <strong>2 + 4 děti</strong> nebo <strong>2 + 5 dětí</strong>: rodinná vstupenka pro 2 dospělé a nejvýš tolik dětí.</li>
-        <li><strong>2 + všechny děti</strong>: rodinná vstupenka platí pro všechny vaše děti, případně do uvedeného věku.</li>
+        <li><strong>3 děti + 2 dospělí</strong>, <strong>4 děti + 2 dospělí</strong> nebo <strong>5 dětí + 2 dospělí</strong>: rodinná vstupenka pro nejvýš tolik dětí a 2 dospělé.</li>
+        <li><strong>neomezeně dětí + 2 dospělí</strong>: rodinná vstupenka platí pro všechny vaše děti, případně do uvedeného věku.</li>
         <li><strong>děti zdarma</strong>: rodinnou vstupenku nekupujete, děti mají vstup zdarma a platí jen dospělí.</li>
       </ul>
       <p>Za zařazení ani za lepší pořadí se neplatí. Kritérium je pro všechna místa stejné.</p>

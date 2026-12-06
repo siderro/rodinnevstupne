@@ -1,6 +1,6 @@
 # Značka Rodinné vstupné
 
-*Verze 1.1, 13. 11. 2026 (nové claimy). Podklad pro vývoj, copywriting a sociální sítě. Vychází z `docs/strategy.md` a `docs/research/design.md`.*
+*Verze 1.2, 6. 12. 2026 (aspoň 3 děti, zápis „4 děti + 2 dospělí“, postavičky). Verze 1.1, 13. 11. 2026 (nové claimy). Podklad pro vývoj, copywriting a sociální sítě. Vychází z `docs/strategy.md` a `docs/research/design.md`.*
 
 ## 1. Základ
 
@@ -20,12 +20,10 @@
 | **Kam na výlet, když je dětí spousta.** (hlavní) | Hlavička a úvod webu, `<title>`, OG náhled, patička, README, dokumenty značky, e-maily organizacím a médiím | Říká, k čemu web slouží a pro koho je. Funguje i bez kontextu, třeba ve výsledcích vyhledávání. |
 | **Dětí spousta, vstupenka jedna.** (kampaňový) | Sociální sítě (příspěvky, karusely, druhý řádek biografie na IG a FB), letáky, plakáty, reklama | Krátký a zapamatovatelný, nese slib jedné vstupenky. Potřebuje vedle sebe logo nebo název, proto ho nedáváme do titulku webu. |
 
-- Hlavní claim sám o vstupném nemluví. Na webu proto pod ním vždy stojí podtitulek s přínosem:
-  „Rodinné vstupné aspoň pro 4 děti, s ověřenou cenou. Máte tři? Platí i pro vás.“
-- **Tři děti (od 18. 11. 2026):** kde mluvíme o kritériu (web, posty, bio, e-maily), dodáme, že katalog
-  platí i pro rodiny se 3 dětmi, např. „Máte tři děti? Všechno tady platí i pro vás.“ Kritérium katalogu
-  zůstává 4+; místa jen pro 2 + 3 ukládáme interně (`scripts/candidates/tri-deti-*.json`).
-  O případném rozšíření rozhodneme v polovině prosince 2026 podle čísel.
+- Hlavní claim sám o vstupném nemluví. Na webu proto hned pod ním stojí sdělení s přínosem:
+  „Rodinné vstupné aspoň pro 3 děti, s ověřenou cenou.“ Na úvodu je to nadpis panelu s výběrem
+  „Kolik vás pojede?“ (dlaždice 3 / 4 / 5 / 6 a víc dětí s postavičkami) a „Kam jedete?“ (kraj).
+- **Tři děti (od 24. 11. 2026):** kritérium katalogu je aspoň 3 děti (místa 3 + 2 jsou na webu, řazená na konec).
 - Oba claimy na jedné ploše nekombinujeme hned pod sebou, slovo „spousta“ by se opakovalo. Výjimka je bio, kde je kampaňový claim na druhém řádku pod věcným popisem.
 - Claim píšeme vždy s tečkou na konci, v nadpisu webu (`<h1>`) a v titulku stránky bez tečky.
 
@@ -56,27 +54,32 @@ později, nenápadně a nikdy mezi výsledky.
 
 ## 4. Úrovně míst
 
-Do katalogu patří místo, kde rodinná vstupenka pokryje **aspoň 4 děti**. Odznak úrovně je vždy
-**ikona + horní mez počtu dětí** („až 4 děti“). Počet je informace, kvůli které lidé přišli. Odznak popisuje vstupenku, ne rodinu.
+Do katalogu patří místo, kde rodinná vstupenka pokryje **aspoň 3 děti**. Odznak úrovně je vždy
+**postavičky + vstupenka zápisem „počet dětí + dospělí“** („4 děti + 2 dospělí“). Tenhle zápis (nejdřív děti, pak dospělí)
+používáme důsledně všude: odznaky, výběr na úvodu, cenové řádky, počty výsledků, stránky krajů, posty. Zápis „2 + 4“ už nepoužíváme.
 
-| Klíč v kódu | Odznak | Kompaktně (pin, legenda) | Ikona | Kdy | Barvy (tokeny) |
+| Klíč v kódu | Odznak | Kompaktně (pin mapy) | Ikona | Kdy | Barvy (tokeny) |
 |---|---|---|---|---|---|
-| `gold` | **neomezeně dětí**, s věkem **neomezeně dětí do 15 let** | ∞ | ∞ (`brand/icons/tier-gold.svg`) | `family_policy = unlimited` s rodinnou cenou | `--tier-gold-fg` / `--tier-gold-bg` |
-| `gold` | **děti zdarma**, s věkem **děti do 15 let zdarma** | zdarma | ∞ | rodinná vstupenka se nekupuje, platí jen dospělí (`price_child` = 0) | `--tier-gold-fg` / `--tier-gold-bg` |
-| `silver` | **až 5 dětí** (při vyšším stropu podle `max_children`, např. „až 6 dětí“) | až 5 | 5 teček (`brand/icons/tier-silver.svg`) | `max_children` ≥ 5 | `--tier-silver-fg` / `--tier-silver-bg` |
-| `base` | **až 4 děti** | až 4 | 4 tečky (`brand/icons/tier-base.svg`) | `max_children` = 4 | `--tier-base-fg` / `--tier-base-bg` |
-| `three` (od 6. 12. 2026) | **až 3 děti** | až 3 | 3 tečky (`brand/icons/tier-three.svg`) | `max_children` = 3 | `--tier-three-fg` / `--tier-three-bg` |
+| `gold` | **neomezeně dětí + 2 dospělí**, s věkem **neomezeně dětí do 15 let + 2 dospělí** | vše | 3 děti, tři tečky a 2 dospělí (`brand/icons/tier-gold.svg`) | `family_policy = unlimited` s rodinnou cenou | `--tier-gold-fg` / `--tier-gold-bg` |
+| `gold` | **děti zdarma**, s věkem **děti do 15 let zdarma** | vše | dtto | rodinná vstupenka se nekupuje, platí jen dospělí (`price_child` = 0) | `--tier-gold-fg` / `--tier-gold-bg` |
+| `silver` | **5 dětí + 2 dospělí** (při vyšším stropu podle `max_children`, např. „6 dětí + 2 dospělí“) | 5 | 5 dětí a 2 dospělí (`brand/icons/tier-silver.svg`) | `max_children` ≥ 5 | `--tier-silver-fg` / `--tier-silver-bg` |
+| `base` | **4 děti + 2 dospělí** | 4 | 4 děti a 2 dospělí (`brand/icons/tier-base.svg`) | `max_children` = 4 | `--tier-base-fg` / `--tier-base-bg` |
+| `three` | **3 děti + 2 dospělí** | 3 | 3 děti a 2 dospělí (`brand/icons/tier-three.svg`) | `max_children` = 3 | `--tier-three-fg` / `--tier-three-bg` |
+
+Postavičky mají stejný tvar jako v logu (hlavička + „pilulka“, děti menší, dospělí vyšší). Kreslí je `src/lib/figures.js`,
+ikony v `brand/icons/` z nich generuje `node scripts/gen-tier-icons.mjs`. Na dlaždicích úvodu je jedno dítě korálové jako v logu.
 
 - **Názvy úrovní na webu ani v příspěvcích nepoužíváme.** Dřívější názvy „Čtyřlístek“, „Plná posádka“ a „Všichni dovnitř“
   zůstávají jen jako interní a kampaňové. „Čtyřlístek“ lidé četli jako komiks, proto ho nepoužíváme vůbec.
   „Všichni dovnitř“ smí přežít jako slogan kampaně a na externím odznaku pro provozovatele, nikdy jako název úrovně v UI.
-  Pro 3 děti žádný nový název nevzniká, odznak je „až 3 děti“.
-- **„až“** říká horní mez: rodina se 6 dětmi nepojede k pokladně, kde vstupenka platí pro 5. Zápis „5+ dětí“ nepoužíváme, je věcně špatně.
-- Když vstupenka platí až od určitého počtu dětí: **„2–4 děti“**, u neomezené **„neomezeně, od 2 dětí“**.
-- U neomezené úrovně vždy uvádíme věkovou hranici, pokud ji ceník má („neomezeně dětí do 15 let“, „děti do 18 let zdarma“).
+  Pro 3 děti žádný nový název nevzniká, odznak je „3 děti + 2 dospělí“.
+- Počet v odznaku je horní mez vstupenky: rodina se 6 dětmi nepojede k pokladně, kde vstupenka platí pro 5. Zápis „5+ dětí“ nepoužíváme, je věcně špatně.
+  V souvislé větě smí stát „až“: „rodinná vstupenka pro až 5 dětí + 2 dospělé“.
+- Když vstupenka platí až od určitého počtu dětí: **„2–4 děti + 2 dospělí“**, u neomezené **„neomezeně dětí (od 2) + 2 dospělí“**.
+- U neomezené úrovně vždy uvádíme věkovou hranici, pokud ji ceník má („neomezeně dětí do 15 let + 2 dospělí“, „děti do 18 let zdarma“).
 - **Podmíněná úroveň** (platí jen s kartou, např. Rodinným pasem): čárkovaný obrys místo plné plochy (`.tier--conditional`)
   a podmínka v textu odznaku: „s Rodinným pasem“.
-- Dospělé do odznaku nepíšeme (skoro všude jsou 2). Tvar „2 dospělí + až 4 děti“ patří do souhrnu vstupenky a cenového řádku.
+- Dospělé píšeme vždy, i když jsou skoro všude 2. Když vstupenka platí pro jednoho dospělého: „3 děti + 1 dospělý“.
 - V textu nepoužíváme „zlatá / stříbrná“. To jsou jen interní klíče.
 
 ## 5. Tón hlasu
@@ -146,7 +149,7 @@ Pravidla:
 | `brand/favicon.svg` (+ `public/favicon.svg`) | Favicon, zjednodušená značka (vstupenka a tři hlavičky), čitelná i v 16 px. |
 | `brand/og-image.svg` (+ `public/og-image.svg`) | Náhled při sdílení 1200 × 630. |
 | `brand/og-image.png` | Totéž v PNG. Facebook, X i WhatsApp SVG v `og:image` nezobrazí, do metatagu patří PNG. |
-| `brand/icons/tier-*.svg` | Ikony úrovní, barva přes `currentColor`. |
+| `brand/icons/tier-*.svg` | Ikony úrovní (postavičky dětí a dospělých), barva přes `currentColor`. Generuje `scripts/gen-tier-icons.mjs` ze `src/lib/figures.js`. |
 
 **Význam značky:** vstupenka s výřezy po stranách, na ní celá rodina: dva dospělí a tři děti, prostřední korálově.
 Říká „jedna vstupenka pro všechny“ a „dětí je spousta“ bez jediného slova.

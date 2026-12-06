@@ -41,6 +41,7 @@ Rodinná vstupenka musí pokrýt **aspoň 3 děti** (od 24. 11. 2026; místa 2 +
   („ověřili jsme“); nemoralizovat, žádný slevový marketing ani vyskakovací okna.
 - Každé místo: ověřená cena pro celou rodinu + zdroj (`source_url`) + datum ověření (`verified_at`).
 - Kraje: 14 krajů ČR jako primární filtr (seznam v `PRD.md`).
+- Vstupenku píšeme všude stejně, nejdřív děti: „4 děti + 2 dospělí“, „neomezeně dětí + 2 dospělí“ (ne „2 + 4“). Úvod = výběr „Kolik vás pojede?“ (`?deti=N`).
 - Design: jednoduchý, veselý, ale ne dětský; přehledný, mobile-first.
 - Žádné osobní příběhy ani osobní e-maily v obsahu webu.
 

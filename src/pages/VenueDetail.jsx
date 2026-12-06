@@ -72,7 +72,7 @@ export default function VenueDetail() {
         <div className="answer">
           <p className="answer-line">
             {q.price != null
-              ? <>2 dospělí + {pluralKids(q.kids)} {q.price === 0 ? 'mají vstup' : 'zaplatí'} <strong className="answer-price">{priceOrFree(q.price)}</strong>
+              ? <>{pluralKids(q.kids)} + 2 dospělí {q.price === 0 ? 'mají vstup' : 'zaplatí'} <strong className="answer-price">{priceOrFree(q.price)}</strong>
                 {q.offseason && <span className="meta"> (mimo sezónu)</span>}
                 {q.extraKids > 0 && <span className="meta"> (s doplatkem za {q.extraKids === 1 ? 'dítě' : 'děti'} navíc)</span>}</>
               : <>Rodinné vstupné {familyTicketSummary(venue)}. Cenu najdete na webu místa.</>}
