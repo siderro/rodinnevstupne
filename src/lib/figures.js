@@ -1,6 +1,7 @@
 // Postavičky rodiny stejným tvarem jako v logu: hlavička + „pilulka“, nejdřív děti, pak dospělí
 // (jako zápis „4 děti + 2 dospělí“). Vrací SVG jako text, barva přes currentColor.
-// Používá odznak úrovně (TierBadge), výběr počtu dětí v hero a generátor brand/icons (scripts/gen-tier-icons.mjs).
+// Web postavičky od 8. 12. 2026 nepoužívá (odznak je typografický, TierBadge). Zůstávají jen pro logo
+// a generátor brand/icons (scripts/gen-tier-icons.mjs).
 // more = za dětmi tři tečky (vstupenka pro všechny děti), accent = jedno dítě korálově (jako v logu).
 
 const H = 20

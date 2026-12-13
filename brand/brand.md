@@ -1,6 +1,6 @@
 # Značka Rodinné vstupné
 
-*Verze 1.2, 6. 12. 2026 (aspoň 3 děti, zápis „4 děti + 2 dospělí“, postavičky). Verze 1.1, 13. 11. 2026 (nové claimy). Podklad pro vývoj, copywriting a sociální sítě. Vychází z `docs/strategy.md` a `docs/research/design.md`.*
+*Verze 1.3, 8. 12. 2026 (odznak jako typografický zámek bez postaviček). Verze 1.2, 6. 12. 2026 (aspoň 3 děti, zápis „4 děti + 2 dospělí“, postavičky). Verze 1.1, 13. 11. 2026 (nové claimy). Podklad pro vývoj, copywriting a sociální sítě. Vychází z `docs/strategy.md` a `docs/research/design.md`.*
 
 ## 1. Základ
 
@@ -54,20 +54,22 @@ později, nenápadně a nikdy mezi výsledky.
 
 ## 4. Úrovně míst
 
-Do katalogu patří místo, kde rodinná vstupenka pokryje **aspoň 3 děti**. Odznak úrovně je vždy
-**postavičky + vstupenka zápisem „počet dětí + dospělí“** („4 děti + 2 dospělí“). Tenhle zápis (nejdřív děti, pak dospělí)
+Do katalogu patří místo, kde rodinná vstupenka pokryje **aspoň 3 děti**. Odznak úrovně je od 8. 12. 2026
+**typografický zámek bez ikony**: velké číslo dětí (Bricolage Grotesque, 800) a vedle dvouřádkově „děti“ / „+ 2 dospělí“
+(druhý řádek tlumeně). Neomezeně = „∞“. Čte se jako zápis „počet dětí + dospělí“ („4 děti + 2 dospělí“). Tenhle zápis (nejdřív děti, pak dospělí)
 používáme důsledně všude: odznaky, výběr na úvodu, cenové řádky, počty výsledků, stránky krajů, posty. Zápis „2 + 4“ už nepoužíváme.
 
-| Klíč v kódu | Odznak | Kompaktně (pin mapy) | Ikona | Kdy | Barvy (tokeny) |
+| Klíč v kódu | Odznak (celý zápis) | Kompaktně (pin mapy, číslo v zámku) | Dřívější ikona (jen brand/icons) | Kdy | Barvy (tokeny) |
 |---|---|---|---|---|---|
-| `gold` | **neomezeně dětí + 2 dospělí**, s věkem **neomezeně dětí do 15 let + 2 dospělí** | vše | 3 děti, tři tečky a 2 dospělí (`brand/icons/tier-gold.svg`) | `family_policy = unlimited` s rodinnou cenou | `--tier-gold-fg` / `--tier-gold-bg` |
-| `gold` | **děti zdarma**, s věkem **děti do 15 let zdarma** | vše | dtto | rodinná vstupenka se nekupuje, platí jen dospělí (`price_child` = 0) | `--tier-gold-fg` / `--tier-gold-bg` |
+| `gold` | **neomezeně dětí + 2 dospělí**, s věkem **neomezeně dětí do 15 let + 2 dospělí** | ∞ | 3 děti, tři tečky a 2 dospělí (`brand/icons/tier-gold.svg`) | `family_policy = unlimited` s rodinnou cenou | `--tier-gold-fg` / `--tier-gold-bg` |
+| `gold` | **děti zdarma**, s věkem **děti do 15 let zdarma** (zámek „∞ dětí / zdarma“) | ∞ | dtto | rodinná vstupenka se nekupuje, platí jen dospělí (`price_child` = 0) | `--tier-gold-fg` / `--tier-gold-bg` |
 | `silver` | **5 dětí + 2 dospělí** (při vyšším stropu podle `max_children`, např. „6 dětí + 2 dospělí“) | 5 | 5 dětí a 2 dospělí (`brand/icons/tier-silver.svg`) | `max_children` ≥ 5 | `--tier-silver-fg` / `--tier-silver-bg` |
 | `base` | **4 děti + 2 dospělí** | 4 | 4 děti a 2 dospělí (`brand/icons/tier-base.svg`) | `max_children` = 4 | `--tier-base-fg` / `--tier-base-bg` |
 | `three` | **3 děti + 2 dospělí** | 3 | 3 děti a 2 dospělí (`brand/icons/tier-three.svg`) | `max_children` = 3 | `--tier-three-fg` / `--tier-three-bg` |
 
-Postavičky mají stejný tvar jako v logu (hlavička + „pilulka“, děti menší, dospělí vyšší). Kreslí je `src/lib/figures.js`,
-ikony v `brand/icons/` z nich generuje `node scripts/gen-tier-icons.mjs`. Na dlaždicích úvodu je jedno dítě korálové jako v logu.
+Zámek kreslí `src/components/TierBadge.jsx` (části z `tierParts` v `src/lib/constants.js`), stejně vypadají dlaždice
+„Kolik vás pojede?“ (velké „3 / 4 / 5 / 6+“). Postavičky (`src/lib/figures.js`, `brand/icons/`) na webu nepoužíváme,
+zůstávají jen v logu; ikony se zdály nečitelné a „AI“ (tři kola mockupů v `mockups/ikony-deti*.html`).
 
 - **Názvy úrovní na webu ani v příspěvcích nepoužíváme.** Dřívější názvy „Čtyřlístek“, „Plná posádka“ a „Všichni dovnitř“
   zůstávají jen jako interní a kampaňové. „Čtyřlístek“ lidé četli jako komiks, proto ho nepoužíváme vůbec.

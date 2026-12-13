@@ -35,6 +35,8 @@ jobs:
           # Supabase je volitelný (jen pro /admin); bez něj web čte statická data ze src/data/venues.json.
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+          # Mapy.com API klíč (veřejný, omezený na doménu): dohledá přesnou kartu tipu „Kam ještě zajít“
+          VITE_MAPY_API_KEY: ${{ vars.VITE_MAPY_API_KEY }}
       - name: Push do gitu Blueboardu (větev production)
         env:
           SSH_KEY: ${{ secrets.BLUEBOARD_SSH_KEY }}

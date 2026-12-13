@@ -7,6 +7,8 @@ import KrajPage from './pages/KrajPage'
 import About from './pages/About'
 import Tip from './pages/Tip'
 import Novinky from './pages/Novinky'
+import Stays from './pages/Stays'
+import StayDetail from './pages/StayDetail'
 import NotFound from './pages/NotFound'
 
 // Admin (a s ním Supabase klient) jen jako samostatný chunk – veřejné stránky ho nestahují.
@@ -22,6 +24,8 @@ export default function App() {
         <Route path="/o-projektu" element={<About />} />
         <Route path="/tip" element={<Tip />} />
         <Route path="/novinky" element={<Novinky />} />
+        <Route path="/ubytovani" element={<Stays />} />
+        <Route path="/ubytovani/:slug" element={<StayDetail />} />
         <Route path="/admin" element={<Suspense fallback={<p role="status">Načítáme…</p>}><Admin /></Suspense>} />
         <Route path="*" element={<NotFound />} />
       </Route>

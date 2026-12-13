@@ -1,0 +1,5012 @@
+{
+ "w27909619": {
+  "name": "MacNevenův palác",
+  "skip": true,
+  "reason": "obytný palác, není přístupný"
+ },
+ "w30621924": {
+  "name": "Pöttingovský palác",
+  "skip": true,
+  "reason": "městská budova, nic k návštěvě"
+ },
+ "r73767": {
+  "name": "Buquoyský palác",
+  "skip": true,
+  "reason": "sídlo velvyslanectví, nepřístupné"
+ },
+ "w94482862": {
+  "name": "věž Biskupského dvora",
+  "skip": true,
+  "reason": "součást zástavby, bez informací"
+ },
+ "r73771": {
+  "name": "Malý Buquoyský palác",
+  "skip": true,
+  "reason": "palác, nepřístupný"
+ },
+ "w424622796": {
+  "name": "Malovanka",
+  "skip": true,
+  "reason": "ruina usedlosti, název nesedí s Wikidaty (Panenská)"
+ },
+ "w42743057": {
+  "name": "palác Hložků ze Žampachu",
+  "skip": true,
+  "reason": "palác, úřední budova"
+ },
+ "r295842": {
+  "name": "dům pážat pánů z Martinic",
+  "skip": true,
+  "reason": "dům, nepřístupný"
+ },
+ "n1185977755": {
+  "name": "Libušina lázeň",
+  "text": "Gotická stavba na vyšehradské skále nad Vltavou, ke které se váže pověst o kněžně Libuši."
+ },
+ "r8001448": {
+  "name": "Vyšehrad",
+  "text": "Pevnost na skále nad Vltavou s parky, rotundou sv. Martina, hřbitovem se Slavínem a pověstmi o počátcích Čech."
+ },
+ "n4250463627": {
+  "name": "Zabitý kopec",
+  "text": "Vrch na severním okraji Prahy, kde v letech 1973–1994 stála základna protivzdušné raketové obrany."
+ },
+ "w1273174420": {
+  "name": "zámek Vinoř",
+  "rename": "Zámek Vinoř",
+  "text": null
+ },
+ "n2982612542": {
+  "name": "Linda",
+  "rename": "Linda v poli u Satalic",
+  "text": "Památný topol bílý, který roste osamoceně v poli u Satalic, a je po něm pojmenovaná i ulice K Lindě."
+ },
+ "r86200": {
+  "name": "palác Kinských",
+  "skip": true,
+  "reason": "palác, nepřístupný"
+ },
+ "r140575": {
+  "name": "Toskánský palác",
+  "skip": true,
+  "reason": "palác, nepřístupný"
+ },
+ "r2432483": {
+  "name": "Bretfeldovský palác",
+  "skip": true,
+  "reason": "obytný palác"
+ },
+ "r90109": {
+  "name": "Pálffyovský palác",
+  "skip": true,
+  "reason": "palác, nic k návštěvě pro rodinu"
+ },
+ "r75838": {
+  "name": "Thunovský palác",
+  "skip": true,
+  "reason": "sídlo Poslanecké sněmovny"
+ },
+ "r15067921": {
+  "name": "palác Křižík",
+  "skip": true,
+  "reason": "administrativní budova"
+ },
+ "r38198": {
+  "name": "Deymův palác",
+  "skip": true,
+  "reason": "palác, nepřístupný"
+ },
+ "n4019426342": {
+  "name": "Roztylská vyhlídka",
+  "text": "Vyhlídka směrem k Pražskému hradu, Petřínu a Pankráci."
+ },
+ "r11208724": {
+  "name": "naučná stezka Záběhlice",
+  "rename": "Naučná stezka Záběhlice",
+  "text": null
+ },
+ "n2278082989": {
+  "name": "Hraniční dub",
+  "rename": "Hraniční dub v Kunraticích",
+  "text": "Památný dub letní na severním okraji Kunratického lesa, kousek od metra Chodov."
+ },
+ "r295830": {
+  "name": "Arcibiskupský palác",
+  "skip": true,
+  "reason": "rezidence arcibiskupa, nepřístupná"
+ },
+ "r2432481": {
+  "name": "palác Pánů z Hradce",
+  "skip": true,
+  "reason": "dům, nepřístupný"
+ },
+ "r5012257": {
+  "name": "palác Hrobčických",
+  "skip": true,
+  "reason": "budova, nepřístupná"
+ },
+ "r71484": {
+  "name": "Palác Pachtů z Rájova",
+  "skip": true,
+  "reason": "obytný palác"
+ },
+ "w421744461": {
+  "name": "Kučerův palác",
+  "skip": true,
+  "reason": "úřední budova"
+ },
+ "r142232": {
+  "name": "Trčkovský palác",
+  "skip": true,
+  "reason": "měšťanský dům"
+ },
+ "w49804825": {
+  "name": "Cibulka",
+  "rename": "Rozhledna Cibulka",
+  "text": "Nejstarší pražská rozhledna z počátku 19. století v umělé zřícenině; po 76 schodech je výhled na Motol, Řepy a Strahov."
+ },
+ "w49771931": {
+  "name": "Skalka",
+  "skip": true,
+  "reason": "ruina usedlosti, bez informací pro rodinu"
+ },
+ "w1241185824": {
+  "name": "zámek Jinonice",
+  "skip": true,
+  "reason": "bývalý velkostatek, není přístupný k prohlídce"
+ },
+ "n3727517719": {
+  "name": "Vidoule",
+  "text": "Stolová hora v Jinonicích, jejíž svahy jsou přírodní památkou a útočištěm drobných živočichů."
+ },
+ "n8119614623": {
+  "name": "Rozhledna Sofie",
+  "text": "Příhradová rozhledna z roku 2020, na vyhlídku vede 37 schodů."
+ },
+ "r6032597": {
+  "name": "naučná stezka Modřanskou roklí",
+  "rename": "Naučná stezka Modřanskou roklí",
+  "text": "Naučná stezka, která vede přírodou Modřanské rokle."
+ },
+ "w281317528": {
+  "name": "Nový hrad",
+  "rename": "Nový hrad u Kunratic",
+  "text": "Zřícenina královského gotického hradu z počátku 15. století na ostrožně v Kunratickém lese nad potokem."
+ },
+ "n2263062517": {
+  "name": "Homolka 295 m n m",
+  "rename": "Vyhlídka Homolka",
+  "text": null
+ },
+ "r2167825": {
+  "name": "palác Hrádek",
+  "rename": "Hrádek (České muzeum stříbra)",
+  "text": "Původně gotická tvrz nad údolím Vrchlice, dnes s expozicí Českého muzea stříbra."
+ },
+ "w332276418": {
+  "name": "zvonice jezuitské koleje v Kutné Hoře",
+  "skip": true,
+  "reason": "věž budovy jezuitské koleje, není samostatný cíl"
+ },
+ "n14356621471": {
+  "name": "Wagenknechtův mlýn",
+  "skip": true,
+  "reason": "bývalý mlýn bez informací, nejspíš soukromý"
+ },
+ "n14334787197": {
+  "name": "Vyhlídka Josefa Rudolfa",
+  "text": null
+ },
+ "r4274121": {
+  "name": "Naučná stezka Údolím Vrchlice",
+  "text": "Zhruba 2,5 km dlouhá naučná stezka údolím říčky Vrchlice u Kutné Hory."
+ },
+ "n13752294295": {
+  "name": "Lípa u Nejsvětější Trojice",
+  "text": "Památná lípa vysoká 16 metrů s obvodem kmene skoro 5 metrů u kostela Nejsvětější Trojice."
+ },
+ "w101891484": {
+  "name": "Starý zámek Hořovice",
+  "text": "Starší z dvou hořovických zámků stojí na stráni nad Červeným potokem, asi 300 m od nového zámku."
+ },
+ "w101891271": {
+  "name": "Nový zámek Hořovice",
+  "text": "Raně barokní zámek se zámeckým parkem, kde šest generací sídlili Vrbnové a později hesenský kurfiřt."
+ },
+ "n6770473416": {
+  "name": "Dvořákova lípa",
+  "text": "Památná lípa v Hořovicích."
+ },
+ "w332096762": {
+  "name": "Velká zvonice při kostele svatého Bartoloměje",
+  "rename": "Velká zvonice v Rakovníku",
+  "text": "Zvonice z roku 1526, která spolu s kostelem sv. Bartoloměje uzavírá rakovnické Husovo náměstí."
+ },
+ "r4683811": {
+  "name": "Naučná stezka Městský okruh",
+  "rename": "Naučná stezka Městský okruh (Rakovník)",
+  "text": null
+ },
+ "n1470637366": {
+  "name": "Vinařická hora",
+  "text": "Vyhaslá třetihorní sopka s opuštěnými lomy, kde jsou vidět vrstvy čediče, popela a ztuhlé lávy."
+ },
+ "r6947692": {
+  "name": "Zámek Smečno",
+  "text": "Gotický hrad přestavěný na renesanční zámek; veřejnosti je přístupný zámecký park."
+ },
+ "n10825054973": {
+  "name": "Buštěhradská halda",
+  "text": "Mohutná umělá stolová hora ze strusky kladenských hutí, viditelná zdaleka v krajině."
+ },
+ "n2262738882": {
+  "name": "Lidická hrušeň",
+  "text": "Jediný ovocný strom, který přežil vypálení Lidic v roce 1942; roste u hlavní cesty Památníku Lidice."
+ },
+ "w315289604": {
+  "name": "Dětské hřiště",
+  "text": null
+ },
+ "n2021065697": {
+  "name": "Park pod Vlašským dvorem",
+  "rename": "Hřiště v parku pod Vlašským dvorem",
+  "text": null
+ },
+ "n14356621458": {
+  "name": "Vrbový mlýn",
+  "skip": true,
+  "reason": "bývalý mlýn bez informací, nejspíš soukromý"
+ },
+ "n1999075699": {
+  "name": "Motýlí vrch, Ferdinandka",
+  "rename": "Vyhlídka Motýlí vrch (Ferdinandka)",
+  "text": null
+ },
+ "n2053270694": {
+  "name": "Fialův Mlýn",
+  "skip": true,
+  "reason": "bývalý mlýn bez informací, nejspíš soukromý"
+ },
+ "r11670756": {
+  "name": "Naučná stezka Padák",
+  "text": null
+ },
+ "n14155977202": {
+  "name": "Tvrz Vřesek",
+  "text": null
+ },
+ "w200801715": {
+  "name": "Michalovice",
+  "rename": "Hrad Michalovice",
+  "text": "Zřícenina hradu ze 13. století nad Jizerou; její věž Putna drží rekord jako nejšikmější stavba světa."
+ },
+ "n6020449727": {
+  "name": "Památník osvoboditelům",
+  "skip": true,
+  "reason": "pomník bez dalších údajů, nic k vidění pro výlet"
+ },
+ "n7395145951": {
+  "name": "Památný strom",
+  "rename": "Dub letní v Kunratické bažantnici",
+  "text": "Památný dub letní v Kunratické bažantnici, chráněný jako přírodní památka."
+ },
+ "n3475173927": {
+  "name": "Rozhledna",
+  "rename": "Rozhledna v botanické zahradě v Troji",
+  "text": "Desetimetrová kovová rozhledna v botanické zahradě v Troji s výhledem do okolí."
+ },
+ "r10064456": {
+  "name": "Naučná stezka Čimický háj",
+  "text": "Naučná stezka lesem Čimického háje, kousek od aquacentra."
+ },
+ "n1179210728": {
+  "name": "Vyhlídka Havránka",
+  "text": null
+ },
+ "r2672220": {
+  "name": "naučná stezka Okolí Botanické zahrady",
+  "text": "Naučná stezka po zajímavých místech v nejbližším okolí botanické zahrady v Troji."
+ },
+ "n9410424116": {
+  "name": "strom Olgy Havlové",
+  "text": "Dub cer vysazený v roce 2018 na počest Olgy Havlové."
+ },
+ "n5010970673": {
+  "name": "Rozhledna",
+  "rename": "Rozhledna Čestmíra Sušky",
+  "text": "Desetimetrová plastika ve tvaru rozhledny od sochaře Čestmíra Sušky na dvoře kasáren v Karlíně."
+ },
+ "n4039234202": {
+  "name": "středověký hradební můstek",
+  "rename": "Středověký můstek v metru Můstek",
+  "text": "Zbytky středověkého mostu, které uvidíte přímo ve vestibulu stanice metra Můstek."
+ },
+ "w391354925": {
+  "name": "Radniční věž",
+  "rename": "Věž Staroměstské radnice",
+  "text": "Věž Staroměstské radnice s vyhlídkou na Staroměstské náměstí a střechy Starého Města."
+ },
+ "r66554": {
+  "name": "Harrachovský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "w31773706": {
+  "name": "Kaunický palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "n11762212169": {
+  "name": "Exilvorstand der deutschen Sozialdemokratie 1933 bis 1938",
+  "skip": true,
+  "reason": "historické sídlo strany, ne vyhlídka ani cíl výletu"
+ },
+ "w839278891": {
+  "name": "Malostranská mostecká věž",
+  "text": "Dvojice věží spojených branou u vstupu z Karlova mostu na Malou Stranu, s vyhlídkou na most a okolí."
+ },
+ "w30286844": {
+  "name": "Zlomkovský mlýn",
+  "skip": true,
+  "reason": "bývalý mlýn, dnes obytný dům"
+ },
+ "n4894375576": {
+  "name": "Huťský mlýn",
+  "skip": true,
+  "reason": "bez jakýchkoli údajů, nejasné co k vidění"
+ },
+ "w457945333": {
+  "name": "zřícenina Baba",
+  "text": "Romantická zřícenina bývalého viničního lisu nad Vltavou, u které je i vyhlídka do údolí."
+ },
+ "w60744094": {
+  "name": "zřícenina hřbitovní kaple",
+  "skip": true,
+  "reason": "bez názvu a údajů"
+ },
+ "n3198557326": {
+  "name": "Baba",
+  "skip": true,
+  "reason": "duplicita se zříceninou Baba"
+ },
+ "w30286751": {
+  "name": "Chotkovský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "w30790259": {
+  "name": "Turbovský palác",
+  "skip": true,
+  "reason": "sídlo velvyslanectví, nepřístupné"
+ },
+ "w61697892": {
+  "name": "zámek Práče",
+  "skip": true,
+  "reason": "budova bez prohlídek"
+ },
+ "w1123016346": {
+  "name": "Záběhlický zámek",
+  "text": "Zámek v Záběhlicích v údolí potoka Botič."
+ },
+ "r6717477": {
+  "name": "naučná stezka Historií Hostivaře",
+  "text": "Naučná stezka, která provede historií Hostivaře."
+ },
+ "r5678387": {
+  "name": "naučná stezka Povodím Botiče",
+  "text": "Naučná stezka podél potoka Botič z Hostivaře do Pitkovic."
+ },
+ "n3198557322": {
+  "name": "vyhlídka Alexeje Navalného",
+  "skip": true,
+  "reason": "neoficiální, politicky zabarvený název"
+ },
+ "n6911362376": {
+  "name": "Rudolfova štola",
+  "text": "Vstup do podzemní štoly z doby Rudolfa II., která přiváděla vodu z Vltavy do Stromovky."
+ },
+ "r12797904": {
+  "name": "naučná stezka Po první pražské elektrické dráze",
+  "text": "Naučná stezka po stopách první pražské elektrické dráhy."
+ },
+ "r74524": {
+  "name": "Trauttmannsdorfský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "n3406793339": {
+  "name": "zbytky zdiva románského mostu",
+  "rename": "Zbytky románského mostu na Vyšehradě",
+  "text": "Pozůstatky mostu z 11. století, který na Vyšehradě spojoval královský palác s bazilikou sv. Petra a Pavla."
+ },
+ "w7649966": {
+  "name": "palác Žofín",
+  "text": "Novorenesanční palác z roku 1885 na Slovanském ostrově uprostřed Vltavy."
+ },
+ "w36943185": {
+  "name": "Faustův dům",
+  "text": "Palác na Karlově náměstí, ke kterému se váže pověst o doktoru Faustovi."
+ },
+ "n288743366": {
+  "name": "Masarykova vyhlídka",
+  "text": "Vyhlídková plošina nad Horním Jelením příkopem u Pražského hradu."
+ },
+ "n1750757007": {
+  "name": "Medvědárium",
+  "text": "Bývalý medvědí výběh u Pražského hradu; medvědy sem kdysi dostal prezident Masaryk od legionářů z Ruska."
+ },
+ "r3367881": {
+  "name": "Lobkovický palác",
+  "text": "Palác v areálu Pražského hradu se sbírkami rodu Lobkowiczů."
+ },
+ "w31959179": {
+  "name": "Malý Fürstenberský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "w27124436": {
+  "name": "Seebergovský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "r2851001": {
+  "name": "Menhartovský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "r4460726": {
+  "name": "palác Hrzánů z Harasova",
+  "skip": true,
+  "reason": "obytný dům, bez prohlídek"
+ },
+ "r7098181": {
+  "name": "Millesimovský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "n285435050": {
+  "name": "Ládví",
+  "text": "Zalesněný vrch Ládví (359 m) v Ďáblickém háji."
+ },
+ "r2824509": {
+  "name": "naučná stezka Městská část Praha 9 Vysočany – Prosek – Střížkov",
+  "rename": "Naučná stezka Vysočany – Prosek – Střížkov",
+  "text": "Naučná stezka po zajímavostech Vysočan, Proseku a Střížkova."
+ },
+ "r6484446": {
+  "name": "naučná stezka Prahy 14",
+  "text": "Okruh naučné stezky po zajímavých místech Prahy 14."
+ },
+ "n5666025419": {
+  "name": "Doubravka XIV.",
+  "rename": "Rozhledna Doubravka",
+  "text": "Dřevěná rozhledna od architekta Martina Rajniše z roku 2018, vysoká 23,5 m, nahoru vede 98 schodů."
+ },
+ "w199563024": {
+  "name": "Dolnopočernický mlýn",
+  "skip": true,
+  "reason": "bývalý mlýn, dnes obchod"
+ },
+ "w202633047": {
+  "name": "Zámek Čertousy",
+  "skip": true,
+  "reason": "obytná budova, bez prohlídek"
+ },
+ "r2318358": {
+  "name": "Clam-Gallasův palác",
+  "text": "Barokní palác z roku 1718 od Johanna Bernharda Fischera z Erlachu, u vchodů se sochami obrů."
+ },
+ "w1333781930": {
+  "name": "Rozhledna Šiška",
+  "text": "Ocelová rozhledna v Břevnově z roku 2020, vysoká 11,5 m, volně přístupná."
+ },
+ "n5599124628": {
+  "name": "Šárecké hradiště",
+  "text": "Místo středověkého hradiště v Šárce."
+ },
+ "w552539594": {
+  "name": "Míčovna",
+  "skip": true,
+  "reason": "zbytek budovy bez údajů"
+ },
+ "w111808985": {
+  "name": "Větrník",
+  "rename": "Větrný mlýn Větrník",
+  "text": "Budova bývalého větrného mlýna v Břevnově, dnes kulturní památka."
+ },
+ "n731238009": {
+  "name": "Na Kalvárii",
+  "rename": "Krucifix na skále v Motole",
+  "text": "Kříž na skále nad Motolem s vyhlídkou do okolí."
+ },
+ "w27098411": {
+  "name": "zámek Veleslavín",
+  "skip": true,
+  "reason": "budova bez prohlídek"
+ },
+ "r127987": {
+  "name": "palác Kinských",
+  "text": "Rokokový palác na Staroměstském náměstí od Kiliána Ignáce Dientzenhofera a Anselma Luraga."
+ },
+ "w29169153": {
+  "name": "Sterneggovský palác",
+  "skip": true,
+  "reason": "obytný dům, bez prohlídek"
+ },
+ "r73235": {
+  "name": "Kaiserštejnský palác",
+  "skip": true,
+  "reason": "obytný dům, bez prohlídek"
+ },
+ "w277931491": {
+  "name": "Petrská věž",
+  "rename": "Petrská zvonice",
+  "text": "Dvacetimetrová samostatná zvonice kostela svatého Petra na Poříčí na Novém Městě."
+ },
+ "r5012259": {
+  "name": "Wimmerův palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "w27853501": {
+  "name": "Schirdingovský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "w27805822": {
+  "name": "Ditrichštejnský palác",
+  "skip": true,
+  "reason": "palác bez prohlídek, pro rodinu nic k vidění"
+ },
+ "r2317398": {
+  "name": "Zámek Kosmonosy",
+  "text": "Zámek založený v 16. století Krajíři z Krajku, dnešní podobu s empírovým křídlem dostal v 19. století."
+ },
+ "n12118961198": {
+  "name": "Lípa republiky",
+  "skip": true,
+  "reason": "pamětní lípa, pro rodinu nic k vidění"
+ },
+ "n783206744": {
+  "name": "Kožová hora",
+  "rename": "Rozhledna Kožová hora",
+  "text": "Rozhledna vysoká 35 metrů na Kožové hoře u Kladna."
+ },
+ "n9892331462": {
+  "name": "Vyhlídka u lomu Čertovy schody",
+  "text": "Vyhlídka do lomu Čertovy schody kousek od Koněpruských jeskyní."
+ },
+ "n1383623338": {
+  "name": "Jelínkův most",
+  "text": null
+ },
+ "n2652153436": {
+  "name": "Aksamitova brána",
+  "text": null
+ },
+ "n14041127526": {
+  "name": "Havlíčkův Mlýn",
+  "text": null
+ },
+ "r6151080": {
+  "name": "naučná stezka Koukolova Hora – Kotýz",
+  "text": "Naučná stezka se zelenou značkou mezi vrchy Koukolova hora a Kotýz v Českém krasu."
+ },
+ "w671828746": {
+  "name": "Magistrát města Mladá Boleslav",
+  "skip": true,
+  "reason": "budova úřadu"
+ },
+ "w77392993": {
+  "name": "hrad Mladá Boleslav",
+  "rename": "Mladoboleslavský hrad",
+  "text": "Gotický hrad přestavěný na renesanční zámek, stojí na ostrožně nad soutokem Klenice a Jizery."
+ },
+ "n1409029566": {
+  "name": "Radniční věž",
+  "text": "Věž staré radnice v centru Mladé Boleslavi s vyhlídkou na město."
+ },
+ "w192673919": {
+  "name": "Neuberk",
+  "rename": "Zámek Neuberk",
+  "text": null
+ },
+ "n13918359688": {
+  "name": "lípa republiky",
+  "skip": true,
+  "reason": "pamětní lípa, pro rodinu nic k vidění"
+ },
+ "n13868648606": {
+  "name": "Ptačí pozorovatelna",
+  "text": "Dřevěná pozorovatelna vysoká 5 metrů, odkud můžete s dětmi pozorovat ptáky."
+ },
+ "n808767031": {
+  "name": "Kožlí",
+  "rename": "Zřícenina hradu Kožlí",
+  "text": "Zřícenina hradu na ostrohu nad soutokem Tisemského a Janovického potoka."
+ },
+ "r282741": {
+  "name": "zámek Konopiště",
+  "rename": "Zámek Konopiště",
+  "text": "Romantický zámek, poslední sídlo arcivévody Františka Ferdinanda d’Este a jeho manželky Žofie Chotkové."
+ },
+ "n4943910440": {
+  "name": "Červený Újezd",
+  "skip": true,
+  "reason": "100 m od místa, nejspíš stejný areál jako Muzeum Arcade hry"
+ },
+ "n11179238415": {
+  "name": "Boží Hrob",
+  "text": "Umělá jeskyně Boží hrob, volně přístupná."
+ },
+ "w108496229": {
+  "name": "Rozhledna Městská Hora",
+  "text": "Rozhledna z roku 1936 nad Berounem, hned vedle je medvědárium a park s dětskými hřišti."
+ },
+ "n3918328163": {
+  "name": "Městská hora",
+  "skip": true,
+  "reason": "duplicita s rozhlednou Městská hora"
+ },
+ "n4583241955": {
+  "name": "Kamínek",
+  "text": "Kopec, který vznikl v roce 2009 z nepotřebné zeminy ze stavby pražského okruhu."
+ },
+ "n5860414898": {
+  "name": "Výhled od Lechova kamene na město Kouřim",
+  "text": "Vyhlídka od Lechova kamene na město Kouřim."
+ },
+ "w208611137": {
+  "name": "zámek Molitorov",
+  "rename": "Zámek Molitorov",
+  "text": "Zámek ze 17. století, upravený na začátku 20. století podle návrhu Dušana Jurkoviče."
+ },
+ "w208611136": {
+  "name": "zámeček Diblíkov",
+  "skip": true,
+  "reason": "duplicita se zámkem Molitorov (stejná Wikidata)"
+ },
+ "n5274099881": {
+  "name": "Liběhrad",
+  "rename": "Zřícenina hradu Liběhrad",
+  "text": "Zbytky hradu na vysoké skále nad Vltavou u Libčic, dochovaly se kousky zdiva, příkopy a valy."
+ },
+ "n7747545737": {
+  "name": "Libové Libčice",
+  "rename": "Rozhledna Libové Libčice",
+  "text": "Dřevěná rozhledna vysoká 8 metrů, postavená v roce 2019."
+ },
+ "n3986688662": {
+  "name": "Kameníček",
+  "text": "Skalnatý vršek přímo v Libčicích nad Vltavou."
+ },
+ "w32843023": {
+  "name": "Rozhledna Veselý vrch",
+  "text": "Kovová rozhledna vysoká 42 metrů na Veselém vrchu nad Slapskou přehradou."
+ },
+ "r5739318": {
+  "name": "naučná stezka Profesora Františka Drtiny",
+  "text": "Naučná stezka se zelenou značkou mezi Živohoštěm, Hněvšínem a Prostřední Lhotou."
+ },
+ "n925092957": {
+  "name": "Veselý vrch",
+  "skip": true,
+  "reason": "duplicita s rozhlednou Veselý vrch"
+ },
+ "n274594161": {
+  "name": "svatý Jan Nepomucký",
+  "rename": "Vyhlídka u sv. Jana Nepomuckého",
+  "text": "Drobná výklenková památka svatého Jana Nepomuckého s výhledem do krajiny."
+ },
+ "n13086785117": {
+  "name": "Zvonička Mokrsko",
+  "skip": true,
+  "reason": "drobná vesnická zvonička, pro rodinu málo k vidění"
+ },
+ "n14437815497": {
+  "name": "Jánský mlýn",
+  "text": null
+ },
+ "w636681179": {
+  "name": "Zámek Tupadly",
+  "text": "Zámek uprostřed obce Tupadly kousek jižně od Čáslavi, chráněný jako kulturní památka."
+ },
+ "w1513366938": {
+  "name": "Obora",
+  "skip": true,
+  "reason": "v OSM jen pole, nic k vidění"
+ },
+ "n3385291168": {
+  "name": "stará vodárna",
+  "skip": true,
+  "reason": "bez informací, nejspíš součást areálu Kačiny"
+ },
+ "n8478161318": {
+  "name": "Zřícenina gotické střílny Libuše",
+  "text": "Umělá zřícenina, kterou dal v roce 1785 postavit hrabě Chotek."
+ },
+ "r1520446": {
+  "name": "Zámek Nové Dvory",
+  "text": "Barokní zámek ze 17. století, kam zavítali tři Habsburkové; dnes v něm sídlí základní škola."
+ },
+ "n5551993846": {
+  "name": "Lesní učebna",
+  "text": "Volně přístupné hřiště s lesní učebnou kousek od Kačiny."
+ },
+ "n4034388557": {
+  "name": "Dub při konci Vinořského potoka",
+  "text": "Památný dub vysoký asi 25 metrů na konci Vinořského potoka."
+ },
+ "w856072418": {
+  "name": "rozhledna Romanka",
+  "rename": "Rozhledna Romanka",
+  "text": "Příhradová rozhledna vysoká 50 metrů, nejníže položená rozhledna v Česku."
+ },
+ "w35778561": {
+  "name": "Zámek Loučeň",
+  "text": "Barokní zámek, k němuž patří i kostel Nanebevzetí Panny Marie ze 14. století."
+ },
+ "w101504785": {
+  "name": "Liblice",
+  "rename": "Zámek Liblice",
+  "text": "Barokní zámek z let 1699–1706 od architekta G. B. Alliprandiho, přezdívaný barokní perla."
+ },
+ "n842946442": {
+  "name": "Hláska",
+  "rename": "Zřícenina hradu Zlenice (Hláska)",
+  "text": "Zřícenina hradu z konce 13. století nad soutokem Mnichovky se Sázavou."
+ },
+ "w220666133": {
+  "name": "Rozhledna Ládví - Vlková",
+  "text": "Ocelová rozhledna se spirálovým schodištěm a vyhlídkovou plošinou ve výšce 25 metrů."
+ },
+ "w36132400": {
+  "name": "zámek Berchtold",
+  "rename": "Zámek Berchtold",
+  "text": null
+ },
+ "n1642582999": {
+  "name": "Kozí hřbet, hrádek",
+  "rename": "Zřícenina hradu Kozí hřbet",
+  "text": "Zbytky hradeb, věže, brány a paláce na úzkém skalnatém hřbetu nad meandrem potoka Mastník."
+ },
+ "w464097951": {
+  "name": "Drahoušek",
+  "rename": "Rozhledna Drahoušek",
+  "text": "Vysílací věž vysoká 38 metrů s vyhlídkovou plošinou."
+ },
+ "n1642583025": {
+  "name": "Vyhlídka Opata Zaorala",
+  "rename": "Vyhlídka opata Zavorala",
+  "text": "Vyhlídka nad Slapskou přehradou u keltského oppida Hrazany; pozor, není zajištěná zábradlím."
+ },
+ "r5696394": {
+  "name": "naučná stezka Skupice – Huslík",
+  "text": "Okružní naučná stezka v Poděbradech kolem slepého ramene Labe Skupice."
+ },
+ "w26067360": {
+  "name": "Obora",
+  "skip": true,
+  "reason": "v OSM jen les bez dalších údajů"
+ },
+ "n4142874451": {
+  "name": "Topol u Skupice",
+  "text": "Památný topol černý vysoký 34 metrů s obvodem kmene přes 4 metry, roste u slepého ramene Labe."
+ },
+ "w85582367": {
+  "name": "Zámek Buštěhrad",
+  "text": "Barokní zámek v Buštěhradu, chráněný jako kulturní památka."
+ },
+ "n8223797299": {
+  "name": "Dub v Dolínku",
+  "text": "Památný dub letní v Dolínku."
+ },
+ "w1528127267": {
+  "name": "Mol Klíčany D80",
+  "rename": "Dětské hřiště Klíčany",
+  "text": "Dětské hřiště s pryžovým povrchem pro děti od 1 do 10 let."
+ },
+ "w1433618051": {
+  "name": "Výhledna Bořanovice",
+  "text": "Ocelová vyhlídková věž vysoká 16 metrů z roku 2025 na okraji Bořanovic."
+ },
+ "w110478086": {
+  "name": "zámek Klecany",
+  "rename": "Zámek Klecany",
+  "text": "Zámek na místě někdejší tvrze v horní části Klecan, hned vedle kostela."
+ },
+ "w162135114": {
+  "name": "Zámek Tochovice",
+  "text": "Klasicistní zámek s upraveným anglickým parkem; samotný zámek je veřejnosti nepřístupný."
+ },
+ "w228037086": {
+  "name": "Hrochův hrádek",
+  "text": null
+ },
+ "w1571028171": {
+  "name": "vysílač Liblice A",
+  "rename": "Vysílač Liblice A",
+  "text": "Pozůstatky prvního liblického rozhlasového vysílače z let 1929–1931, kdysi jednoho z nejvýkonnějších v Evropě."
+ },
+ "r5264559": {
+  "name": "zámek Lysá nad Labem",
+  "text": "Barokní zámek, jehož interiéry jsou zavřené, ale park se sochami z dílny Matyáše Bernarda Brauna je přístupný."
+ },
+ "n11994967199": {
+  "name": "Dědova vyhlídka",
+  "text": null
+ },
+ "w1333580413": {
+  "name": "Dětské hřiště Labské nábřeží",
+  "text": "Městské dětské hřiště u Labe pro děti od 3 do 15 let."
+ },
+ "n384747478": {
+  "name": "Přerovská hůra",
+  "text": "Vrch nad Přerovem nad Labem s vyhlídkou, kde kdysi stávalo pravěké a raně středověké hradiště Keltů a Slovanů."
+ },
+ "n4932132065": {
+  "name": "Čelákovický dub",
+  "text": "Památný dub letní, chráněný jako přírodní památka."
+ },
+ "w216865239": {
+  "name": "Vyhlídková vež Gloriet",
+  "skip": true,
+  "reason": "součást placeného Průhonického parku"
+ },
+ "n1022844097": {
+  "name": "Panoramic view of the lake, Pruhonice",
+  "skip": true,
+  "reason": "uvnitř Průhonického parku, anglický název"
+ },
+ "w710681834": {
+  "name": "Pepř",
+  "rename": "Rozhledna Pepř",
+  "text": "Pětatřicetimetrová rozhledna na kopci Pepř nad Jílovým u Prahy."
+ },
+ "n3838708390": {
+  "name": "Boží skála",
+  "text": null
+ },
+ "w23436841": {
+  "name": "Včelní hrádek",
+  "skip": true,
+  "reason": "obytný dům, ne zřícenina"
+ },
+ "n916821098": {
+  "name": "Štola Halíře",
+  "text": null
+ },
+ "n1919291919": {
+  "name": "U obrázku",
+  "text": "Vyhlídka s lavičkou, kde se dá na chvíli posadit."
+ },
+ "n5314567224": {
+  "name": "Rozhledna Maják",
+  "text": "Malá čtyřmetrová rozhledna z roku 2015 na Kmochově ostrově v Kolíně."
+ },
+ "w54392255": {
+  "name": "Kostel Všech svatých",
+  "rename": "Zřícenina kostela Všech svatých",
+  "text": "Ruiny kostela Všech svatých kousek od kolínského nádraží, chráněné jako kulturní památka."
+ },
+ "n971137409": {
+  "name": "Na hřebínku",
+  "text": null
+ },
+ "w497653829": {
+  "name": "Rozhledna na Senecké hoře",
+  "text": "Dřevěná rozhledna vysoká 21,5 m z roku 2015 na vrchu Senecká hora u Pavlíkova."
+ },
+ "w199047146": {
+  "name": "Týřov",
+  "rename": "Zřícenina hradu Týřov",
+  "text": "Zřícenina hradu ze 13. století na ostrožně nad Berounkou, uprostřed přírodní rezervace na Křivoklátsku."
+ },
+ "r6122054": {
+  "name": "hrad Křivoklát",
+  "rename": "Hrad Křivoklát",
+  "text": "Jeden z nejstarších hradů českých knížat a králů na skalním ostrohu nad Rakovnickým potokem."
+ },
+ "w61837536": {
+  "name": "Vodní mlýn Sázavského kláštera",
+  "skip": true,
+  "reason": "součást areálu kláštera, ruina v havarijním stavu"
+ },
+ "n2484252781": {
+  "name": "Skála",
+  "text": null
+ },
+ "n13014086208": {
+  "name": "Zaniklá tvrz Ústupenice",
+  "skip": true,
+  "reason": "zaniklá tvrz, zbylo jen tvrziště"
+ },
+ "n1778054330": {
+  "name": "Pivovarská hora",
+  "text": null
+ },
+ "w110479739": {
+  "name": "Zámek Brnky",
+  "skip": true,
+  "reason": "zámek v havarijním stavu, nepřístupný"
+ },
+ "r2863601": {
+  "name": "naučná stezka Roztocký háj – Tiché údolí",
+  "rename": "Naučná stezka Roztocký háj – Tiché údolí",
+  "text": "Naučná stezka, která vede Roztockým hájem do Tichého údolí."
+ },
+ "n1977608717": {
+  "name": "Vyhlídka Špička Brnky",
+  "text": null
+ },
+ "n4107702725": {
+  "name": "Vyhlídka Zámky",
+  "text": null
+ },
+ "n3198317054": {
+  "name": "tvrz Mrač",
+  "rename": "Tvrz Mrač",
+  "text": "Gotická tvrz s plášťovým opevněním, ve střední Evropě jediná svého druhu, která se zachovala."
+ },
+ "w484789876": {
+  "name": "Babka",
+  "rename": "Rozhledna Babka",
+  "text": "Rozhledna vysoká 28 metrů."
+ },
+ "w296084015": {
+  "name": "zámek Soutice",
+  "skip": true,
+  "reason": "soukromý zámek v rekonstrukci, přístupný jen příležitostně"
+ },
+ "w472045342": {
+  "name": "Na zaniklém hrádku",
+  "text": "Místo, kde ve 12. století stávala opevněná tvrz, první osídlení Zruče; valy jsou dodnes vidět."
+ },
+ "n13724125089": {
+  "name": "Jeskyně V Doubí",
+  "text": null
+ },
+ "n4284258159": {
+  "name": "Tank pro děti",
+  "text": "Dětské hřiště s tankem kousek od muzea."
+ },
+ "n11407273864": {
+  "name": "Vlková",
+  "rename": "Vyhlídková věž Vlková",
+  "text": "Patnáctimetrová vyhlídková věž."
+ },
+ "n405774421": {
+  "name": "Zbořený Kostelec",
+  "rename": "Zřícenina hradu Zbořený Kostelec",
+  "text": "Zřícenina hradu nad Sázavou u soutoku s Kamenickým potokem, v přírodní rezervaci Čížov."
+ },
+ "n5477934068": {
+  "name": "Žampašská vyhlídka",
+  "text": null
+ },
+ "r1589899": {
+  "name": "Zámek Kostelec nad Černými lesy",
+  "text": "Renesanční zámek na náměstí, dřív zvaný Černý Kostelec, kousek od Vondráčkovy továrny."
+ },
+ "w53585623": {
+  "name": "Žentourový mlýn",
+  "text": "Historický žentour, mlýn poháněný zvířaty chodícími dokola, technická památka přímo ve městě."
+ },
+ "n9129821112": {
+  "name": "Rozhledna",
+  "skip": true,
+  "reason": "holý název bez dalších údajů"
+ },
+ "w1000777332": {
+  "name": "Drtinova rozhledna",
+  "text": "Dřevěná rozhledna vysoká 21 m na vrchu Besedná, pojmenovaná po filozofovi Františku Drtinovi."
+ },
+ "w64259886": {
+  "name": "Noemova Archa-Hřiště",
+  "rename": "Hřiště Noemova archa",
+  "text": null
+ },
+ "w30103752": {
+  "name": "Vargač",
+  "rename": "Hrad Vargač",
+  "text": "Přestavěný hrad z doby Jana Lucemburského na ostrožně nad Huťským rybníkem, kousek od dobříšského zámku."
+ },
+ "n11901093481": {
+  "name": "umělá jeskyně",
+  "skip": true,
+  "reason": "pravděpodobně součást zámeckého parku Dobříš"
+ },
+ "n13208222883": {
+  "name": "Na Rozvazech",
+  "rename": "Rozhledna Na Rozvazech",
+  "text": null
+ },
+ "n1843405621": {
+  "name": "Klášter minoritů",
+  "rename": "Zřícenina kláštera minoritů v Benešově",
+  "text": "Zřícenina středověkého kláštera se zvonicí přímo v Benešově, chráněná jako kulturní památka."
+ },
+ "n10124830351": {
+  "name": "Kaplířova lípa",
+  "skip": true,
+  "reason": "roste v areálu zámku Neustupov"
+ },
+ "n801951241": {
+  "name": "Zřícenina vodní tvrze",
+  "rename": "Zřícenina tvrze Kouty",
+  "text": "Zřícenina tvrze ze 14. století na okraji vesnice Kouty jižně od Votic."
+ },
+ "n9907359675": {
+  "name": "Rozhledna Kochnov",
+  "text": "Malá dřevěná rozhledna vysoká 7 metrů."
+ },
+ "w41529054": {
+  "name": "Zámek Odlochovice",
+  "skip": true,
+  "reason": "slouží sociálním službám, nepřístupný"
+ },
+ "n7503683716": {
+  "name": "Zřícenina hradu Stejc",
+  "text": "Pozůstatky malého šlechtického hradu ze 14. století na vrchu Stejc."
+ },
+ "w82291451": {
+  "name": "Nový zámek Votice",
+  "skip": true,
+  "reason": "zámek není přístupný"
+ },
+ "w34308354": {
+  "name": "Okoř",
+  "rename": "Zřícenina hradu Okoř",
+  "text": "Zřícenina hradu ze 13. století, který jezuité kdysi využívali jako letní sídlo."
+ },
+ "n1889856535": {
+  "name": "LKPR Spotting Point",
+  "rename": "Vyhlídka na letiště v Kněževsi",
+  "text": "Val s vyhlídkovou plošinou u Kněževsi, odkud je vidět na letiště Ruzyně a startující letadla."
+ },
+ "n1789656170": {
+  "name": "Jevín",
+  "skip": true,
+  "reason": "zaniklá tvrz, jen terénní relikty"
+ },
+ "w224083658": {
+  "name": "zámek Hořín",
+  "skip": true,
+  "reason": "soukromý zámek, přístupnost nejistá"
+ },
+ "n10858961095": {
+  "name": "Vyhlídková terasa Vinice Klamovka",
+  "text": "Dřevěno-kovová vyhlídková terasa u vinice Klamovka v Mělníku, volně přístupná."
+ },
+ "n861782459": {
+  "name": "Ostrolovský Újezd",
+  "skip": true,
+  "reason": "zaniklý hrad, zbyly jen valy a příkopy"
+ },
+ "w294287964": {
+  "name": "Zámek Ostrolovský Újezd",
+  "skip": true,
+  "reason": "nepřístupný"
+ },
+ "w208432210": {
+  "name": "Bývalá nádrž na vodu",
+  "text": "Zbytek středověké nádrže na Ptačím hrádku, která kdysi napájela krumlovské kašny vodou z Polečnice."
+ },
+ "n5407527021": {
+  "name": "Vyhlídka u kostela",
+  "text": null
+ },
+ "w39231600": {
+  "name": "Zámecká věž",
+  "rename": "Zámecká věž Český Krumlov",
+  "text": "Renesanční malovaná věž českokrumlovského zámku, vysoká 54,5 m, s ochozem a výhledem na město."
+ },
+ "r206678": {
+  "name": "Horní hrad",
+  "skip": true,
+  "reason": "budova uvnitř zámeckého areálu Český Krumlov, bez samostatného významu"
+ },
+ "w39231549": {
+  "name": "Dolní hrad",
+  "skip": true,
+  "reason": "budova uvnitř zámeckého areálu Český Krumlov, bez samostatného významu"
+ },
+ "n2187249618": {
+  "name": "Ptačí hrádek",
+  "text": "Kopec v Českém Krumlově s nadmořskou výškou 593 metrů."
+ },
+ "n3597342825": {
+  "name": "Babina",
+  "rename": "Rozhledna Babina",
+  "text": "Dřevěná rozhledna na Babí hoře asi 4 km od centra Tábora se dvěma vyhlídkovými ochozy ve 3 a 6 metrech."
+ },
+ "n2979935881": {
+  "name": "Vyhlídková věž děkanského kostela Proměnění Páně",
+  "text": "Věž děkanského kostela na Žižkově náměstí, ze které je vyhlídka na Tábor."
+ },
+ "n7499958896": {
+  "name": "Hradební lípa",
+  "text": "Památná lípa velkolistá vysoká 28 metrů s kmenem o průměru 120 cm."
+ },
+ "w1171341129": {
+  "name": "Sokolská plovárna",
+  "text": null
+ },
+ "r16638804": {
+  "name": "Naučná stezka Křížem krážem Klokoty",
+  "text": null
+ },
+ "n8960471170": {
+  "name": "Holeckovy sady",
+  "text": "Dětské hřiště v táborském parku kousek od centra."
+ },
+ "w452697060": {
+  "name": "Černá věž",
+  "text": "Renesanční věž vysoká 72 metrů vedle katedrály sv. Mikuláše, z ochozu je vidět celé centrum Budějovic."
+ },
+ "w361661562": {
+  "name": "Bílá věž",
+  "text": "Věž bývalého dominikánského kláštera dokončená roku 1498, vysoká 51 metrů."
+ },
+ "r16751705": {
+  "name": "Naučná stezka Historie vodárenství",
+  "text": null
+ },
+ "r10808373": {
+  "name": "Naučná stezka Pracujeme s přírodou",
+  "text": null
+ },
+ "n9766770275": {
+  "name": "minirozhledna",
+  "skip": true,
+  "reason": "holý název bez jakýchkoli údajů"
+ },
+ "n9437336711": {
+  "name": "Kraví hora",
+  "text": "Vrch (798 m) nad Vyšším Brodem s křížem na vrcholu a výhledem na město a klášter."
+ },
+ "n14098497104": {
+  "name": "bývalý hostinec",
+  "skip": true,
+  "reason": "zbytky bývalého hostince, nic k vidění"
+ },
+ "n470186086": {
+  "name": "Pošlák",
+  "skip": true,
+  "reason": "neznámá ruina bez údajů"
+ },
+ "n11347025042": {
+  "name": "Kuhberg -  Kraví Hora",
+  "skip": true,
+  "reason": "duplicita Kraví hory"
+ },
+ "n3243654195": {
+  "name": "Opatská studánka",
+  "text": "Lesní studánka s kapličkou v lese nad Vyšším Brodem."
+ },
+ "w760005062": {
+  "name": "Archiv",
+  "skip": true,
+  "reason": "budova uvnitř zámeckého areálu Český Krumlov"
+ },
+ "r206677": {
+  "name": "Hrádek",
+  "skip": true,
+  "reason": "budova uvnitř zámeckého areálu Český Krumlov"
+ },
+ "n10289896560": {
+  "name": "Křížová hora",
+  "text": "Kopec (619 m) u Českého Krumlova, kterému místní říkají Křižák."
+ },
+ "n2420618152": {
+  "name": "Zřícenina hradu Velešín",
+  "text": null
+ },
+ "n846340401": {
+  "name": "Kotek",
+  "rename": "Zřícenina hradu Maškovec",
+  "text": "Zbytky gotického hradu ze 14. století na skále nad pravým břehem Vltavy, dochovaly se hradby a příkop s valem."
+ },
+ "n3864692172": {
+  "name": "Zámek Římov",
+  "text": "Barokní zámeček uprostřed obce, který tu postavili jezuité v letech 1671–1691."
+ },
+ "n1316507099": {
+  "name": "Slabošovka",
+  "rename": "Rozhledna Slabošovka",
+  "text": null
+ },
+ "n4936646995": {
+  "name": "Myšenecký hrad",
+  "text": "Zbytky hradu, který ve 13. století založil Přemysl Otakar II., zachoval se kus hradby."
+ },
+ "w472897670": {
+  "name": "rozhledna Vysoký Kamýk",
+  "text": "Rozhledna z roku 1941, vysoká 46 metrů, která dnes slouží i jako vysílač."
+ },
+ "w232437646": {
+  "name": "tvrz Chvalešovice",
+  "text": "Renesanční tvrz z poloviny 16. století se zbytky sgrafitové omítky."
+ },
+ "w422171458": {
+  "name": "rozhledna Semenec",
+  "text": "Betonová rozhledna z roku 1930 na vrchu Semenec kousek od Týna nad Vltavou."
+ },
+ "r14063779": {
+  "name": "Potahová naučná stezka",
+  "text": "Naučná stezka dlouhá 3,8 km z Týna nad Vltavou do Hněvkovic."
+ },
+ "r14778611": {
+  "name": "Naučná stezka Velký Depot",
+  "text": "Naučná stezka dlouhá 4,5 km u Týna nad Vltavou."
+ },
+ "r14766164": {
+  "name": "Naučná stezka - Prachatické hradby",
+  "text": "Naučná stezka kolem městských hradeb Prachatic."
+ },
+ "r12529266": {
+  "name": "Svatopetrská naučná stezka",
+  "text": null
+ },
+ "n5050895029": {
+  "name": "Břečťan na hradbách",
+  "text": "Přes sto let starý památný břečťan, který porůstá prachatické hradby u bašty Helvít."
+ },
+ "n321213239": {
+  "name": "František",
+  "rename": "Jírovce František a Alžběta",
+  "text": "Pamětní jírovce vysazené roku 1854 na Žižkově náměstí na počest sňatku Františka Josefa I. a Alžběty."
+ },
+ "w48111781": {
+  "name": "Hrad a Zámek Jindřichův Hradec",
+  "text": "Třetí největší zámecký komplex v Česku s renesančním rondelem v zahradě a 32 metrů vysokou Černou věží."
+ },
+ "n9908254596": {
+  "name": "vyhlídka Karlov",
+  "text": null
+ },
+ "r18646800": {
+  "name": "Naučná stezka Na Radouňce",
+  "text": null
+ },
+ "r444348": {
+  "name": "Zámek Hluboká",
+  "text": "Novogotický zámek přestavěný podle vzoru anglického Windsoru, obklopený zahradami a anglickým parkem."
+ },
+ "n473730440": {
+  "name": "výhled z věže",
+  "skip": true,
+  "reason": "součást zámku Hluboká, duplicita"
+ },
+ "n441383901": {
+  "name": "Rozhledna Jarník",
+  "text": "Kovová rozhledna z roku 1997 kousek od Písku s vyhlídkovou plošinou ve výšce 35 metrů."
+ },
+ "w1122046786": {
+  "name": "Dolní tvrz",
+  "rename": "Dolní tvrz Kestřany",
+  "text": "Tvrz z doby před husitskými válkami s dvoupatrovou obytnou věží, hradbou a baštou."
+ },
+ "w203591129": {
+  "name": "Zámek Zalužany",
+  "text": "Zámek s anglickým parkem, který vznikl přestavbou gotické tvrze, dnes v soukromých rukou."
+ },
+ "w577796207": {
+  "name": "Písecká věž",
+  "text": "Kamenná věž děkanského kostela z roku 1489 s cibulovou střechou, vysoká 72 metrů."
+ },
+ "n11736817515": {
+  "name": "Prospekční štola",
+  "skip": true,
+  "reason": "vstup do štoly bez údajů, nejasné, zda je pro rodiny bezpečný"
+ },
+ "n1984128074": {
+  "name": "Hradišťský vrch",
+  "text": "Vrch na okraji Písku s nadmořskou výškou 478 metrů."
+ },
+ "n4217734593": {
+  "name": "Jezerní vyhlídka",
+  "text": "Dřevěná rozhledna z roku 2016 nad Horní Planou."
+ },
+ "w1185265184": {
+  "name": "Rozhledna Dobrá Voda",
+  "text": "Kovová rozhledna kousek od Horní Plané."
+ },
+ "n6534314189": {
+  "name": "Vyhlídka nad Fedlem",
+  "text": null
+ },
+ "w188501244": {
+  "name": "zámek Chlum u Třeboně",
+  "skip": true,
+  "reason": "areál, ve kterém je samotný Svět obrů"
+ },
+ "w416068350": {
+  "name": "Zřícenina kostela Narození Panny Marie",
+  "text": null
+ },
+ "n9830808499": {
+  "name": "Plovárna Blatná",
+  "text": null
+ },
+ "r18567070": {
+  "name": "Naučná stezka Blatná - Vinice",
+  "text": null
+ },
+ "w362482700": {
+  "name": "rozhledna Chanovice",
+  "text": "Rozhledna vysoká 31 metrů, na vyhlídku vede 136 schodů."
+ },
+ "r2238308": {
+  "name": "tvrz Tchořovice",
+  "text": "Tvrz ze 14. století se čtyřmi budovami kolem nádvoří, kam se vchází po kamenném mostě."
+ },
+ "w1067656152": {
+  "name": "Doubkův mlýn",
+  "skip": true,
+  "reason": "podle Wikidat spálený mlýn, nejasný stav"
+ },
+ "r3108257": {
+  "name": "naučná stezka Zvíkov – Orlík",
+  "text": "Naučná stezka, která spojuje zámek Orlík s hradem Zvíkov."
+ },
+ "w1153587524": {
+  "name": "Langova rozhledna",
+  "text": "Dřevěná rozhledna z roku 2001 u chaty Onen svět s výhledem na Orlickou přehradu, Brdy i Šumavu."
+ },
+ "n8289516216": {
+  "name": "Vespice (zaniklá tvrz)",
+  "skip": true,
+  "reason": "zaniklá tvrz"
+ },
+ "n3833983358": {
+  "name": "Rýdův kopec Děbolín",
+  "text": "Vyhlídková věž na Rýdově kopci u Děbolína, otevřená v roce 2015."
+ },
+ "n3627634319": {
+  "name": "Vítkův hrádek",
+  "text": "Volně přístupná zřícenina hrádku z poloviny 13. století."
+ },
+ "w25183047": {
+  "name": "Borotín",
+  "rename": "Zřícenina hradu Borotín",
+  "text": "Zřícenina hradu na ostrožně nad Starozámeckým rybníkem, kousek od městyse Borotín."
+ },
+ "w52042274": {
+  "name": "Zámek Měšice",
+  "text": "Barokní zámeček v Měšicích, které dnes patří k Táboru."
+ },
+ "w1302035965": {
+  "name": "zaniklý Dolní Brandlův mlýn",
+  "skip": true,
+  "reason": "zaniklý mlýn"
+ },
+ "r5376282": {
+  "name": "zámek Velké Dvorce",
+  "skip": true,
+  "reason": "opuštěný zámek v havarijním stavu, nepřístupný"
+ },
+ "w1302035966": {
+  "name": "Zaniklý Horní Brandlův mlýn",
+  "skip": true,
+  "reason": "zaniklý mlýn"
+ },
+ "n4589509922": {
+  "name": "Šibeník",
+  "text": "Vrch Šibeník (757 m) v Českém lese hned u Přimdy."
+ },
+ "n2662900815": {
+  "name": "Mílovská lípa",
+  "text": "Největší lípa Tachovska roste v zaniklé vsi Mílov u naučné stezky Přimda."
+ },
+ "r425369": {
+  "name": "Obora u Kaznějova",
+  "skip": true,
+  "reason": "katastrální území, ne cíl výletu"
+ },
+ "n8420645760": {
+  "name": "tvrziště Šebíkov",
+  "skip": true,
+  "reason": "tvrziště bez viditelných pozůstatků a bez dalších informací"
+ },
+ "n2750251390": {
+  "name": "Radost",
+  "rename": "Rozhledna Radost",
+  "text": "Volně přístupná vyhlídková věž, kam se dá vystoupat kdykoli."
+ },
+ "w141750293": {
+  "name": "Skála",
+  "rename": "Zřícenina hradu Skála",
+  "text": "Zřícenina hradu Švihovských, při jehož obléhání roku 1399 byla v Čechách poprvé zmíněna palná zbraň."
+ },
+ "n1827229170": {
+  "name": "Rozhledna Kožich",
+  "text": "Volně přístupná vyhlídková plošina ve výšce 24 metrů na věži u obce Řenče."
+ },
+ "w114706217": {
+  "name": "Zámek Josefa Hlávky v Lužanech",
+  "text": "Zámek na břehu Úhlavy obklopený parkem a renesanční užitkovou zahradou."
+ },
+ "w1585433470": {
+  "name": "Bohušův vrch",
+  "rename": "Rozhledna Bohušův vrch",
+  "text": "Rozhledna na Bohušově vrchu kousek od centra Plané."
+ },
+ "w464662636": {
+  "name": "Vyhlídková věž Horšovský Týn",
+  "text": "Kamenný gloriet s vyhlídkou v rozlehlém zámeckém parku Horšovského Týna."
+ },
+ "w458541061": {
+  "name": "lovecký zámeček Annaburg",
+  "rename": "Lovecký zámeček Annaburg",
+  "text": "Lovecký zámeček z roku 1744 v lese u Horšova, pojmenovaný po hraběnce Marii Anně."
+ },
+ "r16764444": {
+  "name": "Naučná stezka Šibeniční vrch",
+  "text": null
+ },
+ "n2610747435": {
+  "name": "Javor pod zámkem",
+  "text": "Památný javor klen vysoký 27 metrů s kmenem o obvodu přes 5 metrů v zámeckém parku."
+ },
+ "r19384748": {
+  "name": "Naučná stezka Obora Horšov",
+  "text": null
+ },
+ "n4652810836": {
+  "name": "Angerbach zřícenina",
+  "rename": "Zřícenina hradu Angerbach",
+  "text": "Pozůstatky hradu z 13. století na ostrožně nad soutokem Javornice a Hradeckého potoka u Kožlan."
+ },
+ "w193538385": {
+  "name": "zámek Liblín",
+  "rename": "Zámek Liblín",
+  "text": "Barokní zámek, který v 18. století vyrostl na místě starší tvrze."
+ },
+ "w586336260": {
+  "name": "Rozhledna na Kotli",
+  "text": "Rozhledna vysoká 28 metrů na vrchu Kotel u Kamenného Újezda."
+ },
+ "w630221459": {
+  "name": "Kamýk",
+  "rename": "Zřícenina letohrádku Kamýk",
+  "text": "Zřícenina barokního letohrádku z 18. století, který býval součástí krajinářského parku zámku Osek."
+ },
+ "w630221455": {
+  "name": "zámek Osek",
+  "skip": true,
+  "reason": "soukromý zámek v opravě, nepřístupný"
+ },
+ "n11012750594": {
+  "name": "Vyhlídka Na pilíři",
+  "text": null
+ },
+ "n10030035311": {
+  "name": "Körnerův dub",
+  "skip": true,
+  "reason": "roste v placeném areálu ZOO a botanické zahrady Plzeň"
+ },
+ "n13973971359": {
+  "name": "Strašice",
+  "rename": "Hrad Strašice",
+  "text": "Zbytky hradeb zaniklého hradu, na nichž koncem 19. století vyrostla budova fary."
+ },
+ "n13902844705": {
+  "name": "Mikulíkův mlýn",
+  "skip": true,
+  "reason": "bez informací, nejspíš soukromý objekt"
+ },
+ "n5485179549": {
+  "name": "Velký kámen",
+  "text": "Volně přístupná vyhlídka ve výšce 547 m s rozhledem na sever, východ a jih."
+ },
+ "n648496185": {
+  "name": "vyhlídka na Mikulce",
+  "rename": "Vyhlídka na Mikulce",
+  "text": "Vyhlídka u betonového bunkru na vrchu Mikulka nad Plzní."
+ },
+ "r334313": {
+  "name": "Sigmondova okružní naučná stezka",
+  "text": "Okružní naučná stezka Klubu českých turistů, značená žlutým pásem."
+ },
+ "n6605951028": {
+  "name": "Mikulka",
+  "skip": true,
+  "reason": "duplicita s vyhlídkou na Mikulce; výhled z vrcholu zarostl"
+ },
+ "n2293006070": {
+  "name": "Studánka U Košutky II",
+  "rename": "Studánka Petrovka",
+  "text": "Stará studánka na okraji přírodní rezervace Petrovka, roku 1943 zastřešená betonovým přístřeškem."
+ },
+ "n5237283763": {
+  "name": "Vysoká",
+  "rename": "Rozhledna Vysoká",
+  "text": "Rozhledna na vrchu Vysoká na okraji Tachova."
+ },
+ "w208076431": {
+  "name": "Husmannův mlýn",
+  "text": "Památkově chráněný vodní mlýn na Mži z roku 1645, dnes slouží kultuře a zpívá v něm pěvecký sbor."
+ },
+ "w208043141": {
+  "name": "Aumühle",
+  "text": null
+ },
+ "w1157798910": {
+  "name": "Husmannova kaple",
+  "text": "Zbytky pohřební kaple majitelů tachovského panství z konce 18. století, zachovaly se jen části zdí."
+ },
+ "w152307041": {
+  "name": "Jízdárna Světce",
+  "text": "Novorománská jízdárna z let 1858–61, druhá největší ve střední Evropě po vídeňské Španělské jízdárně."
+ },
+ "n10784894068": {
+  "name": "Lurdská jeskyně",
+  "text": null
+ },
+ "w1385749510": {
+  "name": "Zřícenina kostela Sv. Bartoloměje",
+  "rename": "Zřícenina kostela sv. Bartoloměje",
+  "text": "Zřícenina kostela svatého Bartoloměje u Běšin."
+ },
+ "n6986783281": {
+  "name": "Zámek Mokrosuky",
+  "text": "Tvrz přestavěná v 16. století na zámek, sídlo Perglárů, Račínů i Althannů."
+ },
+ "w394592735": {
+  "name": "Kaple sv. Jana Nepomuckého",
+  "text": "Torzo barokní kaple z roku 1710 na vyvýšenině u Lorety, kdysi sloužila i jako rozhledna."
+ },
+ "w29310380": {
+  "name": "Klenová",
+  "rename": "Hrad Klenová",
+  "text": "Hrad ze 13. století a zámek na kopci nad Janovicemi nad Úhlavou."
+ },
+ "w779513035": {
+  "name": "Tvrz Kouskova Lhota",
+  "text": "Věž tvrze z 15. století se zbytky opevnění na samotě Černé Krávy."
+ },
+ "n13605511119": {
+  "name": "Klatovská Hůrka",
+  "rename": "Rozhledna Klatovská Hůrka",
+  "text": "Vyhlídková věž na Hůrce nad Klatovy, otevřená v teplé části roku."
+ },
+ "w110562806": {
+  "name": "rozhledna Chlum",
+  "rename": "Rozhledna Chlum",
+  "text": "Památkově chráněná rozhledna vysoká 25 metrů na vrchu Chlum v Plzni."
+ },
+ "w1240422024": {
+  "name": "Pecihrádek",
+  "text": "Zachovalé středověké tvrziště na ostrohu nad Berounkou, naproti kostelu sv. Jiří."
+ },
+ "n538074592": {
+  "name": "Sylván",
+  "rename": "Rozhledna Sylván",
+  "text": "Příhradová věž vysoká 68 metrů s vyhlídkou na Sylvánském vrchu na severním okraji Plzně."
+ },
+ "w214291410": {
+  "name": "zámeček Radčice",
+  "rename": "Zámeček Radčice",
+  "text": "Zámeček v Radčicích z roku 1908."
+ },
+ "n11299887403": {
+  "name": "Rozhledy",
+  "text": "Vrchol Rozhledy (859 m) ve Slavkovském lese."
+ },
+ "w922062982": {
+  "name": "rozhledna Krudum",
+  "rename": "Rozhledna Krudum",
+  "text": "Celoročně volně přístupná rozhledna z roku 2008 s ochozem ve výšce 29,5 m ve Slavkovském lese."
+ },
+ "n3773151139": {
+  "name": "Kostel sv. Mikuláše pod Krudumem",
+  "text": "Ruiny středověkého kostela v lese pod Krudumem, znovuobjevené archeology v letech 2002–2006."
+ },
+ "n2484439473": {
+  "name": "rozhledna Hard",
+  "rename": "Rozhledna Hard",
+  "text": "Celoročně přístupná rozhledna na návrší v Sokolově, asi kilometr od zámku."
+ },
+ "n867592161": {
+  "name": "Salingburg",
+  "rename": "Rozhledna Salingburg",
+  "text": "Rozhledna na návrší Na Vyhlídce ve Slatině, asi kilometr od centra lázní."
+ },
+ "n2965652121": {
+  "name": "Pramen František",
+  "text": "Nejznámější minerální pramen lázní, jímaný od roku 1793; vodu z něj můžete ochutnat."
+ },
+ "n2536298252": {
+  "name": "Rozhledna Zámeček",
+  "text": null
+ },
+ "r16906459": {
+  "name": "Hrad Freudenstein",
+  "text": "Zřícenina Šlikova hrádku na Zámeckém vršku nad Jáchymovem se dvěma dochovanými věžemi."
+ },
+ "n5261881316": {
+  "name": "Pohled na lázně",
+  "text": "Vyhlídka s pohledem na jáchymovské lázně."
+ },
+ "w123722829": {
+  "name": "Na Stráži",
+  "rename": "Rozhledna Na Stráži",
+  "text": "33 metrů vysoká rozhledna z let 2010–2011 na výšině nad Sloupem v Čechách."
+ },
+ "n3211157867": {
+  "name": "bývalá vyhlídka (Klinštejn)",
+  "skip": true,
+  "reason": "zaniklá vyhlídka"
+ },
+ "w318684497": {
+  "name": "Horní Libchava",
+  "rename": "Zámek Horní Libchava",
+  "text": "Renesanční zámek z let 1574–1593, který majitel postupně zpřístupnil veřejnosti."
+ },
+ "w48144344": {
+  "name": "Nový zámek",
+  "rename": "Liberecký zámek",
+  "text": "Klasicistní zámek v centru Liberce, bývalé šlechtické sídlo se současnou podobou z 18. století."
+ },
+ "n13430391336": {
+  "name": "Keilův vrch",
+  "skip": true,
+  "reason": "vyvýšenina a městská čtvrť, nic k vidění"
+ },
+ "n13720138352": {
+  "name": "Vyhlídka na střeše Krajského úřadu",
+  "text": "Vyhlídka na střeše libereckého krajského úřadu, odkud je vidět na město z výšky téměř 80 metrů."
+ },
+ "n4820538215": {
+  "name": "Židovská lípa",
+  "text": "Památná lípa v Liberci, vysoká přes 28 metrů s obvodem kmene přes 5,5 metru."
+ },
+ "w112518950": {
+  "name": "Dětské hřiště v Růžodole I.",
+  "text": null
+ },
+ "n6450162306": {
+  "name": "zřícenina hradu u Hostíkovic",
+  "rename": "Hrad u Hostíkovic",
+  "text": "Zřícenina hradu na ostrůvku v Milčanském rybníce u Holan."
+ },
+ "n1984063521": {
+  "name": "Rozhledna Lidové sady",
+  "text": null
+ },
+ "n495223245": {
+  "name": "Zdenčina skála",
+  "text": "Na skálu vedou vytesané schody se zábradlím a nahoře je výhled do údolí Jizery, za dobré viditelnosti i na Ještěd."
+ },
+ "n2992801083": {
+  "name": "Postojna",
+  "skip": true,
+  "reason": "jeskyně jen na povolení, nepřístupná"
+ },
+ "n2325499393": {
+  "name": "Kopalova vyhlídka",
+  "text": null
+ },
+ "r11067824": {
+  "name": "Naučná stezka Josefa Pekaře",
+  "text": "Naučná stezka se zelenou značkou z Dolánek do Jenišovic."
+ },
+ "n14300034984": {
+  "name": "Biotop Dolánky",
+  "text": "Přírodní koupací biotop v Dolánkách, kam se nesmí se psy."
+ },
+ "n9509021257": {
+  "name": "Grotta",
+  "rename": "Grotta u zámku Hrubý Rohozec",
+  "text": "Umělá jeskyně v parku u zámku Hrubý Rohozec."
+ },
+ "r1376277": {
+  "name": "Zámek Hrubý Rohozec",
+  "text": "Hrad přestavěný na zámek na okraji Turnova, národní kulturní památka přístupná veřejnosti."
+ },
+ "w95114965": {
+  "name": "Zámek Malý Rohozec",
+  "skip": true,
+  "reason": "v areálu pivovaru, přístup jen na povolení"
+ },
+ "n442644909": {
+  "name": "Hlavatice",
+  "text": "Pískovcový skalní blok, na který vede točité železné schodiště z roku 1909 s 36 schody."
+ },
+ "n3824961233": {
+  "name": "Marešův modřín",
+  "text": "Památný modřín opadavý v Turnově."
+ },
+ "w1414299154": {
+  "name": "Kavčiny",
+  "skip": true,
+  "reason": "zaniklý hrad"
+ },
+ "n495222937": {
+  "name": "Kalvárie",
+  "rename": "Kalvárie u Valdštejna",
+  "text": "Tři kamenné kříže a jeskyně Božího hrobu s výhledem na hrad Valdštejn a Kozákov."
+ },
+ "n1071836014": {
+  "name": "Janova vyhlídka",
+  "text": "Skalní vyhlídka v Hruboskalském skalním městě s rozhledem po skalách až na Kozákovský hřbet."
+ },
+ "n13844707848": {
+  "name": "Radeč",
+  "skip": true,
+  "reason": "zaniklý hrad"
+ },
+ "n9914964461": {
+  "name": "Dub",
+  "rename": "Lázeňský dub v Sedmihorkách",
+  "text": "Památný dub letní na okraji lesa u autokempu Sedmihorky."
+ },
+ "n3824961232": {
+  "name": "Lípa srdčitá u sv. Antonína",
+  "text": "Památná lípa srdčitá u sv. Antonína v Turnově."
+ },
+ "n1396850983": {
+  "name": "Hajní Kostel",
+  "text": null
+ },
+ "n377772637": {
+  "name": "Kočičí kameny",
+  "text": null
+ },
+ "w50091015": {
+  "name": "Schmittův zámek",
+  "skip": true,
+  "reason": "vila slouží jako domov pro seniory"
+ },
+ "n2933997115": {
+  "name": "Čihadlo",
+  "rename": "Rozhledna Čihadlo",
+  "text": "Volně přístupná 25metrová rozhledna z roku 2001."
+ },
+ "w198918509": {
+  "name": "Svatý Anděl Strážce",
+  "rename": "Kaple Anděla Strážce",
+  "text": "Zřícenina barokní kaple v rohu bývalého panského dvora v Jílovém u Hodkovic nad Mohelkou."
+ },
+ "n2648844514": {
+  "name": "Hrobka",
+  "text": "Vrch Hrobka (487 m n. m.) s vyhlídkou nedaleko vesnice Jílové."
+ },
+ "w266300577": {
+  "name": "Hrabačovská zvonička",
+  "text": "Historická zvonice v Hrabačově, chráněná jako kulturní památka."
+ },
+ "n2893244978": {
+  "name": "Kozinec",
+  "text": "Kopec Kozinec (561 m n. m.), nejvyšší vrchol Jilemnice v Krkonošském podhůří."
+ },
+ "n12107679740": {
+  "name": "Rozhledna Hamštejn",
+  "text": "Volně přístupná rozhledna z oceli a dřeva z roku 2023, vysoká 30,5 metru a tvarem připomínající raketu."
+ },
+ "n4011517089": {
+  "name": "Cimrmanova nejnižší rozhledna",
+  "rename": "Cimrmanova nejnižší rozhledna na světě",
+  "text": "Dřevěná rozhledna s plošinou 0,1 metru pod terénem, kde si můžete vyzkoušet i prototyp Cimrmanova dalekohledu."
+ },
+ "n1769230987": {
+  "name": "Bozkovské dolomitové jeskyně",
+  "text": "Nejrozsáhlejší jeskynní systém v severovýchodních Čechách, jediný tvořený dolomitem."
+ },
+ "w203263417": {
+  "name": "Rozhledna Nisanka",
+  "text": "Rozhledna v Nové Vsi nad Nisou."
+ },
+ "w1493670864": {
+  "name": "Frýdštejn",
+  "rename": "Hrad Frýdštejn",
+  "text": "Zřícenina hradu s 15metrovou věží na nejvyšší pískovcové skále, odkud je vidět na celé údolí."
+ },
+ "w50305344": {
+  "name": "Lovecký zámeček",
+  "skip": true,
+  "reason": "ve skutečnosti horská chata (Šámalova chata), nic k vidění"
+ },
+ "w101211426": {
+  "name": "Rozhledna Královka",
+  "text": "Kamenná rozhledna na hoře Nekras s výhledem na Jizerské hory, Krkonoše, Český ráj a Ještěd."
+ },
+ "n344086953": {
+  "name": "Holubník",
+  "text": "Hora (1070 m n. m.) s vrcholovým křížem a vyhlídkou, přístupná po červené značce."
+ },
+ "n2398287918": {
+  "name": "Jezdec",
+  "rename": "Hrádek Jezdec",
+  "text": "Zbytky skalního hrádku ze 14.–15. století na žulovém ostrohu nad Černou Nisou."
+ },
+ "n1910390797": {
+  "name": "Bosenská skála",
+  "text": null
+ },
+ "n1332328514": {
+  "name": "Bílá skála",
+  "text": "Skalní vyhlídka ve výšce 964 m n. m."
+ },
+ "n602818820": {
+  "name": "Tomášovy vrchy",
+  "text": "Volně přístupný kopec (719 m n. m.) v Krkonošském podhůří nad Sklenařicemi."
+ },
+ "n13629775178": {
+  "name": "Planá hrušeň v Poniklé",
+  "text": "Památná hrušeň planá v Poniklé, vysoká 15 metrů."
+ },
+ "n11760999793": {
+  "name": "Dětské hřiště Na Vršku",
+  "text": null
+ },
+ "w281634727": {
+  "name": "U borovice",
+  "rename": "Rozhledna U borovice",
+  "text": "18 metrů vysoká rozhledna z roku 2009 na Noskově kopci u Roprachtic."
+ },
+ "n14438096053": {
+  "name": "Roztocký mlýn",
+  "text": "Fiedlerův vodní mlýn v Roztokách u Semil."
+ },
+ "n505464591": {
+  "name": "Štěpanický hrad",
+  "text": "Zřícenina hradu u Štěpanic."
+ },
+ "w1478639957": {
+  "name": "Rozhledna Liberecká výšina",
+  "text": "25metrová rozhledna na kopci na kraji Liberce, kde stojí i hotel a restaurace."
+ },
+ "w48957092": {
+  "name": "Liberecká výšina",
+  "skip": true,
+  "reason": "duplicita s rozhlednou Liberecká výšina"
+ },
+ "n4820540040": {
+  "name": "Císařské duby",
+  "text": "Památné duby vysazené ke stříbrné svatbě císařského páru a svatbě korunního prince Rudolfa."
+ },
+ "w698703778": {
+  "name": "Lesní koupaliště",
+  "text": "Lesní koupaliště v Liberci, o které se od roku 2020 stará místní spolek."
+ },
+ "n5538327179": {
+  "name": "Papinova vyhlídka",
+  "text": null
+ },
+ "n537029996": {
+  "name": "Ronov",
+  "rename": "Hrad Ronov",
+  "text": "Zřícenina hradu na vrcholu kopce Ronov, doloženého už v 15. století."
+ },
+ "n2386969168": {
+  "name": "rozhledna Strážný vrch",
+  "rename": "Rozhledna Strážný vrch",
+  "text": "Rozhledna na Strážném vrchu."
+ },
+ "r3413773": {
+  "name": "Zámek Stvolínky",
+  "text": "Raně barokní zámek ze 17. století, který se příležitostně otevírá při kulturních akcích a o prázdninách."
+ },
+ "w551914534": {
+  "name": "dopravní hřiště",
+  "rename": "Dopravní hřiště",
+  "text": "Dopravní hřiště, kde si děti mohou vyzkoušet jízdu podle pravidel."
+ },
+ "w1459922536": {
+  "name": "Rabštejn",
+  "text": "Zřícenina hradu z první poloviny 14. století, kterou v 19. století romanticky upravili Auerspergové."
+ },
+ "w30857094": {
+  "name": "Zámek Slatiňany",
+  "text": "Zámek Auerspergů za řekou Chrudimkou s rozsáhlým parkem a zahradou na procházku."
+ },
+ "n9319206462": {
+  "name": "Kyšperk",
+  "rename": "Hrad Kyšperk",
+  "text": "Na návrší Hradisko na okraji Letohradu jsou znát zbytky zemního opevnění hradu ze 14. století."
+ },
+ "n3092315149": {
+  "name": "Umělá jeskyně",
+  "text": null
+ },
+ "r946833": {
+  "name": "Zámek Žamberk",
+  "text": "Renesanční zámek s barokními úpravami."
+ },
+ "w264344115": {
+  "name": "Zámek Svobodné Hamry",
+  "skip": true,
+  "reason": "obytná budova, nepřístupná"
+ },
+ "n14100918324": {
+  "name": "Dřevíkovský hamr",
+  "skip": true,
+  "reason": "jen terénní relikty zaniklého mlýna"
+ },
+ "w264344397": {
+  "name": "Hamr ve Svobodných Hamrech",
+  "text": "Starý vodní hamr doložený už před rokem 1499, dnes technická památka s expozicí."
+ },
+ "n13146461710": {
+  "name": "VýhledNa",
+  "text": "Kovová rozhledna nad Litomyšlem, postavená v rámci projektu Cíle cest."
+ },
+ "w738170589": {
+  "name": "Dětské hřiště na koupališti",
+  "skip": true,
+  "reason": "součást areálu koupaliště"
+ },
+ "n1826297227": {
+  "name": "Rozhledna Kozlovský kopec",
+  "text": "Rozhledna vysoká 55,5 metru na Kozlovském kopci."
+ },
+ "n343500633": {
+  "name": "Zámek Medlešice",
+  "text": "Venkovský barokní zámek s mansardovou střechou a zámeckým parkem."
+ },
+ "n5928687352": {
+  "name": "Výšina",
+  "skip": true,
+  "reason": "holý vrchol bez dalšího zajímavého"
+ },
+ "w998891494": {
+  "name": "Toulovcova rozhledna",
+  "text": "Rozhledna mezi Jarošovem a Budislaví poblíž vrcholu kopce Jarošov."
+ },
+ "w743308623": {
+  "name": "Pohádková zahrada",
+  "text": "Pohádková zahrada se zvířátky v Pardubicích, kde se děti potkají se zvířaty zblízka."
+ },
+ "n3474619854": {
+  "name": "Jasan Ztepilý (památný strom)",
+  "rename": "Jasan u Podkovy",
+  "text": "Památný jasan ztepilý v Pardubicích."
+ },
+ "w40522355": {
+  "name": "Rozhledna na Kostelíčku",
+  "text": "Bývalý Vaňkův vodojem, který v roce 2015 proměnili v rozhlednu s výhledem na Třebíč."
+ },
+ "w40408134": {
+  "name": "Astronomical observatory",
+  "skip": true,
+  "reason": "nejasný objekt s anglickým názvem, u rozhledny na Kostelíčku"
+ },
+ "n2286662735": {
+  "name": "Strážná hora",
+  "text": "Vyhlídka na město Třebíč."
+ },
+ "w32773884": {
+  "name": "kruhová bašta na Hrádku",
+  "rename": "Kruhová bašta na Hrádku",
+  "text": "Pozůstatek kruhové obranné bašty na Hrádku v Třebíči."
+ },
+ "n3156697204": {
+  "name": "Masarykova vyhlídka",
+  "text": "Volně přístupná vyhlídka s výhledem na Třebíč."
+ },
+ "r15690167": {
+  "name": "Naučná stezka Po stopách opatů a rabínů",
+  "text": null
+ },
+ "n432814122": {
+  "name": "Drátenická skála",
+  "text": "Skalnatý kopec a přírodní památka (776 m), největší dominanta centrální části Žďárských vrchů."
+ },
+ "n372487312": {
+  "name": "Zámek",
+  "rename": "Zámek Černovice",
+  "text": "Zámek sám je nepřístupný, ale projít se dá obora s Černou alejí."
+ },
+ "n11174393764": {
+  "name": "Vyštěnec",
+  "skip": true,
+  "reason": "holý vrchol bez dalšího zajímavého"
+ },
+ "n11007753682": {
+  "name": "Farský kopec",
+  "skip": true,
+  "reason": "holý vrchol bez dalšího zajímavého"
+ },
+ "n12197641831": {
+  "name": "Vyhlídková věž kostela sv. Mikuláše",
+  "text": "Třicetimetrová vyhlídková věž kostela, nahoru vede 115 schodů."
+ },
+ "n3762432728": {
+  "name": "Švestička z Hujerovy zahrádky",
+  "text": "Švestka v humpolecké Stromovce kousek od Hliníkova pomníku."
+ },
+ "r418966": {
+  "name": "Prelatura",
+  "skip": true,
+  "reason": "součást zámku Žďár (duplicita), soukromé prostory"
+ },
+ "r8437250": {
+  "name": "Naučná stezka kolem Zelené hory",
+  "text": null
+ },
+ "r181789": {
+  "name": "Zámek Brtnice",
+  "text": "Renesanční zámek na místě gotického hradu, jehož zbytky jsou vidět na třetím nádvoří."
+ },
+ "w46779610": {
+  "name": "Rokštejn",
+  "text": "Rozsáhlá volně přístupná zřícenina hradu s věží na skalnatém návrší nad údolím říčky Brtnice."
+ },
+ "w89724603": {
+  "name": "zámek Příseka",
+  "rename": "Zámek Příseka",
+  "text": "Malý zámek s Muzeem autíček, kde je sbírka autíček a modelů vyrobených v Československu ve 20. století."
+ },
+ "w450190726": {
+  "name": "Zámek Žďár nad Sázavou",
+  "text": "Bývalý cisterciácký klášter založený roku 1252, barokně upravený mimo jiné Janem Santinim."
+ },
+ "w97122337": {
+  "name": "Oslednice",
+  "text": "Kovová rozhledna s ochozem ve 31 metrech, odkud je vidět Telč, Javořice i hrad Roštejn."
+ },
+ "n5018114660": {
+  "name": "Věž sv. Jakuba",
+  "text": "Vyhlídka z věže kostela sv. Jakuba v Telči."
+ },
+ "n11266547333": {
+  "name": "Langova lípa",
+  "text": "Památná lípa velkolistá vysoká 27 metrů s obvodem kmene 4,6 metru."
+ },
+ "n12066649714": {
+  "name": "fotopoint",
+  "skip": true,
+  "reason": "nesmyslný název, nic konkrétního"
+ },
+ "r6836665": {
+  "name": "naučná stezka Podivuhodná setkání E. Sternbachové",
+  "rename": "Naučná stezka Podivuhodná setkání E. Sternbachové",
+  "text": null
+ },
+ "n1744369296": {
+  "name": "Šibeniční vrch",
+  "skip": true,
+  "reason": "holý vrchol bez dalšího zajímavého"
+ },
+ "n1756408936": {
+  "name": "Lípa U Ovčačky",
+  "rename": "Lípa u Ovčačky",
+  "text": "Památná lípa velkolistá vysoká 31 metrů s obvodem kmene přes 6 metrů, vysazená kolem roku 1802."
+ },
+ "w737216503": {
+  "name": "Vyhlídková věž kostela",
+  "rename": "Vyhlídková věž kostela sv. Jakuba",
+  "text": "Kamenná věž kostela vysoká 63 metrů s cibulovou bání a vyhlídkou na Jihlavu."
+ },
+ "w167815248": {
+  "name": "Maják",
+  "text": null
+ },
+ "w172822665": {
+  "name": "Základy synagogy",
+  "text": "Odkryté základy bývalé jihlavské synagogy."
+ },
+ "n951767748": {
+  "name": "Vyhlídková věž Gustava Mahlera",
+  "text": null
+ },
+ "n670504739": {
+  "name": "Buk u kostela svatého Jakuba",
+  "text": "Památný buk lesní na náměstí u kostela sv. Jakuba."
+ },
+ "n5774889572": {
+  "name": "Větrník",
+  "text": "Vrch pojmenovaný po dřevěném větrném mlýně z roku 1801, pod vrcholem je bývalý vojenský bunkr."
+ },
+ "r3632290": {
+  "name": "Naučná stezka Městské sady",
+  "text": null
+ },
+ "w94817113": {
+  "name": "Pavlov",
+  "skip": true,
+  "reason": "obytná budova, nepřístupná"
+ },
+ "n1379847846": {
+  "name": "tvrz Nemojov",
+  "rename": "Tvrz Nemojov",
+  "text": null
+ },
+ "w720018774": {
+  "name": "Active Park",
+  "skip": true,
+  "reason": "hřiště v areálu Šiklandu"
+ },
+ "n13930911062": {
+  "name": "Zřícenina hradu Rožná",
+  "text": "Terénní pozůstatky hrádku z poloviny 13. století na kopci Hradisko, možná nejstaršího sídla Pernštejnů v kraji."
+ },
+ "r3367366": {
+  "name": "zámek Dolní Rožínka",
+  "skip": true,
+  "reason": "sídlí v něm škola a úřad, není k prohlídce"
+ },
+ "n12347618754": {
+  "name": "Vojslavický most",
+  "text": "Dvoupatrový most přes Želivku: nahoře dálnice D1, dole silnice, odkud je výhled do údolí."
+ },
+ "w206412575": {
+  "name": "Zámek Nová Včelnice (nepřístupný)",
+  "skip": true,
+  "reason": "nepřístupný"
+ },
+ "n3378074028": {
+  "name": "vyhlídková věž",
+  "text": null
+ },
+ "n11197461573": {
+  "name": "Tumaberk",
+  "text": null
+ },
+ "r1963577": {
+  "name": "Zámek Česká Olešná",
+  "skip": true,
+  "reason": "soukromý, nepřístupný"
+ },
+ "w431280034": {
+  "name": "Vyhlídková věž",
+  "rename": "Vyhlídková věž hradu Špilberk",
+  "text": "Vyhlídková věž na hradě Špilberk s výhledem na Brno."
+ },
+ "n5289625991": {
+  "name": "Tržnice na Zelném trhu",
+  "text": null
+ },
+ "w415701652": {
+  "name": "Rozhledna Žalý",
+  "text": "Kamenná rozhledna z roku 1892 vysoká 18 metrů na Benecku v Krkonoších."
+ },
+ "w955775878": {
+  "name": "zámek Horní Branná",
+  "rename": "Zámek Horní Branná",
+  "text": "Zámek z roku 1582, označovaný také jako tvrz, v centru obce; chráněná kulturní památka u červené turistické trasy."
+ },
+ "n2082327675": {
+  "name": "Ruiny hradu Rechenburg",
+  "skip": true,
+  "reason": "zaniklý hrad z 13. století, téměř nic k vidění"
+ },
+ "n855347593": {
+  "name": "Žaltman",
+  "rename": "Rozhledna Žaltman",
+  "text": "Ocelová rozhledna z roku 2020 vysoká 23,5 metru na vrcholu Žaltman (739 m) v Jestřebích horách, nahoru vede 122 schodů."
+ },
+ "n3080367322": {
+  "name": "Markoušovická rozhledna",
+  "text": "Rozhledna z roku 2014 v lesích na Markoušovickém hřebeni v Jestřebích horách, ve výšce 708 m n. m."
+ },
+ "w39703078": {
+  "name": "Zámek Karlova Koruna",
+  "text": "Barokní zámek na návrší nad Chlumcem s expozicí o rodu Kinských a chovu koní chlumeckých plaváků."
+ },
+ "n5860405088": {
+  "name": "Rozhledna Kosice",
+  "text": "Dřevěná osmimetrová rozhledna z roku 2017 u obce Kosice."
+ },
+ "w202663341": {
+  "name": "zámek Vlkov nad Lesy",
+  "rename": "Zámek Vlkov nad Lesy",
+  "text": "Lovecký zámeček s mansardovou střechou na okraji vsi Vlkov nad Lesy, chráněný jako kulturní památka."
+ },
+ "w48761993": {
+  "name": "Bílá Věž",
+  "rename": "Bílá věž",
+  "text": "Renesanční věž z bílého hořického pískovce vysoká 72 metrů, na ochoz vede 226 schodů a je odtud vidět celý Hradec."
+ },
+ "w221967484": {
+  "name": "Park Pohádka",
+  "text": "Malý park s dětským hřištěm ve vnitrobloku u Gočárovy třídy."
+ },
+ "n6681588945": {
+  "name": "Mechanické závory",
+  "text": "Historické mechanické železniční závory, zachované jako technická památka nedaleko náchodského nádraží."
+ },
+ "n9089438055": {
+  "name": "Kaple Zvěstování Panny Marie",
+  "text": "Vyhlídka u kaple Zvěstování Panny Marie s výhledem k západu."
+ },
+ "n985236346": {
+  "name": "Lípa svobody",
+  "text": "Památná lípa malolistá, vysazená 13. dubna 1919 na oslavu svobody."
+ },
+ "n2568500485": {
+  "name": "Krkonošská vyhlídka",
+  "text": null
+ },
+ "n8887877449": {
+  "name": "Kazabrud",
+  "text": "Vyhlídka ze skály nedaleko Pecky."
+ },
+ "n313563897": {
+  "name": "Borovice u Pecky",
+  "text": "Osamělá borovice lesní uprostřed pole, asi 13 metrů vysoká, se zahojenou stopou po úderu blesku."
+ },
+ "n783114780": {
+  "name": "Velešov",
+  "rename": "Zřícenina hradu Velešov",
+  "text": "Zbytky hradu ze 14. století na strmém kopci kousek od Potštejna, dochovaly se terénní valy a kousky zdí."
+ },
+ "n14359386356": {
+  "name": "Letenská vyhlídka",
+  "text": null
+ },
+ "n3715923046": {
+  "name": "U Spáleného mostu",
+  "text": null
+ },
+ "n5765113738": {
+  "name": "Kapraď",
+  "text": null
+ },
+ "n5765113740": {
+  "name": "Homolka",
+  "text": null
+ },
+ "n664747919": {
+  "name": "Lípa",
+  "rename": "Lípa srdčitá Choceňskova",
+  "text": "Památná lípa s obvodem kmene 463 cm, stará přibližně 250 let."
+ },
+ "n4786265225": {
+  "name": "Masarykova věž samostatnosti",
+  "text": "Rozhledna a muzeum na Hořickém chlumu, jejíž základní kámen se pokládal v roce 1926 za přítomnosti T. G. Masaryka."
+ },
+ "n1369476707": {
+  "name": "Hořický chlum",
+  "rename": "Rozhledna Hořický chlum",
+  "text": "Rozhledna na stožáru z roku 1998, na vyhlídkový ochoz ve 27 metrech vedou dvě schodiště po 142 schodech."
+ },
+ "n9688533279": {
+  "name": "Gothard",
+  "text": null
+ },
+ "w50379736": {
+  "name": "Zámek Sloupno",
+  "text": "Barokní zámek z poloviny 18. století, postavený jako rezidence benediktinů z břevnovsko-broumovského kláštera."
+ },
+ "w1182827115": {
+  "name": "Dětské dopravní hřiště",
+  "text": "Dopravní hřiště, kde si děti vyzkoušejí jízdu podle značek."
+ },
+ "w311777442": {
+  "name": "zámek Skřivany",
+  "rename": "Zámek Skřivany",
+  "text": "Zámek postavený na místě renesanční tvrze u ramene řeky Cidliny."
+ },
+ "n11298398338": {
+  "name": "vyhlídka Boženy Němcové",
+  "rename": "Vyhlídka Boženy Němcové",
+  "text": null
+ },
+ "w1295073401": {
+  "name": "Rotemberk",
+  "skip": true,
+  "reason": "zaniklý hrad, zbyly jen terénní stopy"
+ },
+ "w1033209388": {
+  "name": "Pevnost Josefov",
+  "text": "Pevnost s rozsáhlým systémem podzemních cihlových chodeb, kde zimují stovky netopýrů."
+ },
+ "w1548272985": {
+  "name": "Hřibojedská rozhledna",
+  "text": "Kovová vyhlídková věž u Hřibojed."
+ },
+ "w394293784": {
+  "name": "Zvonice se zvonem Kryštofem",
+  "text": "Renesanční zvonice s jehlancovou střechou v Kolowratské ulici, kde visí zvon Kryštof."
+ },
+ "n5953148383": {
+  "name": "Skuhrov",
+  "rename": "Rozhledna Skuhrov",
+  "text": "Desetimetrová vyhlídková věž, nahoru vede jen 38 schodů."
+ },
+ "n347391779": {
+  "name": "zámek Kvasiny",
+  "rename": "Zámek Kvasiny",
+  "text": "Barokní zámek s empírovými úpravami, kulturní památka od roku 1964."
+ },
+ "w960162924": {
+  "name": "Humprecht",
+  "rename": "Zámek Humprecht",
+  "text": "Zámek s neobvyklým elipsovitým půdorysem z let 1666–1668 na kopci nad Sobotkou, národní kulturní památka."
+ },
+ "w373798757": {
+  "name": "Rozhledna Čížovka",
+  "text": "Ocelová příhradová rozhledna vysoká 39,4 metru jižně od obce Čížovka."
+ },
+ "n13872066017": {
+  "name": "Nebákov",
+  "skip": true,
+  "reason": "zaniklý hrad"
+ },
+ "r13795155": {
+  "name": "Kost",
+  "rename": "Hrad Kost",
+  "text": "Gotický hrad ze 14. století v Českém ráji, který postupně patřil Vartenberkům, Zajícům z Hazmburka i Lobkovicům."
+ },
+ "n664747715": {
+  "name": "Rozhledna Vrbice",
+  "text": "Rozhledna vysoká 25 metrů, na vyhlídku vede 118 schodů."
+ },
+ "r1184290": {
+  "name": "zámek Doudleby",
+  "rename": "Zámek Doudleby nad Orlicí",
+  "text": "Renesanční zámek, jehož zdi, nádvoří i komíny pokrývá kobercové sgrafito."
+ },
+ "r5584007": {
+  "name": "Naučná stezka les Svíb",
+  "text": "Naučná stezka lesem Svíb na bojišti bitvy u Hradce Králové z roku 1866, vede směrem na Čistěves a Máslojedy."
+ },
+ "w1338709276": {
+  "name": "sv. Vavřinec",
+  "rename": "Zřícenina kaple sv. Vavřince",
+  "text": "Zřícenina kaple svatého Vavřince u Cerekvice nad Bystřicí."
+ },
+ "n12615536043": {
+  "name": "Popovický roubený mlýn",
+  "text": "Asi 200 let starý roubený vodní mlýn u rybníčka (dnes obývaný), vedle roste památný dub starý přes 600 let."
+ },
+ "w28078810": {
+  "name": "Zámek Neděliště",
+  "text": null
+ },
+ "n349213218": {
+  "name": "Zámek Častolovice",
+  "text": null
+ },
+ "n12467053572": {
+  "name": "Čertův sklípek",
+  "text": null
+ },
+ "n664748102": {
+  "name": "Husova vyhlídka",
+  "text": null
+ },
+ "n4797098421": {
+  "name": "Zámek Rokytnice v Orlických horách",
+  "text": "Renesanční zámek z roku 1567, postavený na místě tvrze a barokně přestavěný kolem roku 1700."
+ },
+ "n5843932429": {
+  "name": "Borůvka",
+  "rename": "Rozhledna Borůvka",
+  "text": "Vyhlídková věž vysoká 19 metrů."
+ },
+ "n1834621220": {
+  "name": "Vojtěchovská rozhledna",
+  "text": "Rozhledna vysoká 16,5 metru z roku 2010 na Kladenském kopci v Železných horách, kolem jsou pastviny."
+ },
+ "n364817895": {
+  "name": "zřícenina Košumberk",
+  "rename": "Zřícenina Košumberk",
+  "text": "Zřícenina gotického hradu ze 13. století nad údolím Novohradky, v zachovaném purkrabství je muzeum."
+ },
+ "n365936388": {
+  "name": "Bučkův kopec",
+  "text": null
+ },
+ "n2360812430": {
+  "name": "Dub Na Vinicích",
+  "text": "Památný dub letní s obvodem kmene 370 cm na kraji lesa, kolem vede naučná stezka Vinice."
+ },
+ "w216547917": {
+  "name": "Hlinecká tvrz",
+  "text": "Stará tvrz v Hlinsku, doložená už před rokem 1413."
+ },
+ "n3261769661": {
+  "name": "Lípa u lip",
+  "text": null
+ },
+ "w501246788": {
+  "name": "Pastýřka",
+  "rename": "Rozhledna Pastýřka",
+  "text": "Rozhledna vysoká 27 metrů s výhledem do všech stran, poblíž zůstaly základy staré dřevěné rozhledny."
+ },
+ "n1211717855": {
+  "name": "Památný strom",
+  "rename": "Památná lípa srdčitá",
+  "text": null
+ },
+ "w60910423": {
+  "name": "Tyršova rozhledna",
+  "text": "Rozhledna, které místní říkají Rozálka, kousek od centra Žamberka."
+ },
+ "n540203737": {
+  "name": "Rozhledna Bára",
+  "text": "Třicetimetrová rozhledna od architekta Martina Rajniše na vrchu Hůra, nedaleko skalního útvaru Čertův hrádek."
+ },
+ "n4195416659": {
+  "name": "Vyhlídka Bohumila Hrabala",
+  "text": null
+ },
+ "n4195416658": {
+  "name": "Skautská vyhlídka",
+  "text": null
+ },
+ "r14254933": {
+  "name": "naučná stezka Akátky",
+  "rename": "Naučná stezka Akátky",
+  "text": "Naučná stezka Lesů města Brna lesoparkem Akátky v Židenicích."
+ },
+ "n4729268134": {
+  "name": "Židenický kopec",
+  "text": "Kopec v Brně vysoký 307 metrů."
+ },
+ "n8114122647": {
+  "name": "Kafélanka",
+  "rename": "Studánka Kafélanka",
+  "text": "Studánka v parku Akátky v Brně-Židenicích; voda z ní není pitná."
+ },
+ "n559694613": {
+  "name": "Kuřimská hora",
+  "text": "Kopec nad Kuřimí vysoký 435 metrů."
+ },
+ "n582965344": {
+  "name": "Bílá věž",
+  "text": "Vyhlídková věž ve Strážnici."
+ },
+ "w116719467": {
+  "name": "Průžkův mlýn",
+  "text": "Mlýn zmiňovaný už roku 1543, původně vodní, později parní a elektrický, s dochovaným mlýnským zařízením uvnitř."
+ },
+ "w1415119989": {
+  "name": "D3",
+  "skip": true,
+  "reason": "objekt uvnitř skanzenu Strážnice, nesmyslný název"
+ },
+ "w371476700": {
+  "name": "Ostrá horka",
+  "rename": "Rozhledna Ostrá horka",
+  "text": "Ocelová rozhledna vysoká 19 metrů na vrchu v Brně-Soběšicích, nahoru vede 90 schodů."
+ },
+ "n3233017059": {
+  "name": "Sv. Antoníček",
+  "skip": true,
+  "reason": "vyschlá studánka"
+ },
+ "n5275904760": {
+  "name": "Jilm horský ve Skočkově Lhotě",
+  "rename": "Jilm horský ve Skočově Lhotě",
+  "text": "Památný strom – jilm horský ve Skočově Lhotě."
+ },
+ "n7394214623": {
+  "name": "Žlutý kopec",
+  "text": "Návrší v Brně (332 m) nad výstavištěm, které ze západu a jihu obtéká Svratka."
+ },
+ "w112455046": {
+  "name": "Minaret",
+  "rename": "Minaret v Lednici",
+  "text": "Romantická rozhledna v podobě minaretu z roku 1804, vysoká skoro 65 metrů, v zámeckém parku Lednice."
+ },
+ "w294967062": {
+  "name": "Zámecké jízdárny Lednice",
+  "text": "Barokní zámecké jízdárny a stáje z konce 17. století, navržené Janem Bernardem Fischerem z Erlachu."
+ },
+ "n1278102156": {
+  "name": "Akvadukt a umělá jeskyně",
+  "text": "Romantická stavba akvaduktu s umělou jeskyní v lednickém zámeckém parku."
+ },
+ "w39968412": {
+  "name": "Rybniční zámeček",
+  "text": "Klasicistní lovecký zámeček na svahu nad Prostředním rybníkem v Lednicko-valtickém areálu."
+ },
+ "n4938578133": {
+  "name": "Vyhlídková věž Lednická kolonáda",
+  "text": null
+ },
+ "n9442039559": {
+  "name": "Psíček",
+  "rename": "Pramen Psíček",
+  "text": null
+ },
+ "n353045765": {
+  "name": "Vladimíra Menšíka na Hlíně",
+  "rename": "Rozhledna Vladimíra Menšíka",
+  "text": "Dřevěná rozhledna vysoká 22 metrů na betonovém základu severně od obce Hlína."
+ },
+ "r1599940": {
+  "name": "Zámek Oslavany",
+  "text": "Zámek v Oslavanech, kulturní památka, který dnes slouží jako muzeum."
+ },
+ "n1249054939": {
+  "name": "Na Oklikách",
+  "rename": "Rozhledna Na Oklikách",
+  "text": "Betonový vyhlídkový altán z roku 1938 nad skalami Okliky s výhledem do údolí Jihlavy u Ivančic."
+ },
+ "n5325483307": {
+  "name": "Dub letní",
+  "rename": "Dub na Moravském náměstí",
+  "text": "Památný dub letní, vysazený kolem roku 1835, s obvodem kmene přes 4 metry."
+ },
+ "n6434060760": {
+  "name": "Divácký dub",
+  "text": "Mohutný památný dub letní, starý zhruba 450 let, s obvodem kmene přes 7 metrů."
+ },
+ "n603670990": {
+  "name": "rozhledna Nedánov",
+  "rename": "Rozhledna Nedánov",
+  "text": "Dřevěno-ocelová rozhledna vysoká 22 metrů u Boleradic, dokončená v roce 2009."
+ },
+ "n1445764669": {
+  "name": "Boleradice",
+  "skip": true,
+  "reason": "neznámá ruina, holý název bez faktů"
+ },
+ "w263518680": {
+  "name": "Zámek Těšany",
+  "text": "Raně barokní zámek ze 17. století, původně rezidence brněnských dominikánů."
+ },
+ "n13880699829": {
+  "name": "Louka",
+  "rename": "Zřícenina hradu Louka",
+  "text": "Zřícenina hradu na vrcholu kopce Hradisko (635 m) nad vsí Louka."
+ },
+ "n1317822230": {
+  "name": "Kopaniny",
+  "skip": true,
+  "reason": "rozhledna demontována v roce 2021"
+ },
+ "n835522265": {
+  "name": "Jeskyně Blanických rytířů",
+  "text": "Umělá pískovcová jeskyně u Rudky se sochami, kterou od roku 1928 vytesal sochař Stanislav Rolínek."
+ },
+ "w964257598": {
+  "name": "Biotop Oslavany",
+  "text": "Přírodní koupací biotop v Oslavanech."
+ },
+ "n2707372637": {
+  "name": "Štajgrova díra",
+  "skip": true,
+  "reason": "vchod do jeskyně bez informací, nejspíš nepřístupný"
+ },
+ "n5324389982": {
+  "name": "Borovice u Pekla",
+  "text": "Památná borovice v Moravském krasu."
+ },
+ "n1432098770": {
+  "name": "Kůlna",
+  "skip": true,
+  "reason": "součást prohlídkového okruhu Sloupsko-šošůvských jeskyní"
+ },
+ "n11967493374": {
+  "name": "Zřícenina větrného mlýna Větrák",
+  "text": "Pozůstatky větrného mlýna holandského typu postaveného kolem roku 1858 v Šošůvce."
+ },
+ "n5828779620": {
+  "name": "Šachta za Evropou a Indií",
+  "skip": true,
+  "reason": "součást jeskynního systému, nepřístupné"
+ },
+ "n1204215892": {
+  "name": "Hřebenáč",
+  "text": "Skalní útvar přímo u vstupu do Sloupsko-šošůvských jeskyní."
+ },
+ "n4682526955": {
+  "name": "Helišova skála",
+  "text": null
+ },
+ "n5324388636": {
+  "name": "Lípa u Hřebenáče",
+  "text": "Památná lípa u skalního útvaru Hřebenáč nedaleko vstupu do jeskyní."
+ },
+ "n2755734380": {
+  "name": "Dub červený JUDr. Jana Besedy",
+  "text": "Památný dub červený vysazený v roce 1936."
+ },
+ "w1540084488": {
+  "name": "Rozhledna Zlobice",
+  "text": "Betonová věž vysoká 12,5 metru v lesích u Malhostovic, bývalá vojenská pozorovatelna přestavěná na rozhlednu."
+ },
+ "w444365085": {
+  "name": "Vránův mlýn",
+  "text": null
+ },
+ "w1340292640": {
+  "name": "Jagdschloss Katzelsdorf",
+  "rename": "Katzelsdorfská myslivna",
+  "text": "Pozůstatky bývalého loveckého zámečku mezi Valticemi a Katzelsdorfem v Lednicko-valtickém areálu."
+ },
+ "r18915147": {
+  "name": "Zámek Břeclav",
+  "text": "Renesanční zámek na základech staršího hradu, v 19. století romanticky přestavěný Lichtenštejny."
+ },
+ "n477232983": {
+  "name": "Hrušeň pod Oborou",
+  "text": "Památná hrušeň planá rostoucí v remízku na poli pod oborou u Rosic."
+ },
+ "n429609309": {
+  "name": "Bystrcká lípa",
+  "text": "Nejstarší strom Brna, památná lípa na náměstí 28. dubna v Bystrci."
+ },
+ "w942690765": {
+  "name": "Brněnská přehrada - Rakovec",
+  "rename": "Brněnská přehrada – Rakovec",
+  "text": "Místo ke koupání na břehu Brněnské přehrady v Rakovci."
+ },
+ "n593915266": {
+  "name": "jeskyně Ve štole",
+  "skip": true,
+  "reason": "vchod do jeskyně bez informací"
+ },
+ "w259996180": {
+  "name": "Tvrz Řimice",
+  "text": null
+ },
+ "r3952531": {
+  "name": "Naučná stezka Třesín",
+  "text": "Naučná stezka z Mladče na vrch Třesín."
+ },
+ "n5866014493": {
+  "name": "Střížova lípa",
+  "text": "Asi stoletá památná lípa ve Vrahovicích, pod kterou rád sedával starosta Josef Stříž."
+ },
+ "w293520026": {
+  "name": "Rozhledna Velký Kosíř",
+  "skip": true,
+  "reason": "rozhledna uzavřena od roku 2023 kvůli technickému stavu"
+ },
+ "r1947867": {
+  "name": "Zámek Prostějov",
+  "text": "Renesanční zámek v centru Prostějova, postavený v letech 1522–1526 Janem z Pernštejna."
+ },
+ "n5176106784": {
+  "name": "Ševčíkův mlýn",
+  "text": "Vodní mlýn z roku 1810 v Domamyslicích, technická památka, kterou poháněla dvě vodní kola."
+ },
+ "n2371695452": {
+  "name": "Starý rudný důl Lískovec",
+  "text": null
+ },
+ "n3627781923": {
+  "name": "Ornitologická pozorovatelna",
+  "text": "Dřevěná pozorovatelna pro pozorování ptáků."
+ },
+ "w93974393": {
+  "name": "Zámek Dolany",
+  "text": null
+ },
+ "n336022914": {
+  "name": "Středověký hrad Náměšť",
+  "rename": "Hrad Náměšť na Hané",
+  "text": "Pozůstatky středověkého hradu na ostrohu nad potokem Šumice v Náměšti na Hané."
+ },
+ "w94743142": {
+  "name": "zámek Náměšť na Hané",
+  "rename": "Zámek Náměšť na Hané",
+  "text": "Zámek v Náměšti na Hané, chráněný jako kulturní památka."
+ },
+ "n2846308482": {
+  "name": "Krásnice",
+  "text": "Kopec u Týna nad Bečvou vysoký 465 metrů."
+ },
+ "w32802833": {
+  "name": "letohrádek Mitrovských",
+  "rename": "Letohrádek Mitrovských",
+  "text": "Zámeček z konce 18. století ve Starém Brně, kde se dnes konají výstavy, koncerty a společenské akce."
+ },
+ "n1930468158": {
+  "name": "věž Staré radnice",
+  "rename": "Věž Staré radnice",
+  "text": "Třiašedesát metrů vysoká věž Staré radnice s vyhlídkou na střechy brněnského centra."
+ },
+ "n6426613847": {
+  "name": "Platan javorolistý",
+  "text": "Památný platan vysazený kolem roku 1861, jeho kmen má obvod asi 4 metry."
+ },
+ "n213195571": {
+  "name": "Helgoland",
+  "rename": "Skála Helgoland",
+  "text": "Skála na Žlutém kopci v Brně ve výšce 285 m n. m."
+ },
+ "r20363038": {
+  "name": "Súsedská",
+  "rename": "Rozhledna Súsedská",
+  "text": "Rozhledna u Hýslů vysoká 21 metrů, otevřená v roce 2021; nahoru vede 99 schodů."
+ },
+ "w119457507": {
+  "name": "Bukovanský mlýn",
+  "text": "Patnáctimetrová rozhledna ve tvaru větrného mlýna z roku 2004 s výhledem na Chřiby a Bílé Karpaty."
+ },
+ "w177834949": {
+  "name": "Zámeček Moštěnice",
+  "text": "Zámeček v obci Hýsly, chráněný jako kulturní památka."
+ },
+ "n358862721": {
+  "name": "Kamenný vrch",
+  "text": "Malá šestimetrová vyhlídková věž z roku 1928 na Kamenném vrchu."
+ },
+ "n544458154": {
+  "name": "Hotel Myslivna",
+  "rename": "Vyhlídka u hotelu Myslivna",
+  "text": null
+ },
+ "r13646508": {
+  "name": "Obora Holedná",
+  "text": "Lesní obora Lesů města Brna o rozloze 327 hektarů na západním okraji města."
+ },
+ "r5886133": {
+  "name": "naučná stezka Holedná",
+  "rename": "Naučná stezka Holedná",
+  "text": "Naučná stezka lesy Holedné na okraji Brna."
+ },
+ "n6898538385": {
+  "name": "Lipa sp.",
+  "skip": true,
+  "reason": "nesmyslný název vyhlídky, žádné informace"
+ },
+ "r3448267": {
+  "name": "Naučná stezka lesnická",
+  "text": "Lesnická naučná stezka Lesů města Brna, která vede ke Kamenné kolonii a do Bohunic."
+ },
+ "w55934412": {
+  "name": "Větrný mlýn Rudice",
+  "rename": "Větrný mlýn v Rudici",
+  "text": "Kamenný větrný mlýn z roku 1865 s malým muzeem o jeskyních, minerálech a místním hornictví."
+ },
+ "n953791082": {
+  "name": "Rudické propadání",
+  "text": null
+ },
+ "n9837034128": {
+  "name": "jeskyně Hospoda",
+  "skip": true,
+  "reason": "vchod u Rudického propadání, duplicitní a bez informací o přístupnosti"
+ },
+ "r4112650": {
+  "name": "Naučná stezka Jedovnické rybníky – Rudické propadání",
+  "text": "Naučná stezka od Jedovnických rybníků k Rudickému propadání."
+ },
+ "n9844812183": {
+  "name": "Tipeček",
+  "text": "Kopec na území Jedovnic vysoký 544 metrů."
+ },
+ "n1200431601": {
+  "name": "Klostermannova studánka",
+  "rename": "Studánka Karla Klostermanna",
+  "text": "Studánka u Habrůvky pojmenovaná po spisovateli Karlu Klostermannovi."
+ },
+ "w92372097": {
+  "name": "Děvičky",
+  "rename": "Zřícenina Děvičky",
+  "text": "Zřícenina královského hradu ze 13. století na vápencové skále, viditelná zdaleka nad celou Pálavou."
+ },
+ "r5814108": {
+  "name": "naučná stezka Děvín",
+  "rename": "Naučná stezka Děvín",
+  "text": "Naučná stezka přes vrch Děvín na Pálavě."
+ },
+ "n3805382859": {
+  "name": "Děvín",
+  "text": "Vrchol Pavlovských vrchů (550 m) v národní přírodní rezervaci, na jeho hřbetu stojí zřícenina Děvičky."
+ },
+ "n5487028951": {
+  "name": "Dub u vstupu na Moravské náměstí",
+  "text": "Památný dub letní na kraji Moravského náměstí v centru Brna."
+ },
+ "n12640484037": {
+  "name": "Planýrka",
+  "text": null
+ },
+ "w1364985139": {
+  "name": "Kozí zahrada",
+  "text": "Malá zahrada s kozami, které si děti mohou prohlédnout zblízka."
+ },
+ "n4806413592": {
+  "name": "Ořešák černý na Štefánikově",
+  "text": "Památný ořešák černý s kmenem o obvodu přes 3 metry."
+ },
+ "n213195567": {
+  "name": "Kraví hora",
+  "text": "Brněnský kopec s parkem, hřišti, koupalištěm a hvězdárnou s planetáriem; místní mu říkají Kravák."
+ },
+ "n7004547847": {
+  "name": "Platan nedaleko pítka v Lužánkách",
+  "text": "Mohutný památný platan v parku Lužánky s kmenem o obvodu přes 5,5 metru."
+ },
+ "n5387182890": {
+  "name": "Platan na Veveří",
+  "text": "Památný platan profesora Chudoby s kmenem o obvodu 4,75 metru."
+ },
+ "w67697806": {
+  "name": "Belveder",
+  "text": "Empírový lovecký zámeček Lichtenštejnů z let 1802–1806 na Liščím vršku u Valtic, dnes s kavárnou."
+ },
+ "n7125752581": {
+  "name": "Chrastiny",
+  "text": "Vrch nad Valticemi vysoký 292 metrů."
+ },
+ "r5817156": {
+  "name": "naučná stezka Věstonická nádrž",
+  "rename": "Naučná stezka Věstonická nádrž",
+  "text": "Naučná stezka podél Věstonické nádrže mezi Dolními Věstonicemi a Pasohlávkami."
+ },
+ "n4958610657": {
+  "name": "Pavlov",
+  "skip": true,
+  "reason": "holý název obce u vyhlídky, žádné informace"
+ },
+ "w35431711": {
+  "name": "Kozí hrádek",
+  "text": "Pozdně gotická dělostřelecká věž z 15. století na Kozím vrchu nad Mikulovem, dnes i vyhlídka."
+ },
+ "n4934504012": {
+  "name": "Svatý kopeček",
+  "text": null
+ },
+ "n3668600162": {
+  "name": "Minizoo",
+  "rename": "Minizoo Mikulov",
+  "text": "Malá zoo se zvířaty, která si děti mohou prohlédnout zblízka."
+ },
+ "r5814109": {
+  "name": "Vinařská naučná stezka Mikulov",
+  "text": "Naučná stezka vinicemi pod Pálavou z Mikulova přes Bavory do Dolních Věstonic, Pavlova a Klentnice."
+ },
+ "r16238940": {
+  "name": "Naučná stezka Po stopách novokřtěnců - 5 zastavení",
+  "rename": "Naučná stezka Po stopách novokřtěnců",
+  "text": "Krátká naučná stezka s pěti zastaveními o historii novokřtěnců v Mikulově."
+ },
+ "w1081076412": {
+  "name": "Komec",
+  "rename": "Rozhledna Komec",
+  "text": "Rozhledna v komíně bývalé kotelny v Komárově, na ochoz ve výšce 25 metrů vede 134 schodů."
+ },
+ "n8118420029": {
+  "name": "Červený kopec",
+  "text": "Kopec nad údolím Svratky se stepními stráněmi a národní přírodní památkou."
+ },
+ "n12192957002": {
+  "name": "Dub před kostelem sv. Jiljí",
+  "text": "Památný dub letní před kostelem sv. Jiljí s kmenem o obvodu 3,6 metru."
+ },
+ "n3021935527": {
+  "name": "Cigánská",
+  "rename": "Cigánská jeskyně",
+  "text": "Volně přístupná jeskyně u silnice na Macochu se stropními otvory, kudy kdysi unikal kouř z ohnišť."
+ },
+ "n2407357419": {
+  "name": "Koňský spád",
+  "text": "Vyhlídka do hlubokého údolí Pustého žlebu, asi půl kilometru od propasti Macocha."
+ },
+ "n3021937734": {
+  "name": "Vandrácká",
+  "rename": "Vandrácká jeskyně",
+  "text": null
+ },
+ "r3120089": {
+  "name": "naučná stezka Macocha – stezka Jana Šmardy",
+  "rename": "Naučná stezka Macocha – stezka Jana Šmardy",
+  "text": "Naučná stezka v okolí propasti Macocha v Moravském krasu."
+ },
+ "n5324389793": {
+  "name": "Babyka u Suchdolu",
+  "text": "Památný javor babyka u Suchdolu v Moravském krasu."
+ },
+ "r1860224": {
+  "name": "Naučná stezka Umění bez hranic",
+  "text": null
+ },
+ "n7175841401": {
+  "name": "Stará hora",
+  "text": "Vrch v Pavlovských vrších vysoký 351 metrů."
+ },
+ "n6284944181": {
+  "name": "Žitného",
+  "rename": "Žitného jeskyně",
+  "text": "Jeskyně v Křtinském údolí, známá nálezy dokladů pravěkého osídlení."
+ },
+ "n8440806238": {
+  "name": "Drátenická jeskyně - zadní vstup",
+  "rename": "Drátenická jeskyně (zadní vstup)",
+  "text": "Volně přístupný vchod do Drátenické jeskyně s cihlovým přepažením; v zimě tu ze země rostou ledové krápníky."
+ },
+ "n8740002303": {
+  "name": "Rytířská jeskyně",
+  "text": "Jeskyně v Suchém žlebu, kde ve 13. až 15. století stál jediný jeskynní hrad v Česku."
+ },
+ "n944541471": {
+  "name": "Blansek",
+  "rename": "Zřícenina Blansek",
+  "text": "Zřícenina biskupského hradu ze 13. století nad údolím Punkvy, naproti vchodu do Punkevních jeskyní."
+ },
+ "n8740002303x": {
+  "name": "Zbojnická jeskyně",
+  "text": null
+ },
+ "n918306251": {
+  "name": "Horní můstek",
+  "rename": "Horní můstek nad Macochou",
+  "text": "Bezbariérový vyhlídkový můstek s výhledem do propasti Macocha."
+ },
+ "n388230163": {
+  "name": "Dolní můstek",
+  "rename": "Dolní můstek nad Macochou",
+  "text": "Nižší vyhlídkový můstek s pohledem do hlubin propasti Macocha."
+ },
+ "r3176318": {
+  "name": "Naučná stezka Hanýsek",
+  "text": null
+ },
+ "r5616114": {
+  "name": "naučná stezka Bělásek",
+  "rename": "Naučná stezka Bělásek",
+  "text": "Naučná stezka mezi Bělou u Jevíčka a Jevíčkem."
+ },
+ "n5275905397": {
+  "name": "borovice černá rakouská - strom roku 2014 CZ",
+  "rename": "Opatovická borovice",
+  "text": "Asi 250 let stará borovice černá se sedmi kmeny v zámeckém parku, vítěz ankety Strom roku 2014."
+ },
+ "r1715972": {
+  "name": "Zámek Milotice",
+  "text": "Barokní zámek s francouzskou zahradou, oranžerií a bažantnicí s loveckým pavilonem."
+ },
+ "n1403269180": {
+  "name": "Hrádek Ranšperk",
+  "text": null
+ },
+ "w249172978": {
+  "name": "Větrný mlýn",
+  "skip": true,
+  "reason": "součást areálu muzea v přírodě Rymice"
+ },
+ "r21141": {
+  "name": "Zámek Holešov",
+  "text": "Raně barokní zámek z doby kolem roku 1674 s francouzským parkem a vodními kanály."
+ },
+ "n7650049888": {
+  "name": "zřícenina hradu Křídlo",
+  "rename": "Zřícenina hradu Křídlo",
+  "text": "Zřícenina hradu na skalnatém ostrohu vrchu Barvínek v Hostýnských vrších nad údolím Rusavy."
+ },
+ "n10067375148": {
+  "name": "Rozhledna Kurovický lom",
+  "text": null
+ },
+ "n3582880693": {
+  "name": "Rozhledna Šrotík (Maják)",
+  "text": null
+ },
+ "n822897593": {
+  "name": "Rozhledna Rovnina",
+  "text": "Ocelová příhradová věž vysoká necelých 50 metrů, na vyhlídkovou plošinu vede 127 schodů."
+ },
+ "n13736741188": {
+  "name": "Výšina sv. Metoděje",
+  "text": null
+ },
+ "n4320386632": {
+  "name": "Marie",
+  "rename": "Pramen Marie",
+  "text": "Luhačovický minerální pramen, ze kterého se můžete napít."
+ },
+ "w433184255": {
+  "name": "Oranžové hřiště",
+  "text": null
+ },
+ "w196689974": {
+  "name": "Jurkovičova rozhledna",
+  "text": "Rozhledna z roku 2012 na Karlově kopci nad Valašským muzeem v přírodě, vysoká přes 31 metrů."
+ },
+ "w231856780": {
+  "name": "Větrný mlýn z Kladník",
+  "skip": true,
+  "reason": "součást areálu Valašského muzea v přírodě"
+ },
+ "w487643183": {
+  "name": "Zvonice z Lužné",
+  "skip": true,
+  "reason": "součást areálu Valašského muzea v přírodě"
+ },
+ "n4805087401": {
+  "name": "Zvonička z Vrbětic",
+  "skip": true,
+  "reason": "součást areálu Valašského muzea v přírodě"
+ },
+ "r4475780": {
+  "name": "Naučná stezka Hradisko",
+  "text": "Naučná stezka Správy CHKO Beskydy kousek od Rožnova pod Radhoštěm."
+ },
+ "n433443922": {
+  "name": "Těšanská lípa",
+  "text": "Památná lípa vysoká 28 metrů s obvodem kmene skoro 4,8 metru."
+ },
+ "r3415509": {
+  "name": "zámek Kvasice",
+  "rename": "Zámek Kvasice",
+  "text": null
+ },
+ "n4863712521": {
+  "name": "hrad Hulín",
+  "rename": "Zřícenina hradu Hulín",
+  "text": null
+ },
+ "w1445777548": {
+  "name": "Tanečnice (obléhací bašta)",
+  "text": "Pozůstatky obléhací bašty kousek od hradu Lukov."
+ },
+ "n9665815002": {
+  "name": "Dub u Včelínku",
+  "text": "Památný dub vysoký 24 metrů s obvodem kmene 4,4 metru."
+ },
+ "n12861134138": {
+  "name": "Ptačí pozorovatelna u Kozmic",
+  "text": "Dřevěná ptačí pozorovatelna, odkud můžete v klidu sledovat ptáky."
+ },
+ "w71379246": {
+  "name": "Zámek Šilheřovice",
+  "text": null
+ },
+ "n7556324083": {
+  "name": "Zřícenina mostu v zámeckém parku Dobroslavice",
+  "text": null
+ },
+ "r19362025": {
+  "name": "Geologická naučná stezka Skotnice",
+  "text": "Geologická naučná stezka dlouhá asi 1,5 km, o kterou se stará Geopark Podbeskydí."
+ },
+ "r21139092": {
+  "name": "Naučná stezka Orlová",
+  "text": null
+ },
+ "n8150751646": {
+  "name": "Důl Žofie",
+  "text": "Bývalý černouhelný hlubinný důl, připomínka hornické minulosti kraje."
+ },
+ "n12633650396": {
+  "name": "Boží muka u bývalého zámku",
+  "skip": true,
+  "reason": "drobná sakrální památka, pro rodinu nic k vidění"
+ },
+ "n2495966681": {
+  "name": "Zámek Dolní Lutyně",
+  "text": null
+ },
+ "n2288384331": {
+  "name": "Vyhlídka na Beskydy",
+  "text": "Vyhlídka s pohledem na hřebeny Beskyd."
+ },
+ "n1431939599": {
+  "name": "Zámek Šumbark",
+  "text": null
+ },
+ "r2347899": {
+  "name": "Naučná stezka Janáčkův chodníček",
+  "text": "Naučná stezka Klubu českých turistů začínající kousek od hradu Hukvaldy."
+ },
+ "r2347898": {
+  "name": "Naučná stezka Hůrky",
+  "text": "Naučná stezka Klubu českých turistů v okolí Hukvald."
+ },
+ "n1539221827": {
+  "name": "Kazničov",
+  "text": "Zalesněný pahorek vysoký 601 metrů nedaleko Hukvald."
+ },
+ "w532208391": {
+  "name": "Zřícenina kaple sv. Jeronýma",
+  "text": "Zřícenina kaple sv. Jeronýma na území Veveří."
+ },
+ "w220708048": {
+  "name": "Zámek Paskov",
+  "text": null
+ },
+ "n2057547841": {
+  "name": "Bezručova vyhlídka",
+  "text": "Vyhlídka na vrchu Černá zem v Sedlišti."
+ },
+ "n10314515115": {
+  "name": "Nová Radnice",
+  "rename": "Vyhlídková věž Nové radnice",
+  "text": "Vyhlídka z 85 metrů vysoké věže ostravské Nové radnice, kam vyjedete i výtahem."
+ },
+ "n963991000": {
+  "name": "VN Olešná – Místek",
+  "rename": "Vodní nádrž Olešná",
+  "text": "Přírodní koupání ve vodní nádrži Olešná ve Frýdku-Místku."
+ },
+ "n4512281119": {
+  "name": "Štandl",
+  "text": "Kopec vysypaný z hlušiny, tzv. výsypka, na území Sviadnova."
+ },
+ "w363391582": {
+  "name": "Dopravní hřiště",
+  "text": "Dopravní hřiště, kde si děti vyzkouší jízdu podle značek."
+ },
+ "n4581944960": {
+  "name": "Pece k pálení vápna",
+  "rename": "Vendryňské vápenky",
+  "text": "Kamenné pece na pálení vápna z počátku 19. století."
+ },
+ "w51177133": {
+  "name": "Zámek Konská",
+  "text": null
+ },
+ "w1491462351": {
+  "name": "Ptačí pozorovatelna Girov",
+  "text": "Dřevěná ptačí pozorovatelna v obci Hrádek, odkud můžete sledovat ptáky."
+ },
+ "n1373990523": {
+  "name": "Radniční věž",
+  "rename": "Radniční věž ve Frenštátu",
+  "text": "Radniční věž na náměstí ve Frenštátu pod Radhoštěm, ze které je výhled na město."
+ },
+ "n8355806534": {
+  "name": "Markův kopec",
+  "text": "Kopec nad Frenštátem s kruhovým výhledem do okolí."
+ },
+ "n6145790473": {
+  "name": "Věž sv. Martina",
+  "text": null
+ },
+ "n3009157574": {
+  "name": "Lipka",
+  "rename": "Lípa U Lipky",
+  "text": null
+ },
+ "w167874475": {
+  "name": "Zvonička na Horečkách",
+  "text": null
+ },
+ "w411790513": {
+  "name": "Štramberská trúba",
+  "text": "Válcová věž někdejšího hradu Štramberk, dnes rozhledna s výhledem na město."
+ },
+ "w140132322": {
+  "name": "Rozhledna Bílá hora",
+  "text": "Rozhledna vysoká 43 metrů na vrcholu Bílé hory mezi Štramberkem a Kopřivnicí."
+ },
+ "n10059114187": {
+  "name": "Vyhlídkové místo na Štramberk",
+  "text": "Vyhlídka s pohledem na Štramberk."
+ },
+ "n11534688649": {
+  "name": "Rudý",
+  "rename": "Skála Rudý",
+  "text": "Skalní útvar kousek od Štramberka."
+ },
+ "n894526038": {
+  "name": "Bílá hora",
+  "skip": true,
+  "reason": "duplicita s Rozhlednou Bílá hora na vrcholu"
+ },
+ "n338411564": {
+  "name": "Kotouč",
+  "text": "Kopec u Štramberka vysoký 519 metrů."
+ },
+ "w430409616": {
+  "name": "Šostýn",
+  "rename": "Zřícenina hradu Šostýn",
+  "text": "Zřícenina hradu na kopci nad Kopřivnicí."
+ },
+ "n3929655612": {
+  "name": "Ořech Leopolda Víchy",
+  "text": "Památný strom, ořešák černý, v Kopřivnici."
+ },
+ "n3711926246": {
+  "name": "Englišova vyhlídka",
+  "text": null
+ },
+ "w211186675": {
+  "name": "Betonové hřiště",
+  "text": null
+ },
+ "n675548306": {
+  "name": "Přerovec",
+  "rename": "Hrádek Přerovec",
+  "text": "Pozůstatky hrádku v Nových Sedlicích, chráněné jako kulturní památka."
+ },
+ "n10871708344": {
+  "name": "Vyhlídková plošina Krásné Pole - Okno do krajiny",
+  "text": "Vyhlídková plošina z roku 2021, která otevírá výhled do krajiny."
+ },
+ "w55877349": {
+  "name": "Zámek Kyjovice",
+  "skip": true,
+  "reason": "dnes domov důchodců, veřejnosti nepřístupný"
+ },
+ "n922400501": {
+  "name": "Schloss Witkowitz",
+  "rename": "Rothschildův zámek",
+  "text": "Empírový zámek bankéře Salomona Rothschilda z let 1847–1848, nejstarší dochovaná budova ve Vítkovicích."
+ },
+ "n2495938893": {
+  "name": "Bolt Tower",
+  "text": "Vyhlídka ve výšce 73 metrů s rozhledem po industriálních Vítkovicích."
+ },
+ "n338453982": {
+  "name": "Starojičínský hrad",
+  "text": "Zřícenina hradu z přelomu 12. a 13. století se zrekonstruovanou věží, v níž je výstava zbroje a dobových dokumentů."
+ },
+ "w127903895": {
+  "name": "Lešná",
+  "rename": "Zámek Lešná",
+  "text": "Barokně-klasicistní zámek Kinských ze 17. století s pokoji s malovanými stropy a zhruba sedmihektarovým parkem."
+ },
+ "w52565482": {
+  "name": "Sobkův palác",
+  "skip": true,
+  "reason": "obytný dům, nic k prohlídce"
+ },
+ "n2899920414": {
+  "name": "Výhled na celou Ostravu",
+  "text": "Vyhlídkové místo, odkud je vidět na celou Ostravu."
+ },
+ "n1950430349": {
+  "name": "Halda Ema",
+  "text": "Stále prohořívající halda z důlní hlušiny, z jejíhož vrcholu je vidět Ostrava, Beskydy, Jeseníky i Polsko."
+ },
+ "n2276226723": {
+  "name": "Medvědí skála",
+  "text": null
+ },
+ "n2276060109": {
+  "name": "Winklerova zvonice",
+  "text": null
+ },
+ "n3506000862": {
+  "name": "rozhledna Olšová",
+  "rename": "Rozhledna Olšová",
+  "text": "Volně přístupná rozhledna vysoká 17 metrů."
+ },
+ "n1255538055": {
+  "name": "rozhledna Kanihůra",
+  "text": "Železobetonová věž s plošinou ve výšce 25 metrů, odkud je vidět na Beskydy s Lysou horou, Radhošť i letiště Mošnov."
+ },
+ "n8281614949": {
+  "name": "Štola Nový Svět B",
+  "rename": "Flascharův důl",
+  "text": "Bývalý břidlicový důl u Oder s asi 400 metry zpřístupněných chodeb a zvrásněnou vrstvou břidlice; v zimě v něm spí netopýři."
+ },
+ "n13607316545": {
+  "name": "Strom svobody",
+  "text": "Památná lípa malolistá v Jablunkově, chráněná jako památný strom."
+ },
+ "w1436461010": {
+  "name": "Dětské hřiště Mlýnská",
+  "text": "Dětské hřiště kousek od muzea, kde se děti mohou proběhnout."
+ },
+ "w246516454": {
+  "name": "Rozhledna Tetřev",
+  "text": "Zděná rozhledna z bývalého vodojemu na Čerchlaném Beskydu, po 40 schodech je výhled na vrcholy Beskyd."
+ },
+ "w322553714": {
+  "name": "Obora Bahenec",
+  "text": null
+ },
+ "n10092514730": {
+  "name": "Chacharova vyhlídka",
+  "text": null
+ },
+ "n625968401": {
+  "name": "halda Ema",
+  "rename": "Halda Ema",
+  "text": "Stále prohořívající halda z důlní hlušiny, z jejíhož vrcholu je vidět Ostrava, Beskydy, Jeseníky i Polsko."
+ },
+ "r3437302": {
+  "name": "Zámek Bartošovice",
+  "text": "Barokní zámek přestavěný v neorenesančním stylu, s výstavní expozicí, parkem a zámeckou naučnou stezkou."
+ },
+ "n2847134715": {
+  "name": "Bartošovický platan",
+  "text": "Nejmohutnější platan v Česku, vysoký přes 36 metrů s korunou širokou přes 40 metrů, roste u zámku od 19. století."
+ },
+ "w1424240903": {
+  "name": "Dančí obora Karviná",
+  "text": "Obora s daňky kousek od zámku Fryštát."
+ },
+ "r6843073": {
+  "name": "Zámek Chotěbuz",
+  "skip": true,
+  "reason": "chátrající zámek, veřejnosti nepřístupný"
+ },
+ "w172042318": {
+  "name": "Rozhledna na Hraničním vrchu",
+  "text": "Ocelová příhradová rozhledna z roku 2011 se 149 schody a výhledem na Město Albrechtice a okolní vrcholy."
+ },
+ "n4907045922": {
+  "name": "Zátor",
+  "text": "Zbytky středověkého opevněného hradiště, ke kterým vede turistická cesta."
+ },
+ "r6361034": {
+  "name": "zámek Linhartovy",
+  "rename": "Zámek Linhartovy",
+  "text": "Renesanční zámek s nárožní věží a jedním z nejstarších parků v kraji; uvnitř obrazárna, keramika i staré šicí stroje."
+ },
+ "n3507745879": {
+  "name": "Dub v Kuníně",
+  "text": "Památný dub letní starý asi 330 let, s obvodem kmene přes pět metrů."
+ },
+ "n2481602280": {
+  "name": "zámek Hukovice",
+  "skip": true,
+  "reason": "přestavěn na byty, nepřístupný"
+ },
+ "n9610976319": {
+  "name": "Rozhledna Blahutovice",
+  "text": "Dřevěno-ocelová rozhledna z roku 2021 s výhledem na Moravskou bránu, Hostýnské vrchy i Radhošť."
+ },
+ "n7914189790": {
+  "name": "Dub u Odry",
+  "text": "Památný dub letní starý asi 275 let u řeky Odry v CHKO Poodří, přímo u turistické a cyklistické trasy."
+ },
+ "n9290383756": {
+  "name": "Hatěná cesta",
+  "skip": true,
+  "reason": "nejasný objekt bez informací"
+ },
+ "r6046230": {
+  "name": "Naučná stezka Františka Palackého",
+  "text": "Zeleně značená naučná stezka pojmenovaná po Františku Palackém."
+ },
+ "n3953202195": {
+  "name": "Mendelův buk",
+  "rename": "Mendlův buk",
+  "text": "Památný buk lesní nedaleko Nového Jičína."
+ },
+ "r7212894": {
+  "name": "naučná stezka Montánní krajina Krušných hor",
+  "rename": "Naučná stezka Montánní krajina Krušných hor",
+  "text": "Okružní naučná stezka dlouhá asi 10,5 km, která vás provede hornickou krajinou Krušných hor kolem Jáchymova."
+ },
+ "w62154070": {
+  "name": "Rozhledna Diana",
+  "text": "Čtyřicet metrů vysoká rozhledna na Výšině přátelství nad lázeňským centrem Karlových Varů, nahoru vede 150 schodů."
+ },
+ "n3639543570": {
+  "name": "rozestavěná lanová dráha  Tži kříže",
+  "rename": "Nedostavěná dráha na Tři kříže",
+  "text": "Pozůstatky nikdy nedokončené dráhy, která měla vozit lidi z Vřídelní ulice na vrch Tři kříže."
+ },
+ "w495169699": {
+  "name": "Goethova vyhlidka",
+  "rename": "Goethova vyhlídka",
+  "text": "Cihlová rozhledna z roku 1889 nad Karlovými Vary, kterou navrhli vídeňští architekti Fellner a Helmer."
+ },
+ "w62201474": {
+  "name": "vyhlídka Karla IV.",
+  "rename": "Vyhlídka Karla IV.",
+  "text": "Památkově chráněná rozhledna na Hamerském vrchu mezi Grandhotelem Pupp a Galerií umění."
+ },
+ "n737158744": {
+  "name": "Altán Camera Obscura",
+  "text": "Vyhlídkový altán na bývalé Rudolfově výšině v lázeňských lesích pod Třemi kříži."
+ },
+ "w1389296087": {
+  "name": "Vyhořelá budova mezistanice Panorama",
+  "skip": true,
+  "reason": "duplicita s nedostavěnou dráhou na Tři kříže, vyhořelá budova"
+ },
+ "n9975133384": {
+  "name": "Žlutický dub",
+  "text": "Památný dub letní za kostelem svatého Petra a Pavla, vysoký 27 metrů a odhadem přes 300 let starý."
+ },
+ "n8664303450": {
+  "name": "Štědrý hrádek",
+  "text": "Zřícenina hradu na strmé ostrožně nad Mlýnským rybníkem nedaleko osady Borek."
+ },
+ "r2574878": {
+  "name": "zámek Chyše",
+  "rename": "Zámek Chyše",
+  "text": "Hrad přestavěný na zámek, ke kterému patří park založený už v 17. století."
+ },
+ "n4315819954": {
+  "name": "rozhledna Doubská hora",
+  "skip": true,
+  "reason": "rozhledna mimo provoz (disused)"
+ },
+ "w894108910": {
+  "name": "zřícenina kostela svatého Linharta",
+  "rename": "Zřícenina kostela svatého Linharta",
+  "text": "Zřícenina pozdně románského kostela na návrší nad bývalou středověkou osadou Obora."
+ },
+ "w742295558": {
+  "name": "Obora Linhart",
+  "text": "Obora se zvěří kousek od zříceniny kostela svatého Linharta."
+ },
+ "r7819402": {
+  "name": "naučná stezka Příroda spojuje – Svatý Linhart",
+  "rename": "Naučná stezka Příroda spojuje – Svatý Linhart",
+  "text": "Naučná stezka Lázeňských lesů Karlovy Vary, která vede k místu se zříceninou kostela svatého Linharta."
+ },
+ "n567211373": {
+  "name": "Doubská hora",
+  "text": "Hora vysoká 612 metrů ve Slavkovském lese, která se zvedá nad přehradou Březová západně od Karlových Varů."
+ },
+ "n4885103783": {
+  "name": "Tuhnické lípy",
+  "text": "Skupina památných lip v karlovarské čtvrti Tuhnice."
+ },
+ "n7392210157": {
+  "name": "Březenský vrch",
+  "text": null
+ },
+ "n3873168157": {
+  "name": "Zámek Postoloprty",
+  "text": "Zámek ze 17. století postavený na místě starší tvrze, od roku 2021 patří městu."
+ },
+ "n2601022035": {
+  "name": "Frotzelova rozhledna",
+  "text": null
+ },
+ "n3088123544": {
+  "name": "Rozhledna - Stráž Františka Josefa",
+  "rename": "Rozhledna Stráž Františka Josefa",
+  "text": null
+ },
+ "w26047702": {
+  "name": "Doubravská hora",
+  "rename": "Hrad Doubravská hora",
+  "text": "Zřícenina hradu s rozhlednou na stejnojmenném vrchu na východním okraji Teplic."
+ },
+ "n5218798021": {
+  "name": "Vyhlídková věž Jana Křtitele",
+  "text": "Vyhlídková věž kostela svatého Jana Křtitele v Teplicích."
+ },
+ "w1111805667": {
+  "name": "Opičí výběh",
+  "text": null
+ },
+ "n2451697421": {
+  "name": "Pamětní kašna Pravřídla",
+  "text": "Kašna u Hadích lázní, která připomíná teplický léčivý pramen Pravřídlo s vodou o teplotě přes 40 °C."
+ },
+ "w1119869719": {
+  "name": "Pražská - Prosetice",
+  "rename": "Dětské hřiště Prosetice",
+  "text": null
+ },
+ "w489295538": {
+  "name": "Kratochvílova rozhledna",
+  "text": "Dvanáctimetrová rozhledna v Žižkových sadech, jedna z nejníže položených rozhleden v Česku."
+ },
+ "w92142614": {
+  "name": "Kamenná Hláska",
+  "text": "Kamenná vyhlídková věž přímo na Husově náměstí v Roudnici nad Labem."
+ },
+ "n364733743": {
+  "name": "Rudný pramen",
+  "text": "Minerální pramen, podle jehož starého jména dostala Roudnice nad Labem svůj název."
+ },
+ "n6186291664": {
+  "name": "Rozhledna Doubravka",
+  "skip": true,
+  "reason": "duplicita s hradem Doubravská hora (stejné místo)"
+ },
+ "w223730738": {
+  "name": "Písečný vrch",
+  "rename": "Dětské hřiště Písečný vrch",
+  "text": null
+ },
+ "w313788167": {
+  "name": "zámek Nové Sedlo",
+  "rename": "Zámek Nové Sedlo",
+  "text": "Secesní zámek v parku na okraji obce, chráněný jako kulturní památka."
+ },
+ "n10154923152": {
+  "name": "Luna",
+  "rename": "Pramen Luna",
+  "text": "Kašna s léčivým minerálním pramenem Luna, ze kterého se smí napít v malém množství."
+ },
+ "r434413": {
+  "name": "Obora u Loun",
+  "skip": true,
+  "reason": "katastrální území, ne obora k návštěvě"
+ },
+ "r2415759": {
+  "name": "Zámek Vršovice",
+  "skip": true,
+  "reason": "pustý a nepřístupný zámek, zřícená věž"
+ },
+ "n9802589392": {
+  "name": "Bilanina jeskyně",
+  "text": null
+ },
+ "n430377167": {
+  "name": "Bořeň",
+  "text": "Skalnatý vrch vysoký 539 metrů, dominanta Bíliny a národní přírodní rezervace."
+ },
+ "n9496821997": {
+  "name": "Jilm vaz",
+  "rename": "Památný jilm v Bílině",
+  "text": "Památný jilm vaz vysoký asi 22 metrů."
+ },
+ "w262114252": {
+  "name": "Mlýn Týniště č.p. 27",
+  "skip": true,
+  "reason": "budova s číslem popisným, bez informací o přístupnosti"
+ },
+ "w825864390": {
+  "name": "Mauerschin",
+  "skip": true,
+  "reason": "zbytky bývalého statku, nic k vidění"
+ },
+ "w1565038945": {
+  "name": "Dětské hřiště víly Amálky",
+  "text": "Obecní dětské hřiště v Zubrnicích pojmenované po víle Amálce."
+ },
+ "w50236288": {
+  "name": "Hněvín",
+  "rename": "Hrad Hněvín",
+  "text": "Novogotický hrad na vrchu nad Mostem, postavený na místě původního hradu na přelomu 19. a 20. století."
+ },
+ "n3708207725": {
+  "name": "rozhledna Hněvín",
+  "skip": true,
+  "reason": "součást hradu Hněvín (duplicita)"
+ },
+ "n11887514298": {
+  "name": "Šibeník",
+  "rename": "Rozhledna Šibeník",
+  "text": "Rozhledna vysoká 26 metrů na vrchu Šibeník v Mostě."
+ },
+ "n2380591798": {
+  "name": "Široký vrch",
+  "text": "Zalesněný kopec (387 m) na okraji Mostu s vinicemi na jižním svahu."
+ },
+ "n2380591773": {
+  "name": "Ressl",
+  "text": "Nejvyšší z kopců kolem Mostu (414 m) a zároveň nejzápadnější vrch Českého středohoří."
+ },
+ "w461326347": {
+  "name": "Medvěd hnědý",
+  "skip": true,
+  "reason": "vyhlídka na medvědy uvnitř placeného zooparku"
+ },
+ "n2600112719": {
+  "name": "Dub letní",
+  "rename": "Památný dub v Lounech",
+  "text": "Památný dub letní rostoucí v Dobroměřické ulici v Lounech."
+ },
+ "w351992505": {
+  "name": "Zámek Lenešice",
+  "text": "Zámek na okraji hospodářského dvora v Lenešicích, chráněný jako kulturní památka."
+ },
+ "w54884312": {
+  "name": "Starokatolický kostel",
+  "text": "Ruina kostela z počátku 30. let 20. století s hranolovou věží, kousek od vyhlídky Bohemia."
+ },
+ "n3754881526": {
+  "name": "rozhl. Pastýřská stěna",
+  "rename": "Vyhlídka Pastýřská stěna",
+  "text": null
+ },
+ "n1916834535": {
+  "name": "Jahnova vyhlídka",
+  "text": null
+ },
+ "n2644788515": {
+  "name": "Červený vrch",
+  "text": "Vrch vysoký 314 metrů na levém břehu Labe v děčínské Přípeři."
+ },
+ "n6604595982": {
+  "name": "Pastýřská stěna",
+  "text": "Asi 160 metrů vysoká pískovcová skála nad levým břehem Labe s vyhlídkou na Děčín."
+ },
+ "w519121679": {
+  "name": "Rozhledna Sněžník",
+  "rename": "Rozhledna Děčínský Sněžník",
+  "text": "Rozhledna z roku 1864 vysoká 33 metrů na vrcholu Děčínského Sněžníku."
+ },
+ "w71124424": {
+  "name": "Blankenstein",
+  "rename": "Zřícenina hradu Blansko",
+  "text": "Zřícenina hradu na kopci ve výšce 545 metrů s výhledem do údolí Ryjického potoka a k Labi."
+ },
+ "w229015496": {
+  "name": "Kristin Hrádek",
+  "text": "Lovecký zámeček u hranic s Německem nedaleko Děčínského Sněžníku."
+ },
+ "w1063097828": {
+  "name": "Dopravní hřiště",
+  "text": null
+ },
+ "n13971818850": {
+  "name": "Bergrutsch",
+  "text": "Pozůstatky opevnění na ostrožně nad levým břehem Chomutovky v Krušných horách."
+ },
+ "r5128225": {
+  "name": "zámek Červený Hrádek",
+  "rename": "Zámek Červený Hrádek",
+  "text": "Raně barokní zámek z roku 1655, postavený na ostrožně pod Krušnými horami na místě hradu Borek."
+ },
+ "n2160020121": {
+  "name": "Špičák",
+  "text": "Zalesněný čedičový kopec (446 m) na severním okraji České Lípy."
+ },
+ "n5316961189": {
+  "name": "Pozustatek dulniho zarizeni",
+  "skip": true,
+  "reason": "neznámý pozůstatek důlní stavby bez bližších údajů"
+ },
+ "n2996323375": {
+  "name": "Ondrášův mlýn",
+  "text": null
+ },
+ "n4920958398": {
+  "name": "Jeskyně Ve Hvozdecké hoře",
+  "text": null
+ },
+ "n5343744784": {
+  "name": "Dub na Čihadle",
+  "text": "Památný dub v lese nad Javoříčkem, chráněný jako přírodní památka."
+ },
+ "n2687964499": {
+  "name": "Hemberk",
+  "rename": "Rozhledna Hemberk",
+  "text": "Vyhlídková věž na vrchu Hemberk kousek od jeskyně Na Špičáku."
+ },
+ "n2394469345": {
+  "name": "Křemenáč",
+  "text": "Zalesněný kopec nad Supíkovicemi s vrcholem ve výšce 735 metrů."
+ },
+ "n4195940310": {
+  "name": "Nízká hora",
+  "text": "Hora v Rychlebských horách vysoká 552 metrů."
+ },
+ "n336453331": {
+  "name": "Rytířská síň",
+  "skip": true,
+  "reason": "nejasný objekt, data z OSM a Wikidat si odporují"
+ },
+ "n336397281": {
+  "name": "Podkova",
+  "text": null
+ },
+ "w5116640": {
+  "name": "Zámeček Nové Zámky",
+  "text": "Barokní zámek Lichtenštejnů z roku 1690 s empírovými fasádami a anglickým parkem; uvnitř je dnes sociální ústav."
+ },
+ "n296963009": {
+  "name": "Čertův Most",
+  "text": null
+ },
+ "n13181542604": {
+  "name": "Mladečská lípa",
+  "text": "Památná lípa vysoká 26 metrů, jejíž kmen má obvod 6,5 metru."
+ },
+ "n1610129320": {
+  "name": "Vyhlídka u sv. Jana",
+  "rename": "Vyhlídka u sv. Jana Nepomuckého",
+  "text": "Vyhlídka nad Hranicemi se sochou svatého Jana Nepomuckého."
+ },
+ "n3346108243": {
+  "name": "Zřícenina hradu Svrčov",
+  "text": "Zbytky hradu ze 14. století se základy paláce a hradeb a s vyhlídkou do údolí Bečvy."
+ },
+ "r2837386": {
+  "name": "naučná stezka Přerovským luhem",
+  "rename": "Naučná stezka Přerovským luhem",
+  "text": "Naučná stezka lužním lesem u Bečvy hned za Přerovem."
+ },
+ "r2840002": {
+  "name": "naučná stezka Přerovským luhem (zkrácená trasa)",
+  "skip": true,
+  "reason": "duplicita, zkrácená varianta stejné stezky"
+ },
+ "w427356554": {
+  "name": "Rákosníčkovo hřiště",
+  "text": "Veřejné dětské hřiště pojmenované po Rákosníčkovi, kousek od muzea."
+ },
+ "w52937563": {
+  "name": "Palác Podstatských z Prusinovic",
+  "skip": true,
+  "reason": "obytný dům, není co navštívit"
+ },
+ "w52937342": {
+  "name": "Hauenschildův palác",
+  "skip": true,
+  "reason": "obytný dům, není co navštívit"
+ },
+ "r4089623": {
+  "name": "Naučná stezka Kol-kolem Olomouce",
+  "text": "Naučná stezka s informačními tabulemi, která vede okolím Olomouce."
+ },
+ "n14265140696": {
+  "name": "Jilm na Charkovské",
+  "rename": "Jilm na Charkovské ulici",
+  "text": "Asi 120 let starý a 24 metrů vysoký památný jilm, který roste uprostřed sídliště mezi paneláky."
+ },
+ "n317301995": {
+  "name": "Platan Rimickych",
+  "rename": "Platan Římských",
+  "text": "Památný platan v Uničově, kousek od Šatlavy."
+ },
+ "n2371689275": {
+  "name": "Starý rudný důl Barbora",
+  "text": null
+ },
+ "n81890652": {
+  "name": "Zámek Úsov",
+  "text": "Gotický hrad ze 13. století přestavěný na zámek, uvnitř je lovecko-lesnické muzeum s parožím a vycpanými zvířaty."
+ },
+ "w1553934530": {
+  "name": "Vodohrátky",
+  "text": "Veřejné vodní hřiště, kde si děti můžou hrát s vodou."
+ },
+ "n12209798309": {
+  "name": "Vyhlídka na vodní nádrž Plumlov",
+  "text": "Vyhlídka na Plumlovskou přehradu."
+ },
+ "n14107572425": {
+  "name": "U Lópežnika",
+  "text": "Veřejné ohniště, kde si můžete opéct buřty."
+ },
+ "n3390269472": {
+  "name": "Mlýn Tovačov",
+  "text": "Bývalý vodní mlýn a pila v Tovačově."
+ },
+ "n11653238794": {
+  "name": "Ornitologická pozorovatelna",
+  "text": "Pozorovatelna, ze které můžete sledovat ptáky u Tovačova."
+ },
+ "w148639338": {
+  "name": "Zámek Polkovice",
+  "text": null
+ },
+ "n3647395814": {
+  "name": "Bývalý most",
+  "skip": true,
+  "reason": "zaniklý most zbořený za 2. světové války"
+ },
+ "n2789301688": {
+  "name": "Černotínské jeskyně",
+  "text": null
+ },
+ "n12964102102": {
+  "name": "Jeskyně v Temných skalách",
+  "text": null
+ },
+ "n2304228329": {
+  "name": "Svatý Kopeček",
+  "rename": "Vyhlídka Svatý Kopeček",
+  "text": "Bezbariérová vyhlídka ze Svatého Kopečku do krajiny, kam dojedete i s kočárkem."
+ },
+ "n7374118138": {
+  "name": "Vyhlídka pod Barabášem",
+  "text": "Vyhlídka nad Zlínem pod vrchem Barabáš."
+ },
+ "n4866298710": {
+  "name": "Památný tis",
+  "rename": "Tis v Podzámecké zahradě",
+  "text": "Památný tis v Podzámecké zahradě v Kroměříži."
+ },
+ "n13374569894": {
+  "name": "Veřejné ohniště",
+  "text": "Veřejné ohniště v Kroměříži, kde si můžete opéct buřty."
+ },
+ "w33709789": {
+  "name": "Terárium Modrá",
+  "text": "Terárium kousek od archeoskanzenu v Modré."
+ },
+ "n428906417": {
+  "name": "rozhledna Modrá - Židoviny",
+  "rename": "Rozhledna Modrá – Židoviny",
+  "text": "Dřevěná rozhledna vysoká 11 metrů nad obcí Modrá."
+ },
+ "w224275502": {
+  "name": "Baboňák",
+  "text": "Přírodní koupaliště na jezírku kousek od archeoskanzenu."
+ },
+ "r6462613": {
+  "name": "naučná stezka Nivnicka",
+  "rename": "Naučná stezka Nivnicka",
+  "text": "Naučná stezka okolím Nivnice."
+ },
+ "w846537468": {
+  "name": "Hřiště u Horní školy",
+  "text": "Veřejné dobrodružné hřiště pro děti od tří let."
+ },
+ "n7938312522": {
+  "name": "základy zámečku Pepčín",
+  "rename": "Pepčín",
+  "text": "Místo pětipatrového zámečku z let 1903–1905, zbořeného roku 1981; dnes oblíbený cíl výletů."
+ },
+ "n4264552011": {
+  "name": "Rozhledna Obecnice",
+  "text": "Volně přístupná rozhledna Obecnice."
+ },
+ "w282652194": {
+  "name": "zámek Strání",
+  "skip": true,
+  "reason": "dnes hotel, prohlídky nejsou"
+ },
+ "w58107789": {
+  "name": "zámek Kinských - Krásno nad Bečvou",
+  "text": "Zámek z let 1802–1803 s expozicí Muzea regionu Valašsko a anglickým parkem s Jurkovičovým altánem."
+ },
+ "n4861468774": {
+  "name": "hrad Arnoltovice",
+  "rename": "Zřícenina hradu Arnoltovice",
+  "text": "Zbytky hradu Arnoltovice nedaleko Valašského Meziříčí."
+ },
+ "r4639162": {
+  "name": "Naučná stezka zámecký park",
+  "text": "Naučná stezka zámeckým parkem u zámku Kinských."
+ },
+ "n778586843": {
+  "name": "Helštýn",
+  "text": "Vrch s vyhlídkou nad Valašským Meziříčím, památníkem obětem válek a památnými lipami."
+ },
+ "w977511131": {
+  "name": "Rozhledna U Cyrila Bureše",
+  "text": "Dřevěná rozhledna vysoká 20 metrů na Královci nad Valašskými Klobouky."
+ },
+ "n7778336266": {
+  "name": "Antický chrám",
+  "text": null
+ },
+ "r6459658": {
+  "name": "Naučná stezka Tesák",
+  "text": null
+ },
+ "n7104933379": {
+  "name": "Tkadlečkova babyka",
+  "text": "Památný javor babyka nad Vsetínem."
+ },
+ "w1524871977": {
+  "name": "Rozhledna Floriánka",
+  "text": "Dřevěná rozhledna z roku 2013 s výhledem na Bílé Karpaty, Chřiby, hrad Buchlov a za dobrého počasí i na Pálavu."
+ },
+ "r2848742": {
+  "name": "tvrz Hluk",
+  "rename": "Tvrz Hluk",
+  "text": "Tvrz připomínaná už roku 1303, ve věži má dnes muzeum."
+ },
+ "n10693896905": {
+  "name": "Aloiska",
+  "rename": "Pramen Aloiska",
+  "text": "Nejstarší dosud využívaný luhačovický pramen, pojmenovaný roku 1830 po hraběnce Aloisii Serényiové."
+ },
+ "r2726371": {
+  "name": "Naučná stezka Královec",
+  "text": "Okružní naučná stezka z Valašských Klobouk na Královec."
+ },
+ "n11381384616": {
+  "name": "Zvonička Trhovisko",
+  "text": null
+ },
+ "w44808046": {
+  "name": "Zámek Pohořelice",
+  "skip": true,
+  "reason": "dnes domov pro seniory, prohlídky nejsou"
+ },
+ "n5064675402": {
+  "name": "Rozhledna Miloňová",
+  "text": "Volně přístupná dřevěná rozhledna z roku 2012."
+ },
+ "w260755676": {
+  "name": "Zámek Kosova Hora",
+  "text": "Renesanční zámek v centru obce Kosova Hora nedaleko Sedlčan."
+ },
+ "w82433354": {
+  "name": "zámek Mělník",
+  "rename": "Zámek Mělník",
+  "text": "Hrad přestavěný na zámek na vrchu nad Labem, jedna z dominant Mělníka."
+ },
+ "n3863097003": {
+  "name": "Zámek Komařice",
+  "text": "Renesanční zámek, který v 16. století vznikl přestavbou staré středověké tvrze."
+ },
+ "w83686493": {
+  "name": "Josefova věž",
+  "rename": "Rozhledna Josefova věž na Kleti",
+  "text": "Dvacetimetrová kamenná rozhledna na vrcholu Kleti (1084 m) nad Českým Krumlovem, hned vedle Tereziiny chaty."
+ },
+ "n7050505704": {
+  "name": "Hamerský mlýn",
+  "text": "Vodní mlýn ve Starých Dobrkovicích přestavěný z někdejšího hamru, s barokní mlýnicí."
+ },
+ "r14762263": {
+  "name": "Naučná stezka Dubík",
+  "text": null
+ },
+ "n720599474": {
+  "name": "Příběnice",
+  "rename": "Zřícenina hradu Příběnice",
+  "text": "Zřícenina rozlehlého hradu ze 13. století na ostrožně, kterou obtéká meandr Lužnice."
+ },
+ "r435923": {
+  "name": "Obora u Maršova",
+  "skip": true,
+  "reason": "katastrální území, ne cíl výletu"
+ },
+ "n1258912900": {
+  "name": "kaolinový důl Orty",
+  "skip": true,
+  "reason": "důl je zatím nepřístupný (otevření plánováno na 2028)"
+ },
+ "n4597768740": {
+  "name": "Zámek Doubravice (nepříst.)",
+  "skip": true,
+  "reason": "nepřístupné"
+ },
+ "n13014994766": {
+  "name": "Tvrz Tetourů z Tetova (zaniklá)",
+  "skip": true,
+  "reason": "zaniklá tvrz, dnes chalupy"
+ },
+ "n11280297340": {
+  "name": "Hrádek u Ostrova",
+  "text": "Vrch Tumberg nad vsí Ostrov s kaplí Panny Marie Pomocné, kde ve 13. století stával hrádek."
+ },
+ "r298546": {
+  "name": "Hrad Rožmberk",
+  "text": "Hrad nad Vltavou, který před polovinou 13. století založil Vok z Rožmberka; dnes národní kulturní památka."
+ },
+ "w39231543": {
+  "name": "Nové purkrabství",
+  "skip": true,
+  "reason": "budova v areálu zámku Český Krumlov, bez samostatného významu"
+ },
+ "w794214514": {
+  "name": "zámek Vysoký Hrádek",
+  "rename": "Zámek Vysoký Hrádek",
+  "text": "Renesanční zámek těsně u Jaderné elektrárny Temelín, v němž sídlí její informační centrum."
+ },
+ "n3880903600": {
+  "name": "Osule - zřícenina hradu",
+  "rename": "Zřícenina hradu Osule",
+  "text": "Zřícenina nedostavěného hradu na vrchu Osule u Vitějovic se zbytky dvou věží."
+ },
+ "n783155445": {
+  "name": "Kampanova díra",
+  "skip": true,
+  "reason": "nepoužívaná štola, bez podkladů o přístupnosti"
+ },
+ "n13517834237": {
+  "name": "Karlův hrádek",
+  "text": "Zřícenina hradu na ostrožně nad levým břehem Vltavy u Purkarce, severně od Hluboké."
+ },
+ "n13770205516": {
+  "name": "Hradiště",
+  "skip": true,
+  "reason": "zaniklý hrad, jen terénní relikty"
+ },
+ "w1528602996": {
+  "name": "Zámek Olešnice",
+  "skip": true,
+  "reason": "obytná budova, bez informací o přístupnosti"
+ },
+ "n285673533": {
+  "name": "Křikava",
+  "rename": "Zřícenina hradu Křikava",
+  "text": "Zbytky hradních zdí na návrší nad Černívským rybníkem."
+ },
+ "w552674329": {
+  "name": "Nové Sedliště",
+  "rename": "Zámek Nové Sedliště",
+  "text": "Pozdně barokní zámek z konce 18. století, který založil podnikatel František Koller."
+ },
+ "r436623": {
+  "name": "Obora",
+  "skip": true,
+  "reason": "hranice obce, ne cíl výletu"
+ },
+ "n1907731404": {
+  "name": "Dolní Bělá",
+  "rename": "Zřícenina hradu Dolní Bělá",
+  "text": "Zřícenina hradu ze 14. století, kde kolem roku 1500 sídlila tlupa lapků škodících plzeňským měšťanům."
+ },
+ "w191992399": {
+  "name": "zámek Černá Hať",
+  "skip": true,
+  "reason": "hospodářský dvůr s obytným panským domem"
+ },
+ "w1215611712": {
+  "name": "Býv. Caltov",
+  "skip": true,
+  "reason": "zaniklá osada, zbylo jedno stavení"
+ },
+ "w1245674184": {
+  "name": "Lorencův mlýn",
+  "skip": true,
+  "reason": "zaniklý mlýn, dnes obytný"
+ },
+ "w122671842": {
+  "name": "zámek Chodová Planá",
+  "rename": "Zámek Chodová Planá",
+  "text": "Pseudobarokní zámek postavený v letech 1910–1911 pro rod Berchem-Heimhausenů."
+ },
+ "w41170090": {
+  "name": "Salon",
+  "rename": "Zřícenina hradu Březina",
+  "text": "Zřícenina hradu na skalnatém návrší v zámeckém parku, nad koupalištěm v Březině."
+ },
+ "r3490380": {
+  "name": "lov. zámeček Tři Trubky",
+  "rename": "Lovecký zámeček Tři Trubky",
+  "text": "Lovecký zámeček na soutoku Třítrubeckého potoka a Klabavy v CHKO Brdy, s nádrží a malou vodní elektrárnou."
+ },
+ "r7923715": {
+  "name": "Naučná stezka Vysoká - Světce",
+  "text": "Značená naučná stezka mezi Vysokou a Světcemi kousek od Tachova."
+ },
+ "w536470327": {
+  "name": "zřícenina hradu Litice",
+  "rename": "Zřícenina hradu Litice",
+  "text": "Zbytky hradeb a příkopu na ostrohu nad soutokem Litického potoka a Radbuzy."
+ },
+ "w73908187": {
+  "name": "hrad Bečov nad Teplou",
+  "rename": "Hrad a zámek Bečov nad Teplou",
+  "text": "Hrad a zámek nad hlubokým údolím řeky Teplé, obklopený lesnatými kopci; národní kulturní památka."
+ },
+ "w155395977": {
+  "name": "Bismarckova rozhledna",
+  "text": "Kamenná rozhledna z roku 1909 na Zelené hoře u Chebu, nahoru vede 72 schodů a výhled je dokola."
+ },
+ "w533158906": {
+  "name": "Hrad Starý Rybník",
+  "text": "Zřícenina gotického hradu, který v roce 1792 vyhořel, a vedle ní empírový zámek."
+ },
+ "w1008442790": {
+  "name": "Boží vyhlídka",
+  "text": "Rozhledna nad Božím Darem otevřená v roce 2019."
+ },
+ "w52612030": {
+  "name": "Lanová dráha Jáchymovská",
+  "rename": "Lanovka Jáchymov – Klínovec",
+  "text": "Lanovka z Jáchymova na Klínovec, nejvyšší vrchol Krušných hor; dnes jezdí čtyřsedačka."
+ },
+ "w742031969": {
+  "name": "Obora Svatý Linhart",
+  "text": "Volně přístupná obora se zvěří v lesích u Karlových Varů."
+ },
+ "n2298506505": {
+  "name": "tvrz Starý dvůr",
+  "skip": true,
+  "reason": "zaniklá tvrz, zbyl jen pahorek s příkopem"
+ },
+ "w855557871": {
+  "name": "Zámek Doksany",
+  "rename": "Klášter Doksany",
+  "text": "Klášter premonstrátek na břehu Ohře, založený kolem roku 1144, s kostelem Narození Panny Marie."
+ },
+ "r436566": {
+  "name": "Obora",
+  "skip": true,
+  "reason": "hranice obce, ne cíl výletu"
+ },
+ "w308563363": {
+  "name": "Kostomlaty",
+  "rename": "Zřícenina hradu Kostomlaty",
+  "text": "Zřícenina hradu z první poloviny 14. století na kopci nad Kostomlaty pod Milešovkou."
+ },
+ "n2676852089": {
+  "name": "Liptická vyhlídka",
+  "text": "Vyhlídka na rekultivované výsypce s rozhledem na Milešovku, Krušné hory a lom Bílina."
+ },
+ "w31859121": {
+  "name": "Zámek Duchcov",
+  "text": "Barokní zámek Valdštejnů na náměstí v Duchcově, přestavěný z gotické tvrze."
+ },
+ "w194172545": {
+  "name": "Víťova rozhledna",
+  "text": "Rozhledna na kótě u vsi Náčkovice nedaleko Lovečkovic."
+ },
+ "n3471766945": {
+  "name": "Pustý Zámek",
+  "skip": true,
+  "reason": "zaniklý hrad, jen terénní relikty"
+ },
+ "n2678592125": {
+  "name": "Wessenstein",
+  "rename": "Vyhlídka Mojžíř (Wessenstein)",
+  "text": "Vyhlídka na vrchu Strážný nad levým břehem Labe, kde stával hrad Mojžíř."
+ },
+ "w59257971": {
+  "name": "Velké Březno",
+  "rename": "Zámek Velké Březno",
+  "text": "Zámek na svahu Zámeckého vrchu ve Velkém Březně, přístupný veřejnosti."
+ },
+ "n2137016680": {
+  "name": "Rozhledna Maják",
+  "text": "Rozhledna z roku 2012 na bývalé důlní výsypce u Strupčic."
+ },
+ "w220151743": {
+  "name": "Rozhledna Velký Chlum",
+  "text": "Devatenáctimetrová kamenná rozhledna u Děčína, dříve nazývaná rozhledna císařovny Alžběty."
+ },
+ "n9115750141": {
+  "name": "Pytlácká jeskyně",
+  "text": "Jeskyně v Českosaském Švýcarsku, německy zvaná Wildschützenhöhle."
+ },
+ "w104159149": {
+  "name": "Dolní Zámek",
+  "rename": "Dolní zámek Benešov nad Ploučnicí",
+  "text": "Část zámku v Benešově nad Ploučnicí, známá také jako Janův a Antonínův palác."
+ },
+ "n3510131409": {
+  "name": "Nad Prosečí",
+  "rename": "Rozhledna Nad Prosečí",
+  "text": "Kamenná rozhledna s chatou na Prosečském hřebeni nad Jabloncem nad Nisou."
+ },
+ "n9042299527": {
+  "name": "Loupežnická jeskyně",
+  "text": "Krasová jeskyně v bývalém Solvayově lomu u Křižan."
+ },
+ "n1435919799": {
+  "name": "Rotštejn",
+  "rename": "Zřícenina hradu Rotštejn",
+  "text": "Skalní hrad zčásti zděný a zčásti vytesaný do pískovcových skal, na okraji Klokočských skal."
+ },
+ "r13823851": {
+  "name": "Zbirohy",
+  "rename": "Zřícenina hradu Zbirohy",
+  "text": "Zřícenina hradu ze 14. století na skalách nad Jizerou, zachovala se věž a sklepení."
+ },
+ "w168919203": {
+  "name": "Kozlov (Chlum)",
+  "rename": "Skalní hrad Chlum-Kozlov",
+  "text": "Pozůstatky skalního hradu ze 13. století vytesané do skály, nedaleko Raisovy vyhlídky."
+ },
+ "w77866824": {
+  "name": "zámek Hrubá Skála",
+  "rename": "Zámek Hrubá Skála",
+  "text": "Zámek na okraji skalního města Hruboskalsko, přestavěný z hradu Valdštejnů ze 14. století."
+ },
+ "n343640384": {
+  "name": "Paličník",
+  "text": "Skalisko v Jizerských horách s kamennými schody a vyhlídkou od dřevěného kříže do údolí Smědé."
+ },
+ "n612350031": {
+  "name": "Kostel sv. Jakuba",
+  "rename": "Zřícenina kostela sv. Jakuba Staršího",
+  "text": "Ruina kostela, který býval středem obce, na okraji Jindřichovic pod Smrkem."
+ },
+ "r11110699": {
+  "name": "Botanický ústav AV ČR",
+  "rename": "Zámek Průhonice",
+  "text": "Zámek v Průhonickém parku (památka UNESCO) s expozicemi o historii zámku, parku a zahradního umění."
+ },
+ "n4799904800": {
+  "name": "kolo Velkopřevorského mlýna",
+  "text": "Velké dochované vodní kolo historického Velkopřevorského mlýna."
+ },
+ "w35005453": {
+  "name": "Löwitův mlýn",
+  "text": "Barokní mlýn z roku 1747 v Thomayerových sadech u Rokytky, od roku 2023 otevřený jako kulturní centrum."
+ },
+ "n3809231641": {
+  "name": "Skara",
+  "skip": true,
+  "reason": "zaniklý hrad, jen terénní pozůstatky"
+ },
+ "w120380225": {
+  "name": "Zámek Hostavice",
+  "skip": true,
+  "reason": "bývalá školní budova, není co navštívit"
+ },
+ "n370273700": {
+  "name": "Zvonička",
+  "skip": true,
+  "reason": "drobná zvonička, pro rodinu nic k vidění"
+ },
+ "w1175034425": {
+  "name": "Jindřišská věž",
+  "text": "Gotická zvonice z roku 1476 vysoká 65,7 metru, nejvyšší volně stojící zvonice v Praze, kterou lze navštívit."
+ },
+ "n3485256720": {
+  "name": "grotta",
+  "skip": true,
+  "reason": "nesmyslný název, bez informací"
+ },
+ "r60019": {
+  "name": "Kounický palác",
+  "skip": true,
+  "reason": "palác bez běžné prohlídky"
+ },
+ "w259750773": {
+  "name": "Zvonička",
+  "skip": true,
+  "reason": "drobná zvonička, pro rodinu nic k vidění"
+ },
+ "n13928217453": {
+  "name": "Modulární Vyhlídka",
+  "skip": true,
+  "reason": "bez informací, nejasný objekt"
+ },
+ "r6268802": {
+  "name": "Vrbnovský palác",
+  "skip": true,
+  "reason": "palác bez běžné prohlídky"
+ },
+ "w339015229": {
+  "name": "Kaňk",
+  "rename": "Rozhledna Kaňk",
+  "text": "Rozhledna nad Kutnou Horou na hřbetu Kaňku, nejvyššího vrcholu Malešovské pahorkatiny."
+ },
+ "n2392790206": {
+  "name": "Hradiště Cimburk",
+  "text": "Pravěké a raně středověké hradiště na ostrožně nad řekou Vrchlicí na jižním okraji Kutné Hory."
+ },
+ "n14437809921": {
+  "name": "Feldekův mlýn",
+  "skip": true,
+  "reason": "mlýn jako památka, běžně nepřístupný"
+ },
+ "n4721592454": {
+  "name": "Zvonička",
+  "skip": true,
+  "reason": "rozhledna v oploceném areálu, jen po domluvě"
+ },
+ "r6593087": {
+  "name": "Valdek",
+  "rename": "Zřícenina hradu Valdek",
+  "text": "Zřícenina raně gotického hradu ze 13. století na ostrohu v Brdech, pustá od třicetileté války."
+ },
+ "n759849792": {
+  "name": "Vraní skála",
+  "text": "Přírodní památka na Křivoklátsku: čtyři buližníkové skalní bloky vysoké přes 20 metrů na zalesněném hřbetu."
+ },
+ "n11209832106": {
+  "name": "Hlavačov",
+  "skip": true,
+  "reason": "zaniklý hrad, jen valy a příkopy"
+ },
+ "w207619766": {
+  "name": "Zámek Petrovice",
+  "skip": true,
+  "reason": "obytná budova, nepřístupné"
+ },
+ "r7824117": {
+  "name": "zámek Tuchoměřice",
+  "skip": true,
+  "reason": "obytná budova, nepřístupné"
+ },
+ "w189779428": {
+  "name": "zámek Hluboš",
+  "rename": "Zámek Hluboš",
+  "text": "Zámek, který na počátku 20. let 20. století sloužil jako letní sídlo prezidenta T. G. Masaryka."
+ },
+ "w108606518": {
+  "name": "Hrad Tetín",
+  "text": "Zbytky hradu z poloviny 13. století na skalnaté ostrožně v místě staršího tetínského hradiště."
+ },
+ "w823094326": {
+  "name": "Špulka",
+  "rename": "Rozhledna Špulka",
+  "text": "Dřevěná rozhledna z roku 2014 na kopci Březák: 150 točitých schodů vede na vyhlídku ve výšce 30 metrů."
+ },
+ "w1525206674": {
+  "name": "Rozhledna Lhotka",
+  "text": "Točité schodiště na vyhlídkový ochoz ve 30 metrech s výhledem na Český kras, Křivoklátsko, Brdy i Prahu."
+ },
+ "w667628965": {
+  "name": "Litovická tvrz",
+  "text": null
+ },
+ "n5860469954": {
+  "name": "Jeskyně poustevníka Ivana",
+  "rename": "Jeskyně sv. Ivana",
+  "text": "Částečně přirozená jeskyně ve Svatém Janu pod Skalou, přetvořená na skalní kostel."
+ },
+ "n1782870273": {
+  "name": "sklad munice v Jižním lomu",
+  "rename": "Skanzen Solvayovy lomy",
+  "text": "Skanzen v bývalých vápencových lomech s muzeem těžby a úzkorozchodnou drážkou, kterou se kámen vozil."
+ },
+ "w108478909": {
+  "name": "Zámek Králův Dvůr",
+  "skip": true,
+  "reason": "obytná budova, nepřístupné"
+ },
+ "w1016659823": {
+  "name": "rozhledna Hradiště - Závist",
+  "rename": "Rozhledna Závist",
+  "text": "Dřevěná rozhledna od Martina Rajniše přímo u Závisti, největšího keltského oppida ve středních Čechách."
+ },
+ "n1659232164": {
+  "name": "Třeštibok",
+  "rename": "Vyhlídka Třeštibok",
+  "text": "Skalní vyhlídka do údolí Sázavy na trať Posázavského pacifiku a vrch Medník; název dali místu voraři."
+ },
+ "w88722049": {
+  "name": "zámek Komořany",
+  "skip": true,
+  "reason": "kancelářská budova, nepřístupné"
+ },
+ "n3481221272": {
+  "name": "vyhlídka na Housle",
+  "text": "Vyhlídka nad 20–30 metrů hlubokou roklí Housle v Lysolajích s výhledem na Bohnice a Suchdol."
+ },
+ "n1642583007": {
+  "name": "Ostromeč",
+  "skip": true,
+  "reason": "zaniklý hrad, jen terénní relikty"
+ },
+ "n790139671": {
+  "name": "Štola Josef",
+  "skip": true,
+  "reason": "výzkumné pracoviště ČVUT, běžně nepřístupné"
+ },
+ "n14356621428": {
+  "name": "Mlýn Dänemark",
+  "skip": true,
+  "reason": "mlýn jako památka, běžně nepřístupný"
+ },
+ "w75314282": {
+  "name": "Zámek Jirny",
+  "skip": true,
+  "reason": "podle OSM obytná budova, bez běžné prohlídky"
+ },
+ "w406223130": {
+  "name": "Zámek Radíč",
+  "skip": true,
+  "reason": "bez informací o přístupnosti, nic k vidění"
+ },
+ "r13427825": {
+  "name": "Obora",
+  "skip": true,
+  "reason": "jen les s názvem, bez významu"
+ },
+ "r79257": {
+  "name": "Zámek Kounice",
+  "skip": true,
+  "reason": "soukromý zámek v dezolátním stavu, na prodej"
+ },
+ "n1321009737": {
+  "name": "Mydlovar",
+  "rename": "Zřícenina hradu Mydlovar",
+  "text": "Zřícenina hradu na pravém břehu Labe u Ostré, postaveného kdysi v bažinaté nivě řeky."
+ },
+ "n869932939": {
+  "name": "Zřícenina tvrze",
+  "rename": "Zřícenina tvrze Vyšehořovice",
+  "text": "Zřícenina středověké tvrze ve vsi Vyšehořovice, chráněná jako kulturní památka."
+ },
+ "n1382676386": {
+  "name": "zámek Dobřejovice",
+  "skip": true,
+  "reason": "bez běžné prohlídky, nic k vidění"
+ },
+ "n441406317": {
+  "name": "štola svatého Josefa",
+  "rename": "Štola sv. Josefa",
+  "text": "Historická štola jílovského zlatonosného revíru v údolí potoka u Sázavy, ražená už před rokem 1730."
+ },
+ "n3859017772": {
+  "name": "Na Vinici",
+  "text": "Kopec s vyhlídkou asi 2 km severovýchodně od Kolína-Zálabí."
+ },
+ "w54437209": {
+  "name": "Zámek Pašinka",
+  "skip": true,
+  "reason": "obytná budova, nepřístupné"
+ },
+ "n3785304907": {
+  "name": "Talmberk - zřícenina/ ruins",
+  "rename": "Zřícenina hradu Talmberk",
+  "text": "Zřícenina hradu z přelomu 13. a 14. století na ostrožně se strmými svahy, zčásti zastavěná domky."
+ },
+ "w675675557": {
+  "name": "Pirkenštejn",
+  "rename": "Hrad Pirkštejn",
+  "text": "Hrad ze 14. století v Ratajích nad Sázavou, postavený na ostrožně Jindřichem z Lipé."
+ },
+ "n2510091763": {
+  "name": "Rozhledna Kuníček",
+  "text": "Rozhledna na jižním svahu vrchu Hodětín u vísky Kuníček na jihu Příbramska."
+ },
+ "n1287513242": {
+  "name": "Zvěřinec",
+  "skip": true,
+  "reason": "jen terénní relikty a drobné zbytky zdí"
+ },
+ "n3525533515": {
+  "name": "Divišova jeskyně",
+  "skip": true,
+  "reason": "velmi úzká a nízká speleologická jeskyně, ne pro rodiny"
+ },
+ "w158034421": {
+  "name": "Bardův mlýn",
+  "skip": true,
+  "reason": "obytná budova, nepřístupné"
+ },
+ "w215302478": {
+  "name": "Zámek Příčovy",
+  "skip": true,
+  "reason": "soukromý, běžně nepřístupný"
+ },
+ "n8443453729": {
+  "name": "hrad Kácov",
+  "rename": "Pustý hrad u Kácova",
+  "text": "Zřícenina malého hradu na skalní věži se strmými stěnami nad levým břehem Sázavy."
+ },
+ "w234188572": {
+  "name": "Zámek Zruč nad Sázavou",
+  "text": "Hrad ze 14. století přestavěný na zámek, s renesančními a novogotickými úpravami."
+ },
+ "n613597834": {
+  "name": "štola svatého Antonína Paduánského",
+  "skip": true,
+  "reason": "opuštěné důlní dílo, běžně nepřístupné"
+ },
+ "n2181266700": {
+  "name": "Rozhledna Skalka",
+  "text": "Dřevěná rozhledna z roku 2012 s kovovým točitým schodištěm na volném návrší u Vyžlovky."
+ },
+ "n26820670": {
+  "name": "Šember",
+  "skip": true,
+  "reason": "zaniklý hrad, jen terénní relikty"
+ },
+ "w409854045": {
+  "name": "Studený vrch",
+  "rename": "Rozhledna Studený vrch",
+  "text": "Bývalá měřická věž z roku 1940, od roku 2004 rozhledna v Brdech; nahoru vede 81 schodů."
+ },
+ "w239252533": {
+  "name": "Zámek Vyšetice",
+  "skip": true,
+  "reason": "bez informací o přístupnosti, nic k vidění"
+ },
+ "w366115863": {
+  "name": "zřícenina hradu Ronov",
+  "rename": "Zřícenina hradu Ronov",
+  "text": "Zbytky hradu na ostrohu nad řekou Svitavou, schované v lesích mezi Útěchovem a Adamovem."
+ },
+ "n8740002302": {
+  "name": "Rytířská jeskyně",
+  "text": "Jeskyně v Suchém žlebu, kterou lidé ve středověku obývali jako jeskynní hrad."
+ },
+ "n2951624418": {
+  "name": "Plankenberk",
+  "skip": true,
+  "reason": "zaniklý hrad, jen nepatrné zbytky"
+ },
+ "w239343683": {
+  "name": "Zámek Jevíčko",
+  "skip": true,
+  "reason": "obytná budova, není zpřístupněný"
+ },
+ "w143580543": {
+  "name": "rozhledna Babí lom",
+  "rename": "Rozhledna Babí lom",
+  "text": "Patnáctimetrová rozhledna na skalnatém hřebenu Babí lom nad Lelekovicemi."
+ },
+ "r21069777": {
+  "name": "hrad Lelekovice",
+  "rename": "Zřícenina hradu Lelekovice",
+  "text": "Zbytky hradu kousek od kostela svatého Filipa a Jakuba v Lelekovicích."
+ },
+ "w681312809": {
+  "name": "Klucanina rozhledna",
+  "rename": "Rozhledna Klucanina",
+  "text": "Rozhledna z roku 2003 na kopci Klucanina přímo v Tišnově."
+ },
+ "w504144327": {
+  "name": "Veveří",
+  "rename": "Hrad Veveří",
+  "text": "Rozlehlý hrad na skalnatém ostrohu nad Brněnskou přehradou, jeden z nejstarších hradních areálů v Česku."
+ },
+ "r2864360": {
+  "name": "zámek",
+  "rename": "Zámek Veselí nad Moravou",
+  "text": "Zámek ve Veselí nad Moravou s parkem a bažantnicí."
+ },
+ "w203604568": {
+  "name": "Zámek Borotín",
+  "skip": true,
+  "reason": "bytový dům, není zpřístupněný"
+ },
+ "r6041633": {
+  "name": "naučná stezka Lednické rybníky",
+  "rename": "Naučná stezka Lednické rybníky",
+  "text": "Naučná stezka podél Lednických rybníků, kousek od Lednice."
+ },
+ "w69905263": {
+  "name": "Burianova rozhledna",
+  "text": "Kamenná rozhledna z roku 1928 na kopci Milenka nad Rudkou, se zasklenou vyhlídkou i otevřeným ochozem."
+ },
+ "n403355856": {
+  "name": "Babylon",
+  "rename": "Rozhledna Babylon",
+  "text": "Ocelová rozhledna na vrchu Babylon u Kozárova."
+ },
+ "w55919425": {
+  "name": "Zámek Kunštát",
+  "text": "Hrad ze 13. století přestavěný na zámek, který se tyčí nad Kunštátem; národní kulturní památka přístupná veřejnosti."
+ },
+ "n717813253": {
+  "name": "Rozhledna Alfonse Muchy",
+  "text": "Malá betonová vyhlídková věž z roku 1930 na kopci Réna nad Ivančicemi a řekou Jihlavou."
+ },
+ "w87141014": {
+  "name": "Templštejn",
+  "rename": "Zřícenina hradu Templštejn",
+  "text": "Zřícenina hradu na skalnatém ostrohu nad řekou Jihlavou, jeden z mála moravských hradů založených templáři."
+ },
+ "n1432098778": {
+  "name": "Propástka",
+  "skip": true,
+  "reason": "vchod do jeskyně u areálu Sloupsko-šošůvských jeskyní, bez podkladů"
+ },
+ "n2306406683": {
+  "name": "Kamenný vrch",
+  "text": "Vyhlídka v přírodní rezervaci Kamenný vrch na okraji Brna."
+ },
+ "n3586380605": {
+  "name": "Branka",
+  "skip": true,
+  "reason": "zaniklý hrad, jen terénní pozůstatky"
+ },
+ "w165438256": {
+  "name": "Zámek Lipník nad Bečvou",
+  "skip": true,
+  "reason": "sídlo městského úřadu"
+ },
+ "w257763956": {
+  "name": "Zámek Jesenec",
+  "text": "Barokní zámecký areál z počátku 18. století s kostelem svatého Liboria a parkem u Konice."
+ },
+ "n1689144705": {
+  "name": "Kaltenštejn",
+  "rename": "Zřícenina hradu Kaltenštejn",
+  "text": "Zřícenina slezského hradu na osamělém kopci u Černé Vody."
+ },
+ "n2851238742": {
+  "name": "Venušiny misky",
+  "text": "Národní přírodní památka na vrcholu Smolného vrchu v Žulovské pahorkatině."
+ },
+ "n288966253": {
+  "name": "Jeskyně Na Pomezí",
+  "text": "Krasové jeskyně s krápníky, největší zpřístupněný jeskynní systém v Česku vzniklý v mramoru."
+ },
+ "w230137888": {
+  "name": "Zámek Černá voda",
+  "skip": true,
+  "reason": "obytný dvorec, není k vidění"
+ },
+ "r3952839": {
+  "name": "Naučná stezka romantický areál Nové Zámky",
+  "text": "Naučná stezka romantickým areálem Nové Zámky u Litovle."
+ },
+ "n3199640281": {
+  "name": "Puchart",
+  "rename": "Zřícenina hradu Potštát (Pustý zámek)",
+  "text": "Zřícenina hradu na ostrožně nad soutokem Kouteckého potoka a Veličky u Boňkova."
+ },
+ "w256611922": {
+  "name": "Maršálkův větrný mlýn",
+  "text": "Dřevěný sloupový větrný mlýn německého typu nad Partutovicemi, postavený nejspíš roku 1837."
+ },
+ "n2839867982": {
+  "name": "Hrádek Kunzov",
+  "skip": true,
+  "reason": "dnes hotel"
+ },
+ "n12554239448": {
+  "name": "Římská věž",
+  "text": "Kamenná rozhledna u Tučína připomínající římskou strážní věž; titul Rozhledna roku 2024."
+ },
+ "n2599682555": {
+  "name": "Zámek Rokytnice",
+  "text": "Zámek z druhé poloviny 16. století, postavený na místě středověké tvrze."
+ },
+ "n4897145826": {
+  "name": "Zdíkův palác",
+  "text": "Románský palác biskupa Jindřicha Zdíka z 12. století, dnes součást prohlídky Arcidiecézního muzea."
+ },
+ "n9879815784": {
+  "name": "Rozhledna Božka",
+  "text": null
+ },
+ "n1295332406": {
+  "name": "Ježův hrad",
+  "text": "Skromné zbytky hradu ze 14. století u Vícova, k nimž vede cyklotrasa Repechy – Vícov."
+ },
+ "r6755548": {
+  "name": "Zámek Ptení",
+  "skip": true,
+  "reason": "obytný dům s byty"
+ },
+ "n40919683": {
+  "name": "Hrad Hluboký",
+  "rename": "Zřícenina hradu Hluboký",
+  "text": "Zbytky hradu ve svahu nad údolím Bystřice, který kdysi střežil cestu z Olomouce do Opavy."
+ },
+ "n3081929993": {
+  "name": "Rýsov",
+  "rename": "Zřícenina hradu Rýsov",
+  "text": "Skalisko Čertův kámen u Provodova, na kterém kdysi stál hrad Rýsov."
+ },
+ "r3301178": {
+  "name": "hrad Malenovice",
+  "rename": "Hrad Malenovice",
+  "text": "Hrad s muzejními expozicemi a přístupnou věží; vystavují tu i kostru slona."
+ },
+ "w56032594": {
+  "name": "Zámek Chropyně",
+  "text": "Renesanční zámek se sbírkou zbraní a pověstí o králi Ječmínkovi, kousek od Chropyňského rybníka."
+ },
+ "w737914933": {
+  "name": "Větrný mlýn Jalubí",
+  "text": "Kamenná replika větrného mlýna holandského typu z roku 2009, stojí v polích nad Jalubím."
+ },
+ "r5374801": {
+  "name": "Zámek Buchlovice",
+  "text": "Barokní zámek ze dvou zámeckých budov s rozsáhlým parkem."
+ },
+ "w520489310": {
+  "name": "Vartovna",
+  "rename": "Rozhledna Vartovna",
+  "text": "Ocelová rozhledna vysoká 37 metrů na vrchu Vartovna ve Vizovických vrších."
+ },
+ "w160634035": {
+  "name": "Zámek Hošťálková",
+  "text": "Empírový zámek v anglickém parku."
+ },
+ "w338935158": {
+  "name": "Žilínský mlýn",
+  "skip": true,
+  "reason": "obytný dům"
+ },
+ "n929081504": {
+  "name": "Starý Světlov",
+  "rename": "Zřícenina hradu Starý Světlov",
+  "text": "Zřícenina hradu v lesích u Podhradí, nedaleko vrchu Bába ve Vizovické vrchovině."
+ },
+ "w318823572": {
+  "name": "Zámek Velký Ořechov",
+  "skip": true,
+  "reason": "bez podkladů, nejspíš nepřístupná tvrz"
+ },
+ "n4864686499": {
+  "name": "Šarov",
+  "skip": true,
+  "reason": "zaniklý hrad, jen valy"
+ },
+ "r959888": {
+  "name": "Zámek Březolupy",
+  "skip": true,
+  "reason": "bez podkladů, není zpřístupněný"
+ },
+ "w129731726": {
+  "name": "Zřícenina hradu Rožnov",
+  "text": "Zřícenina hradu na kopci Hradisko ve Vsetínských vrších, dva kilometry od Rožnova."
+ },
+ "w56427692": {
+  "name": "Zámek Lešná",
+  "text": "Zámek hrabat Seilernů z konce 19. století, stojí v areálu zlínské zoo."
+ },
+ "w163140376": {
+  "name": "Zámek Trnávka",
+  "skip": true,
+  "reason": "sídlo obecního úřadu"
+ },
+ "n6207213306": {
+  "name": "Rozhledna Soběšovice",
+  "text": "Rozhledna ze dřeva a oceli na kopci Husarůvka nad přehradou Žermanice."
+ },
+ "n3915479144": {
+  "name": "Zámek Horní Domaslavice",
+  "skip": true,
+  "reason": "zaniklé panské sídlo"
+ },
+ "n3493673677": {
+  "name": "Rozhledna Panorama",
+  "text": "Rozhledna vysoká 22 metrů na úbočí Kabátice u Chlebovic, otevřená v roce 2001."
+ },
+ "n2439712911": {
+  "name": "Okrouhlá",
+  "rename": "Rozhledna Okrouhlá",
+  "text": "Vyhlídková plošina na 55metrové telekomunikační věži na hoře Okrouhlá u Staříče."
+ },
+ "n1432488730": {
+  "name": "Zámek ve Frýdku-Místku, Muzeum Beskyd",
+  "text": "Původně gotický hrad ze 13. století, dnes zámek s expozicí Muzea Beskyd."
+ },
+ "r13518676": {
+  "name": "Naučná stezka okolo obce Závišice",
+  "skip": true,
+  "reason": "neúplně značená stezka, bez podkladů"
+ },
+ "w68434154": {
+  "name": "Zámek Dolní Benešov",
+  "text": "Zámek s gotickým jádrem na návrší uprostřed parku."
+ },
+ "w53261790": {
+  "name": "Zámek Velké Hoštice",
+  "text": "Původně barokní zámek přestavěný v klasicistním stylu, stojí uprostřed parku."
+ },
+ "w58663141": {
+  "name": "Zámek Bílovec",
+  "text": null
+ },
+ "r8756144": {
+  "name": "Zámek Sychrov",
+  "text": "Novogotický zámek z druhé poloviny 19. století s původním zařízením a rozsáhlým zámeckým parkem."
+ },
+ "n1868498406": {
+  "name": "Hradiště Levín",
+  "skip": true,
+  "reason": "zaniklý hrad, jen terénní pozůstatky"
+ },
+ "n4571500568": {
+  "name": "Dolní Štěpanice",
+  "rename": "Zřícenina hradu Štěpanice",
+  "text": "Zbytky hradních zdí a opevnění na ostrožně u Benecka v podhůří Krkonoš."
+ },
+ "w203324195": {
+  "name": "Zámek Malá Skála",
+  "skip": true,
+  "reason": "soukromý, nepřístupný"
+ },
+ "w1056085802": {
+  "name": "Štěpánka",
+  "rename": "Rozhledna Štěpánka",
+  "text": "Rozhledna na vrchu Hvězda na Příchovickém hřebeni v západních Krkonoších."
+ },
+ "w1536032381": {
+  "name": "Návarov",
+  "rename": "Zřícenina hradu Návarov",
+  "text": "Zřícenina hradu nad soutokem řeky Kamenice a potoka Zlatník nedaleko Železného Brodu."
+ },
+ "n2367677959": {
+  "name": "Tisícový kámen",
+  "text": "Velký skalní převis – polojeskyně v Polomených horách na Kokořínsku, nad ní skalní masiv."
+ },
+ "n430080281": {
+  "name": "Dračí vrch",
+  "text": "Skalní vyhlídka Dračí kámen s 70 schody vytesanými do skály a výhledem na Ještěd."
+ },
+ "w141130458": {
+  "name": "Břecštejn",
+  "rename": "Zřícenina hradu Břecštejn",
+  "text": "Zřícenina hradu nad malou vsí Hrádeček, asi šest kilometrů západně od Trutnova."
+ },
+ "n299690446": {
+  "name": "Žacléř",
+  "rename": "Zámek Žacléř",
+  "text": "Hrad přestavěný na zámek, stojí na hustě zalesněném kopci nad městem Žacléř."
+ },
+ "w268647029": {
+  "name": "rozhledna Milíř",
+  "rename": "Rozhledna Milíř",
+  "text": "Jednatřicetimetrová rozhledna z roku 2013 na Milířském kopci, konstrukcí v Česku nemá obdoby."
+ },
+ "n6311498588": {
+  "name": "Opatovický klášter",
+  "skip": true,
+  "reason": "zaniklý klášter (1421)"
+ },
+ "n6228026815": {
+  "name": "Horní mlýn",
+  "skip": true,
+  "reason": "obytný dům, nic k prohlídce"
+ },
+ "n12618069589": {
+  "name": "zámek Stěžery",
+  "rename": "Zámek Stěžery",
+  "text": "Renesanční tvrz přestavěná na zámek, dlouho v majetku Harrachů, kousek za Hradcem Králové."
+ },
+ "n1817980656": {
+  "name": "Jiráskova chata",
+  "rename": "Rozhledna na Jiráskově chatě",
+  "text": "Kamenná rozhledna z let 1921–1923 u Dobrošova, na vyhlídkovou plošinu vede 99 schodů."
+ },
+ "w645304015": {
+  "name": "Zřícenina Frymburk",
+  "skip": true,
+  "reason": "přístup jen s povolením"
+ },
+ "w28783792": {
+  "name": "Zámek Ratibořice",
+  "text": "Zámek v Babiččině údolí, spojený s Boženou Němcovou a její Babičkou."
+ },
+ "n5842382882": {
+  "name": "Zvičina",
+  "rename": "Rozhledna Zvičina",
+  "text": "Rozhledna na Raisově chatě na kopci Zvičina v Podkrkonoší, turistický hostinec tu stojí od roku 1891."
+ },
+ "r9690759": {
+  "name": "zámek Lázně Bělohrad",
+  "rename": "Zámek Lázně Bělohrad",
+  "text": null
+ },
+ "r429043": {
+  "name": "Obora u Chomutic",
+  "skip": true,
+  "reason": "katastrální území, ne obora k návštěvě"
+ },
+ "w171540844": {
+  "name": "Holovousy",
+  "skip": true,
+  "reason": "zámek i park veřejnosti nepřístupné"
+ },
+ "n8553398852": {
+  "name": "Vražba",
+  "skip": true,
+  "reason": "zaniklý hrad"
+ },
+ "n652615131": {
+  "name": "Pařez",
+  "rename": "Zřícenina hradu Pařez",
+  "text": "Skalní hrad u Prachovských skal se světničkami vytesanými přímo do skály a zbytkem věže."
+ },
+ "n851719581": {
+  "name": "Pechova vyhlídka",
+  "text": "Vyhlídka v Prachovských skalách, kterou v roce 1930 zřídili jičínští turisté."
+ },
+ "n3803643342": {
+  "name": "Zítkov",
+  "skip": true,
+  "reason": "zaniklý hrad"
+ },
+ "n12066908242": {
+  "name": "Bětník",
+  "skip": true,
+  "reason": "jeskyně přístupná jen s povolením"
+ },
+ "r2534476": {
+  "name": "zámek Zámrsk",
+  "skip": true,
+  "reason": "sídlo archivu, není k prohlídce"
+ },
+ "n1889636326": {
+  "name": "Radkovské hradisko",
+  "skip": true,
+  "reason": "zaniklý hrad, jen zbytky opevnění"
+ },
+ "n656071368": {
+  "name": "Stříbrná krasavice",
+  "rename": "Rozhledna Andrlův Chlum",
+  "text": "Ocelová rozhledna z roku 1996, na ochoz ve 34,6 metru vede 183 schodů a nahoru i dolů zvlášť schodiště."
+ },
+ "n441950556": {
+  "name": "Žampach",
+  "rename": "Zřícenina hradu Žampach",
+  "text": "Zřícenina hradu z počátku 14. století na zalesněném návrší nad obcí Žampach."
+ },
+ "w50159497": {
+  "name": "Macháčkův mlýn",
+  "skip": true,
+  "reason": "budova bez informací o přístupnosti"
+ },
+ "w1135683716": {
+  "name": "Zuberský kopec",
+  "rename": "Rozhledna Zuberský vrch",
+  "text": "Pětapadesátimetrová příhradová rozhledna v Železných horách, nahoru vede 182 schodů."
+ },
+ "w451838892": {
+  "name": "Zámek Chlum",
+  "skip": true,
+  "reason": "obytná budova"
+ },
+ "w397121341": {
+  "name": "Stezka v oblacích",
+  "text": "Vyhlídková stavba ze dřeva a oceli vysoká 55 metrů pod vrcholem Slamníku nad Dolní Moravou."
+ },
+ "w59053646": {
+  "name": "Hrad Kunětická Hora",
+  "text": "Hrad z 15. století na osamoceném vrchu, který je vidět široko daleko po Polabí."
+ },
+ "r1844964": {
+  "name": "Sádek",
+  "rename": "Zámek Sádek",
+  "text": "Bývalý hrad přestavěný na zámek, stojí na osamělém kuželovitém kopci u Čáslavic."
+ },
+ "n906014099": {
+  "name": "Pasecká skála",
+  "text": "Zalesněný vrch ve Žďárských vrších se skalními bloky a útesy až 18 metrů vysokými."
+ },
+ "r9400242": {
+  "name": "Zámek Jimramov",
+  "skip": true,
+  "reason": "veřejnosti nepřístupný"
+ },
+ "n11309043591": {
+  "name": "Zřícenina hradu Štamberk",
+  "text": "Zřícenina hradu z konce 13. století na úbočí kopce nad Řásnou."
+ },
+ "r196203": {
+  "name": "zámek Třešť",
+  "rename": "Zámek Třešť",
+  "text": "Novorenesanční zámek s rozlehlým parkem, jeho okrajem vede naučná stezka Špičák."
+ },
+ "w312397132": {
+  "name": "tvrz Proseč",
+  "skip": true,
+  "reason": "stojí za soukromým domem"
+ },
+ "w96432120": {
+  "name": "Chateau Herálec",
+  "skip": true,
+  "reason": "luxusní hotel, ne k prohlídce"
+ },
+ "w1457782966": {
+  "name": "Rosička",
+  "rename": "Rozhledna Rosička",
+  "text": "Rozhledna vysoká 42 metrů na vrchu Rosička u obce Sázava."
+ },
+ "w95834003": {
+  "name": "Tvrz Černíč",
+  "skip": true,
+  "reason": "obytná budova"
+ },
+ "w50674030": {
+  "name": "Starý zámek Batelov",
+  "skip": true,
+  "reason": "obytná budova s byty"
+ },
+ "n12479871158": {
+  "name": "Štola Zwergloch",
+  "skip": true,
+  "reason": "pokusná štola, přístupnost nejasná"
+ },
+ "w48245965": {
+  "name": "zámek Rantířov",
+  "skip": true,
+  "reason": "obytný dům"
+ },
+ "r3404659": {
+  "name": "zámek Moravec",
+  "skip": true,
+  "reason": "depozitář muzea, není k prohlídce"
+ },
+ "w146211390": {
+  "name": "Zámek Palupín",
+  "skip": true,
+  "reason": "není jasné, že je přístupný"
+ },
+ "n932727436": {
+  "name": "Obřanský hrad",
+  "rename": "Zřícenina hradu Obřany",
+  "text": "Zbytky hradu nad údolím Svitavy hned vedle Těsnohlídkova údolí na okraji Brna."
+ },
+ "r11720132": {
+  "name": "Hamerský mlýn",
+  "text": "Vodní dílo s kolem u cyklostezky podél Svitavy, dnes kovářská dílna a malý skanzen."
+ },
+ "n8043802660": {
+  "name": "rozhledna Holedná",
+  "rename": "Rozhledna Holedná",
+  "text": "Ocelová rozhledna z roku 2020 v oboře Holedná nad Jundrovem a Komínem."
+ },
+ "w156531254": {
+  "name": "Radostický mlýn",
+  "skip": true,
+  "reason": "budova bez informací o přístupnosti"
+ },
+ "w261745105": {
+  "name": "Alexandrova rozhledna",
+  "text": "Kamenná rozhledna nad adamovským údolím v Moravském krasu, lidově zvaná Alexandrovka."
+ },
+ "w985058940": {
+  "name": "Rozhledna Dalibor",
+  "text": "Zděná rozhledna na kopci Kalvárie u Zaječí."
+ },
+ "n701183401": {
+  "name": "Kaple svatého Antonína",
+  "skip": true,
+  "reason": "ruina bez dalších informací"
+ },
+ "w67381945": {
+  "name": "Letohrádek Portz Insel",
+  "rename": "Letohrádek Portz",
+  "text": "Letohrádek kardinála Ditrichštejna z roku 1627 na terase se čtyřmi bastiony u Nového rybníka."
+ },
+ "w388521715": {
+  "name": "Klapalův mlýn",
+  "skip": true,
+  "reason": "obytný dům, mlýn mimo provoz"
+ },
+ "n388244580": {
+  "name": "rozhledna Podvrší u Veselice",
+  "rename": "Rozhledna Podvrší",
+  "text": "Vyhlídka na téměř padesátimetrové věži u Veselice, nahoru vede 168 schodů."
+ },
+ "w1219344453": {
+  "name": "Holštejn",
+  "rename": "Zřícenina hradu Holštejn",
+  "text": "Zřícenina hradu v Moravském krasu kousek od obce Holštejn."
+ }
+}

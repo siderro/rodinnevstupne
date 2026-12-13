@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ikony počtu dětí – kolo 3</title>
+<!-- Mockup jen pro výběr (npm run dev → /mockups/ikony-deti.html), nenasazuje se -->
+<link rel="stylesheet" href="/brand/tokens.css" />
+<link rel="stylesheet" href="/brand/typography.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-body); font-size: 17px; line-height: 1.5; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-family: var(--font-display); margin: 0 0 4px; }
+  h2 { font-family: var(--font-display); margin: 0; font-size: 1.4rem; }
+  .lead { color: var(--muted); margin: 0 0 16px; max-width: 70ch; }
+  .bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 0; background: var(--bg); border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+  .bar button { font: inherit; font-size: .9rem; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text); cursor: pointer; }
+  .bar button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+  .bar .sep { flex: 1; }
+  .variant { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; margin-bottom: 24px; }
+  .variant header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 4px; }
+  .variant .letter { font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: var(--primary); }
+  .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 6px 24px; margin: 8px 0 16px; font-size: .9rem; color: var(--muted); }
+  .notes p { margin: 0; }
+  .notes b { color: var(--text); }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .ctx { border: 1px dashed var(--line); border-radius: var(--radius-sm); padding: 12px; }
+  .ctx h3 { margin: 0 0 10px; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-family: var(--font-body); }
+  .stack { display: grid; gap: 8px; justify-items: start; }
+  .mobile .grid { grid-template-columns: 1fr; max-width: 390px; }
+
+  /* odznak (jako .tier na webu) */
+  .badge { display: inline-flex; align-items: center; gap: .45em; padding: .3em .8em; border-radius: 999px; font-weight: 650; font-size: .875rem; line-height: 1.2; }
+  .badge.lg { font-size: 1rem; padding: .35em .9em; }
+  .t-gold { color: var(--tier-gold-fg); background: var(--tier-gold-bg); --knock: var(--tier-gold-bg); }
+  .t-silver { color: var(--tier-silver-fg); background: var(--tier-silver-bg); --knock: var(--tier-silver-bg); }
+  .t-base { color: var(--tier-base-fg); background: var(--tier-base-bg); --knock: var(--tier-base-bg); }
+  .t-three { color: var(--tier-three-fg); background: var(--tier-three-bg); --knock: var(--tier-three-bg); }
+  /* výsek (číslice, obrys) má barvu pozadí, na kterém ikona stojí */
+  .tile { --knock: var(--surface); } .tile.on { --knock: var(--primary-soft); }
+  .ic { display: inline-flex; line-height: 0; }
+  .ic svg { height: 1.3em; width: auto; }
+  .ic.num-ic svg { height: 1.45em; }
+  .g { display: inline-flex; align-items: flex-end; gap: 1px; line-height: 1; font-weight: 800; font-size: .8em; }
+  .g > span { margin-right: 3px; }
+  .g svg { height: 1.55em !important; }
+  .tile .g { font-size: 1rem; } .tile .g svg { height: 26px !important; }
+  .g--pin { color: #fff; font-size: 11px; } .g--pin svg { height: 14px !important; }
+
+  /* karta ve výpisu */
+  .card { width: 100%; box-sizing: border-box; padding: 12px; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--line); }
+  .card b { display: block; font-family: var(--font-display); font-size: 1.05rem; margin: 6px 0 2px; }
+  .card small { color: var(--muted); }
+
+  /* dlaždice Kolik vás pojede? */
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; width: 100%; }
+  .tile { display: grid; justify-items: center; gap: 4px; padding: 10px 4px; border-radius: var(--radius-sm); border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text); font-size: .85rem; font-weight: 650; text-align: center; }
+  .tile.on { border-color: var(--primary); background: var(--primary-soft); }
+  .tile .ic svg { height: 30px; }
+  .tile .accent { fill: var(--accent); }
+
+  /* špendlík v mapě */
+  .pins { display: flex; gap: 14px; align-items: flex-end; padding: 18px 10px; border-radius: var(--radius-sm); background: repeating-linear-gradient(45deg, var(--surface-2), var(--surface-2) 8px, var(--bg) 8px, var(--bg) 16px); }
+  .pin { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+  .pin > span { transform: rotate(45deg); display: inline-flex; line-height: 0; color: #fff; }
+  .pin svg { height: 18px; width: auto; }
+  .p-gold { background: var(--tier-gold-ui); --knock: var(--tier-gold-ui); } .p-silver { background: var(--tier-silver-ui); --knock: var(--tier-silver-ui); }
+  .p-base { background: var(--tier-base-ui); --knock: var(--tier-base-ui); } .p-three { background: var(--tier-three-ui); --knock: var(--tier-three-ui); }
+
+  /* řádek v hlavičce detailu */
+  .hero-line { display: grid; gap: 6px; }
+  .hero-line .name { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; line-height: 1.1; }
+  .hero-line small { color: var(--muted); }
+
+  /* kolo 3 */
+  .ic3 { display: inline-flex; align-items: center; line-height: 0; }
+  .ic3 svg { height: 1.55em; width: auto; overflow: visible; }
+  .badge .ic3 svg { height: 1.7em; margin: -.25em 0; }
+  .tile .ic3 svg { height: 34px; }
+  .pin .ic3 svg { height: 20px; }
+  .fam-adult { opacity: .42; }
+  .lock { display: inline-flex; align-items: center; gap: .3em; line-height: 1; }
+  .lock-n { font-family: var(--font-display); font-weight: 800; font-size: 1.9em; letter-spacing: -.02em; line-height: .8; }
+  .lock-t { display: grid; font-size: .8em; line-height: 1.05; text-align: left; }
+  .lock-t span:last-child { opacity: .7; font-weight: 600; }
+  .badge .lock-n { font-size: 1.55em; }
+  .tile .lock { font-size: .8rem; } .tile .lock-n { font-size: 2rem; } .tile .lock-t { white-space: nowrap; }
+  .pin .lock-n { font-size: 15px; color: #fff; }
+  .num-big { font-family: var(--font-display); font-weight: 800; font-size: 1.35em; line-height: .8; letter-spacing: -.02em; margin-right: .05em; }
+  .lbl-muted { opacity: .72; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Ikony počtu dětí – kolo 3</h1>
+  <p class="lead">Méně variant, víc péče. Postavy kreslené jako jeden systém (hlava + ramena), děti plnou barvou vepředu, dospělí tlumeně za nimi. Neomezeně = řada dětí, která se ztrácí do dálky. Kde je číslo, je to velká typografie, ne číslice nacpaná do tvaru. Předchozí kola: <a href="/mockups/ikony-deti.html">1</a>, <a href="/mockups/ikony-deti-2.html">2</a>.</p>
+  <div class="bar" role="toolbar" aria-label="Zobrazení">
+    <button type="button" data-theme-set="light" aria-pressed="true">Světlý</button>
+    <button type="button" data-theme-set="dark" aria-pressed="false">Tmavý</button>
+    <span class="sep"></span>
+    <button type="button" data-width="desktop" aria-pressed="true">Desktop</button>
+    <button type="button" data-width="mobile" aria-pressed="false">Mobil 390 px</button>
+  </div>
+  <div id="variants"></div>
+</div>
+
+<script>
+// ── Kolo 3: jeden systém postav (hlava + zaoblená ramena), knockout obrys = barva podkladu ───
+// Dospělý: hlava r 3.4, tělo 10 × 9. Dítě: hlava r 2.7, tělo 7.6 × 6.6. Spodní linka = y 24.
+function person(x, base, kind, cls = '') {
+  const [r, w, h, gap] = kind === 'adult' ? [3.4, 10, 9, 1.3] : [2.7, 7.6, 6.6, 1.1]
+  const top = base - h
+  const body = `M${x - w / 2} ${base}V${top + w / 2}A${w / 2} ${w / 2} 0 0 1 ${x + w / 2} ${top + w / 2}V${base}Z`
+  const cy = top - gap - r
+  return `<g class="${cls}"><path d="${body}"/><circle cx="${x}" cy="${cy}" r="${r}"/></g>`
+}
+const KNOCK = 'stroke="var(--knock, var(--surface))" stroke-width="2.2" paint-order="stroke" style="stroke:var(--knock, var(--surface))"'
+const wrap = (w, body, x0 = 0) => `<span class="ic3"><svg viewBox="${x0} 0 ${w} 25" fill="currentColor" aria-hidden="true"><g ${KNOCK}>${body}</g></svg></span>`
+
+// Opacity pro „neomezeně“: řada dětí se ztrácí
+const fade = (i, n, more) => (more && i >= n - 2 ? (i === n - 1 ? ' style="opacity:.28"' : ' style="opacity:.6"') : '')
+
+// L: Rodinný portrét – dva dospělí vzadu, děti v řadě vepředu
+function figL(kids, more) {
+  const n = more ? 5 : kids
+  const step = 6.2, kw = (n - 1) * step + 7.6
+  const W = Math.max(kw, 19) + 2
+  const cx = W / 2
+  let out = person(cx - 4.4, 19.5, 'adult', 'fam-adult') + person(cx + 4.4, 19.5, 'adult', 'fam-adult')
+  const x0 = cx - kw / 2 + 3.8
+  for (let i = 0; i < n; i++) out += `<g${fade(i, n, more)}>${person(x0 + i * step, 24, 'kid')}</g>`
+  return wrap(W, out)
+}
+
+// N: Řada – děti plné, pak dva dospělí tlumeně
+function figN(kids, more) {
+  const n = more ? 5 : kids
+  let out = '', x = 4.8
+  for (let i = 0; i < n; i++) { out += `<g${fade(i, n, more)}>${person(x, 24, 'kid')}</g>`; x += 6.4 }
+  x += 3.6
+  out += person(x, 24, 'adult', 'fam-adult'); x += 8.6
+  out += person(x, 24, 'adult', 'fam-adult'); x += 6
+  return wrap(x, out)
+}
+
+// M: Typografický zámek – velké číslo + dvouřádkový popisek, bez ikony
+function figM(kids, more, { pin } = {}) {
+  const n = more ? '∞' : kids
+  if (pin) return `<span class="lock"><span class="lock-n">${n}</span></span>`
+  return `<span class="lock"><span class="lock-n">${n}</span><span class="lock-t"><span>${more ? 'dětí' : kids < 5 ? 'děti' : 'dětí'}</span><span>+ 2 dospělí</span></span></span>`
+}
+
+// O: Číslo + portrét – velké číslo dětí vedle malého rodinného portrétu
+function figO(kids, more, opts = {}) {
+  if (opts.pin) return figL(kids, more)
+  return `<span class="lock"><span class="lock-n">${more ? '∞' : kids}</span>${figL(kids, more)}</span>`
+}
+
+const TIERS = [
+  { key: 'three', kids: 3, label: '3 děti + 2 dospělí', pick: '3 děti' },
+  { key: 'base', kids: 4, label: '4 děti + 2 dospělí', pick: '4 děti' },
+  { key: 'silver', kids: 5, label: '5 dětí + 2 dospělí', pick: '5 dětí' },
+  { key: 'gold', kids: 3, more: true, label: 'neomezeně dětí + 2 dospělí', pick: '6 a víc' },
+]
+// text odznaku s typografickou hierarchií: číslo dětí výrazně, dospělí tlumeně
+const richLabel = (t) => t.more
+  ? `<span>neomezeně dětí</span> <span class="lbl-muted">+ 2 dospělí</span>`
+  : `<span><span class="num-big">${t.kids}</span>&nbsp;${t.kids < 5 ? 'děti' : 'dětí'}</span> <span class="lbl-muted">+ 2 dospělí</span>`
+
+const VARIANTS = [
+  { id: 'L', name: 'Rodinný portrét', fn: figL, rich: true,
+    pros: 'Vypadá jako rodina na fotce: dospělí vzadu, děti vepředu. Počet dětí jde spočítat, neomezeně se ztrácí do dálky.', cons: 'Při 5 dětech už je portrét hustý; v mapě malý.' },
+  { id: 'N', name: 'Řada: děti a za nimi dospělí', fn: figN, rich: true,
+    pros: 'Čte se zleva jako zápis „5 dětí + 2 dospělí“. Děti plné, dospělí tlumení – hierarchie jako v textu.', cons: 'Delší než portrét.' },
+  { id: 'M', name: 'Velké číslo, bez ikony', fn: figM, textOnly: true,
+    pros: 'Nejčistší a nejčitelnější: číslo dětí je hlavní, „+ 2 dospělí“ menším písmem. Žádná ikona, která by se musela učit.', cons: 'Méně hravé; v odznaku na kartě je to vlastně jen lepší typografie.' },
+  { id: 'O', name: 'Číslo + portrét', fn: figO, rich: false,
+    pros: 'Kombinace: číslo řekne kolik, portrét řekne „rodina s dospělými“. Silné v hlavičce a ve výběru.', cons: 'Na kartě je to už dost věcí vedle sebe.' },
+]
+
+const ic = (v, t, opts = {}) => v.fn(t.kids, t.more, opts)
+
+
+function render() {
+  document.getElementById('variants').innerHTML = VARIANTS.map((v) => `
+  <section class="variant" aria-labelledby="v-${v.id}">
+    <header><span class="letter">${v.id}</span><h2 id="v-${v.id}">${v.name}</h2></header>
+    <div class="notes"><p><b>Plusy:</b> ${v.pros}</p><p><b>Minusy:</b> ${v.cons}</p></div>
+    <div class="grid">
+      <div class="ctx"><h3>Odznak na kartě</h3><div class="stack">
+        ${TIERS.map((t) => `<div class="card"><span class="badge t-${t.key}">${v.textOnly ? ic(v, t) : `${ic(v, t)}${v.rich ? richLabel(t) : t.label}`}</span><b>Zoo Brno</b><small>Brno · 640 Kč pro 4 děti + 2 dospělé</small></div>`).join('')}
+      </div></div>
+      <div class="ctx"><h3>Hlavička detailu</h3><div class="stack">
+        ${TIERS.map((t) => `<div class="hero-line"><span class="name">Hvězdárna Turnov</span><small>Science centrum · Turnov</small><span><span class="badge lg t-${t.key}">${v.textOnly ? ic(v, t) : `${ic(v, t)}${v.rich ? richLabel(t) : t.label}`}</span></span></div>`).join('')}
+      </div></div>
+      <div class="ctx"><h3>Kolik vás pojede?</h3>
+        <div class="tiles">${TIERS.map((t, i) => `<span class="tile${i === 2 ? ' on' : ''}">${ic(v, t)}${v.textOnly ? '' : t.pick}</span>`).join('')}</div>
+        <h3 style="margin-top:18px">Špendlík v mapě</h3>
+        <div class="pins">${TIERS.map((t) => `<span class="pin p-${t.key}"><span>${v.fn(t.kids, t.more, { pin: true })}</span></span>`).join('')}</div>
+        <h3 style="margin-top:18px">Malá velikost (16 px)</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;font-size:12px">${TIERS.map((t) => `<span class="badge t-${t.key}" style="font-size:12px">${v.textOnly ? ic(v, t) : `${ic(v, t)}${v.rich ? richLabel(t) : t.label}`}</span>`).join('')}</div>
+      </div>
+    </div>
+  </section>`).join('')
+}
+render()
+
+// přepínače: téma (tokens.css umí [data-theme]) a šířka
+document.querySelectorAll('[data-theme-set]').forEach((b) => b.addEventListener('click', () => {
+  document.documentElement.dataset.theme = b.dataset.themeSet
+  document.querySelectorAll('[data-theme-set]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)))
+}))
+document.querySelectorAll('[data-width]').forEach((b) => b.addEventListener('click', () => {
+  document.body.classList.toggle('mobile', b.dataset.width === 'mobile')
+  document.querySelectorAll('[data-width]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)))
+}))
+</script>
+</body>
+</html>

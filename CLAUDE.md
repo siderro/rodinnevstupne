@@ -45,14 +45,23 @@ Rodinná vstupenka musí pokrýt **aspoň 3 děti** (od 24. 11. 2026; místa 2 +
 - Design: jednoduchý, veselý, ale ne dětský; přehledný, mobile-first.
 - Žádné osobní příběhy ani osobní e-maily v obsahu webu.
 
+## Ubytování (beta, od 13. 12. 2026)
+- Sekce `/ubytovani/`: kde se vyspí celá velká rodina. Zdroj `scripts/candidates/stays.json`, generuje `scripts/build-stays.mjs` → `src/data/stays.json` (součást `npm run data`). Plán `docs/plan-ubytovani-beta.md`.
+- Kritérium: jedna jednotka pro aspoň 6 osob (4 děti + 2 dospělí), nebo ověřená rodinná postel ≥ 240 cm.
+- Každý záznam `source_url` + `verified_at`; cena jen orientačně s datem (`price.as_of`), nebo vůbec. Vědomá výjimka z pravidla „ověřená cena pro celou rodinu“.
+- Žádný affiliate, žádné odkazy na Booking (build je odmítne), žádné převzaté fotky. Kapacitu píšeme „až 6 dětí + 2 dospělí“.
+- Beta: `STAYS_INDEX = false` v `src/lib/stays.js` (noindex, mimo sitemapu); přepnout až podle kap. 8 `docs/research/ubytovani.md`.
+
 ## Sociální sítě (instrukce majitele, závazné)
-- Témata: co vylepšujeme na webu, radost z dětí a čas spolu, podpora rodin (i když to ekonomicky někdy nejde, jdeme naproti),
-  občas demografie. Tipy na jednotlivá místa jen výjimečně (nemáme k nim fotky).
+- Od 12. 12. 2026 (majitel): FB stránka je hub pro rodiny s dětmi, jádro jsou tipy na výlety s cenou pro celou rodinu
+  (rubriky Spočítáno 2× týdně a Přehled kraje 1× týdně, max 3 posty týdně), koncept `marketing/hub-fb.md`.
+  Vedle toho občas: co vylepšujeme na webu, radost z dětí a čas spolu, podpora rodin, demografie.
 - Tón: nikdy si nestěžujeme; vždy optimisticky, s nadějí a výzvou k akci. Ne akademicky, ne výčitka, ne poučky.
   Lehkost a humor („s velkou rodinou to někdy může být trochu náročné :)“), vždy laskavě.
 - Čísla jen občas jako zajímavost („Věděli jste, že…?“), max. jedno na post; zdroj `docs/research/vicedetne-rodiny-statistika.md`.
 - Ústřední výzva: „Zkuste všichni vyrazit někam na rodinné vstupné.“
 - Každý post s odkazem na web (FB: URL s `utm_source=facebook&utm_campaign=<téma>`, IG: adresa + „odkaz je i v biu“). Výjimka: textové posty se zajímavostmi a skrytými triky k místům smí být bez odkazu.
+- Limit Meta (zjištěno 12. 12. 2026): stránka bez Meta One smí jen 2 posty s odkazem za kalendářní měsíc. Ostatní posty bez URL s větou „… najdete přes tlačítko Další informace nahoře na stránce.“ (tlačítko vede na web s `utm_campaign=tlacitko`). Odkaz dávat přednostně do postů Spočítáno.
 - Neshazovat menší rodiny ani bezdětné, nepolitické, bez osobních příběhů. Novinky na webu zapisovat do `marketing/log-inovaci.md`.
 
 ## Bezpečnost

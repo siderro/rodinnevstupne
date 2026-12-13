@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "data": "node scripts/build-data.mjs",
+    "data": "node scripts/build-data.mjs && node scripts/build-stays.mjs",
+    "stays": "node scripts/build-stays.mjs",
+    "nearby": "node scripts/nearby/fetch.mjs && node scripts/nearby/build.mjs",
+    "nearby:build": "node scripts/nearby/build.mjs",
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr",
     "postbuild": "node scripts/postbuild.mjs",
     "preview": "vite preview",

@@ -13,3 +13,7 @@ dist-ssr
 docs/
 marketing/
 scripts/discovery/out/
+
+# Cache tipů „Co je poblíž“ (OSM výřezy, velké)
+scripts/nearby/cache/
+scripts/nearby/describe-input.json

@@ -92,10 +92,10 @@ p { margin: 0 0 .75em; }
 .family-tile:hover { background: rgba(0, 0, 0, .26); }
 .family-tile:focus-visible { outline: 3px solid var(--on-primary); outline-offset: 2px; }
 .family-tile.is-on { background: var(--surface); color: var(--text); border-color: var(--accent); box-shadow: var(--shadow); }
-.family-fig { line-height: 0; margin-bottom: 4px; }
-.family-fig svg { height: 36px; width: auto; }
-.fig-accent { fill: var(--accent); }
-.family-kids { font-family: var(--font-display); font-size: var(--fs-h3); font-weight: 700; line-height: 1.1; }
+.family-lock { display: inline-flex; align-items: center; gap: .3em; line-height: 1; }
+.family-n { font-family: var(--font-display); font-size: 2.6rem; font-weight: 800; letter-spacing: -.02em; line-height: .85; }
+.family-kids { display: grid; text-align: left; font-weight: 700; line-height: 1.1; }
+.family-kids > span:last-child { font-weight: 600; opacity: .75; font-size: var(--fs-sm); }
 .family-count { font-size: var(--fs-sm); font-weight: 500; font-variant-numeric: tabular-nums; }
 .family-tile.is-on .family-count { color: var(--muted); }
 @media (prefers-reduced-motion: no-preference) { .family-tile:active { transform: scale(.97); } }
@@ -195,23 +195,52 @@ p { margin: 0 0 .75em; }
 .card-verified.is-stale { color: var(--warn-fg); font-weight: 600; }
 @media (prefers-reduced-motion: no-preference) { .card:hover { transform: translateY(-2px); } }
 
-.tier-icon { display: inline-flex; line-height: 0; }
-.tier-icon svg { width: auto; height: 1.3em; }
+/* Odznak jako zámek: velké číslo + dvouřádkový popisek (TierBadge) */
+.tier-lock { gap: .35em; padding: .3em .8em .3em .65em; line-height: 1; }
+.tier-n { font-family: var(--font-display); font-weight: 800; font-size: 1.6em; letter-spacing: -.02em; line-height: .85; font-variant-numeric: tabular-nums; }
+.tier-t { display: grid; gap: 1px; font-size: .82em; line-height: 1.05; }
+.tier-t > span:last-child { font-weight: 600; opacity: .75; }
 
 .empty-state { text-align: center; padding: 48px 16px; }
 .empty-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
 
 /* ── Detail ──────────────────────────────────────────────────────────── */
 .crumbs { margin: 16px 0 12px; font-size: var(--fs-sm); }
-.detail-head { margin-bottom: 20px; }
-.detail-head h1 { margin: 12px 0 6px; font-size: clamp(1.75rem, 1.3rem + 2vw, 2.75rem); }
-.detail-head .tier { font-size: var(--fs-base); padding: .35em .9em; }
-.answer { margin-top: 14px; padding: 14px 16px; border-radius: var(--radius); background: var(--primary-soft); }
-.answer-line { margin: 0; font-size: var(--fs-lg); font-weight: 600; }
-.answer-price { font-size: var(--fs-price); color: var(--primary-hover); white-space: nowrap; }
-.answer-closed { margin: 6px 0 0; color: var(--warn-fg); font-weight: 650; }
-.cond-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
-.cond-chips li { padding: 3px 10px; border-radius: var(--radius-pill); background: var(--surface); border: 1px solid var(--line); font-size: var(--fs-sm); }
+.detail-hero { display: grid; gap: 16px; margin-bottom: 20px; padding: 20px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+@media (min-width: 760px) {
+  .detail-hero { grid-template-columns: minmax(0, 1.5fr) minmax(260px, 1fr); column-gap: 28px; padding: 24px 28px; }
+  .detail-hero > :not(.hero-id):not(.hero-quote) { grid-column: 1 / -1; }
+}
+.hero-id h1 { margin: 0 0 4px; font-size: clamp(1.75rem, 1.3rem + 2vw, 2.75rem); }
+.hero-id .meta { margin: 0; }
+.hero-ticket { margin: 12px 0 0; }
+.hero-ticket .tier { font-size: var(--fs-base); }
+.hero-quote { display: grid; gap: 10px; align-content: start; padding: 14px 16px; border-radius: var(--radius-sm); background: var(--primary-soft); }
+.kids-stepper { display: grid; gap: 4px; }
+.kids-stepper-label { font-size: var(--fs-sm); font-weight: 600; color: var(--muted); }
+.kids-stepper-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.kids-stepper-ctrl { display: inline-flex; align-items: center; gap: 6px; }
+.kids-stepper-ctrl button { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--border-strong);
+  background: var(--surface); color: var(--text); font-size: 1.2rem; font-weight: 700; line-height: 1; cursor: pointer; }
+.kids-stepper-ctrl button:hover:not(:disabled) { border-color: var(--primary); color: var(--primary); }
+.kids-stepper-ctrl button:disabled { opacity: .4; cursor: not-allowed; }
+.kids-stepper-ctrl output { min-width: 4.5em; text-align: center; font-size: var(--fs-lg); font-weight: 700; font-variant-numeric: tabular-nums; }
+.kids-stepper-adults { font-weight: 600; color: var(--muted); }
+.hero-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 0; }
+.hero-price-label { font-weight: 600; }
+.hero-price strong { font-size: var(--fs-price); color: var(--primary-hover); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hero-price .meta { flex-basis: 100%; }
+.hero-price--none { font-weight: 600; }
+.hero-closed { margin: 0; color: var(--warn-fg); font-weight: 650; }
+.detail-hero .caveats { margin: 0; }
+.hero-trust { margin: 0; font-size: var(--fs-sm); color: var(--muted); }
+.hero-trust.is-stale { padding: 8px 12px; border-radius: var(--radius-sm); background: var(--warn-bg); color: var(--warn-fg); }
+.hero-trust.is-stale a { color: var(--warn-fg); }
+.detail-hero .detail-actions { margin: 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.cond-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; padding: 0; list-style: none; }
+.cond-chips li { padding: 3px 10px; border-radius: var(--radius-pill); background: var(--surface-2); border: 1px solid var(--line); font-size: var(--fs-sm); }
+.calc--embedded { padding: 12px 0 0; border: 0; box-shadow: none; background: none; }
 .detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
 @media (max-width: 640px) { .detail-actions > .btn { flex: 1 1 0; } }
 .rule-details { margin-top: 4px; }
@@ -391,3 +420,36 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-r
 .nearby-more { margin-top: 20px; }
 .nearby-more > summary { cursor: pointer; font-weight: 600; color: var(--primary); }
 .nearby-more .nearby { margin-top: 12px; }
+
+/* ── Kam ještě zajít (tipy v okolí, detail místa) ────────────────────── */
+.okoli-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.okoli-tip { padding: 12px 0; }
+.okoli-tip + .okoli-tip { border-top: 1px solid var(--line); }
+.okoli-tip p { margin: 0; }
+.okoli-name { font-weight: 650; font-size: var(--fs-lg); }
+.okoli-dist { margin-top: 2px !important; }
+.okoli-desc { margin-top: 6px !important; }
+.okoli-foot { margin: 12px 0 0; font-size: var(--fs-xs); }
+.okoli-mapy { display: inline-block; vertical-align: middle; margin-right: 8px; }
+.okoli-mapy img { display: block; height: 16px; width: auto; }
+
+/* Ubytování (beta) */
+.beta-badge { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 1px 8px; border-radius: var(--radius-pill);
+  border: 1px solid var(--primary); color: var(--primary); background: var(--surface); font-size: var(--fs-xs);
+  font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.6; }
+h1 .beta-badge { font-size: var(--fs-sm); }
+.stay-intro { max-width: 46rem; }
+.stay-section { margin-top: 32px; }
+.stay-section > .meta { margin-top: -4px; max-width: 46rem; }
+.stay-sleeps { font-size: var(--fs-sm); }
+.stay-sleeps strong { font-size: var(--fs-lg); margin-right: 4px; }
+.stay-kids { margin: 0; font-weight: 600; }
+.stay-card .cond-chips { margin-top: 4px; }
+.stay-cta { margin-top: 32px; }
+.stay-venues { margin-top: 8px; }
+.stay-venue { display: flex; flex-direction: column; }
+.stay-venue-km { margin: 0 0 4px; }
+.stay-venue .card { flex: 1; }
+.stay-nearby ul { margin: 0 0 8px; padding-left: 1.1em; }
+.stay-nearby li + li { margin-top: 6px; }
+.stay-nearby .meta { margin: 0; }

@@ -77,7 +77,7 @@ export const CATEGORY_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.value,
 // ── Úrovně míst (klíče jsou interní; v UI jen ikona + počet dětí, názvy úrovní nepoužíváme) ──
 // name = interní/kampaňový název (brand/brand.md), na webu se neukazuje.
 export const TIERS = {
-  gold: { key: 'gold', name: 'Všichni dovnitř', label: 'neomezeně dětí + 2 dospělí', short: 'vše', rank: 3 },
+  gold: { key: 'gold', name: 'Všichni dovnitř', label: 'neomezeně dětí + 2 dospělí', short: '∞', rank: 3 },
   silver: { key: 'silver', name: 'Plná posádka', label: '5 dětí + 2 dospělí', short: '5', rank: 2 },
   base: { key: 'base', name: 'Čtyřlístek', label: '4 děti + 2 dospělí', short: '4', rank: 1 },
   three: { key: 'three', name: '3 děti + 2 dospělí', label: '3 děti + 2 dospělí', short: '3', rank: 0 },
@@ -100,6 +100,22 @@ export function tierLabel(v) {
   }
   const max = Number(v.max_children)
   return v.min_children > 1 && v.min_children < max ? `${v.min_children}–${pluralKids(max)} + ${a}` : `${pluralKids(max)} + ${a}`
+}
+
+// Odznak jako typografický zámek: velké číslo dětí + dvouřádkový popisek („4“ / „děti“ / „+ 2 dospělí“).
+// Čte se stejně jako tierLabel, jen rozdělené na části. Neomezeně = „∞“.
+export function tierParts(v) {
+  const t = tierOf(v)
+  if (!t) return null
+  const a = `+ ${pluralAdults(v.adults_in_family_ticket || 2)}`
+  const age = v.kids_age_limit ? ` do ${v.kids_age_limit} let` : ''
+  if (t.key === 'gold') {
+    if (kidsFree(v)) return { n: '∞', kids: `dětí${age}`, rest: 'zdarma' }
+    return { n: '∞', kids: v.min_children > 1 ? `dětí (od ${v.min_children})` : `dětí${age}`, rest: a }
+  }
+  const max = Number(v.max_children)
+  const word = max >= 5 ? 'dětí' : 'děti'
+  return { n: v.min_children > 1 && v.min_children < max ? `${v.min_children}–${max}` : String(max), kids: word, rest: a }
 }
 
 // Výběr „Kolik vás pojede?“ (?deti=N): počet dětí v rodině, ne typ vstupenky.
@@ -316,7 +332,8 @@ export const QUOTE_KIDS = 4
 export function familyQuote(v, month = null, kids = QUOTE_KIDS) {
   const r = calculate(v, 2, kids, month)
   const price = r.best === 'family' ? r.family : r.best === 'individual' ? r.individual : null
-  return { price, kids, offseason: r.offseason && r.best === 'family', extraKids: r.extraKids, closed: r.closed }
+  return { price, kids, offseason: r.offseason && r.best === 'family', extraKids: r.extraKids, closed: r.closed,
+    best: r.best, familyApplies: r.familyApplies }
 }
 
 // První otevřený měsíc po zavřeném období (6. pád: „v dubnu“)

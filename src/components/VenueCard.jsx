@@ -13,7 +13,7 @@ export default function VenueCard({ venue, kids = null }) {
   return (
     <article className="card">
       <div className="card-top">
-        <TierBadge venue={venue} icon={false} />
+        <TierBadge venue={venue} />
         <span className="card-cat">{CATEGORY_LABEL[venue.category] || 'Místo'}</span>
       </div>
       <h3 className="card-name">

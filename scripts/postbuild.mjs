@@ -2,7 +2,8 @@
 //
 // 1. dist/404.html = prázdná šablona (SPA fallback pro neznámé adresy, noindex).
 // 2. Statické HTML s obsahem a vlastními meta značkami pro:
-//    dist/index.html, dist/o-projektu/, dist/tip/, dist/novinky/, dist/kraj/<slug>/, dist/misto/<slug>/
+//    dist/index.html, dist/o-projektu/, dist/tip/, dist/novinky/, dist/kraj/<slug>/, dist/misto/<slug>/,
+//    dist/ubytovani/ a dist/ubytovani/<slug>/
 //    (title, description, canonical, robots, OG, schema.org JSON-LD).
 // 3. dist/sitemap.xml, dist/robots.txt a dist/rss.xml (novinky ze src/data/novinky.json).
 //
@@ -19,7 +20,7 @@ const ssrDir = path.join(root, 'dist-ssr')
 const ssr = await import(pathToFileURL(path.join(ssrDir, 'entry-server.js')).href)
 const {
   render, getVenues, getVenuesByKraj, getVenueBySlug, getNovinky, KRAJE, SITE_URL, SITE_NAME,
-  homeMeta, aboutMeta, tipMeta, novinkyMeta, venueMeta, krajMeta, venueJsonLd, krajJsonLd, homeJsonLd, byTierThenName,
+  homeMeta, aboutMeta, tipMeta, novinkyMeta, venueMeta, staysMeta, stayMeta, getStays, STAYS_INDEX, krajMeta, venueJsonLd, krajJsonLd, homeJsonLd, byTierThenName,
 } = ssr
 
 const template = await readFile(path.join(dist, 'index.html'), 'utf8')
@@ -54,8 +55,10 @@ function withBody(html, routePath, appHtml) {
     `<div id="root" data-prerendered="${esc(routePath)}">${appHtml}</div>`)
 }
 
-async function writePage(routePath, meta, jsonLd) {
-  const html = withBody(buildHead(template, meta, jsonLd), routePath, render(routePath))
+// nearby = tipy „Co je poblíž“ (dist/nearby/<slug>.json z public/); vloží se i do HTML kvůli hydrataci
+async function writePage(routePath, meta, jsonLd, nearby = null) {
+  let html = withBody(buildHead(template, meta, jsonLd), routePath, render(routePath, { nearby }))
+  if (nearby) html = html.replace('</body>', `<script type="application/json" id="nearby-data">${jsonForScript(nearby)}</script>\n</body>`)
   const dir = path.join(dist, ...routePath.split('/').filter(Boolean))
   await mkdir(dir, { recursive: true })
   await writeFile(path.join(dir, 'index.html'), html)
@@ -99,8 +102,23 @@ for (const kraj of KRAJE) {
 for (const v of venues) {
   if (!v.slug) continue
   const meta = venueMeta(v)
-  pages.push(await writePage(meta.path, meta, venueJsonLd(v)))
+  const nearby = await readFile(path.join(dist, 'nearby', `${v.slug}.json`), 'utf8').then(JSON.parse).catch(() => null)
+  pages.push(await writePage(meta.path, meta, venueJsonLd(v), nearby))
   if (!meta.noindex) sitemap.push({ loc: meta.path, lastmod: v.verified_at || today, priority: '0.7' })
+}
+
+// Ubytování (beta): dokud STAYS_INDEX = false, noindex a mimo sitemapu.
+// Ubytování v areálu místa z katalogu dostane tipy z map toho místa (dist/nearby/<catalog_venue>.json).
+const stays = getStays()
+pages.push(await writePage('/ubytovani/', staysMeta()))
+if (STAYS_INDEX) sitemap.push({ loc: '/ubytovani/', lastmod: today, priority: '0.5' })
+for (const s of stays) {
+  const meta = stayMeta(s)
+  const nearby = s.catalog_venue
+    ? await readFile(path.join(dist, 'nearby', `${s.catalog_venue}.json`), 'utf8').then(JSON.parse).catch(() => null)
+    : null
+  pages.push(await writePage(meta.path, meta, [], nearby))
+  if (!meta.noindex) sitemap.push({ loc: meta.path, lastmod: s.verified_at || today, priority: '0.5' })
 }
 
 // 3) sitemap.xml + robots.txt
@@ -155,7 +173,7 @@ await writeFile(path.join(dist, 'rss.xml'), rss)
 
 await rm(ssrDir, { recursive: true, force: true })
 
-console.log(`Prerender: ${pages.length} stránek (${venues.length} × místo${demo ? ' – UKÁZKOVÁ data, noindex' : ''}, ${KRAJE.length} krajů)`)
+console.log(`Prerender: ${pages.length} stránek (${venues.length} × místo${demo ? ' – UKÁZKOVÁ data, noindex' : ''}, ${KRAJE.length} krajů, ${stays.length} × ubytování${STAYS_INDEX ? '' : ' – beta, noindex'})`)
 console.log(`sitemap.xml: ${sitemap.length} adres, kanonická doména ${SITE_URL}`)
 console.log(`rss.xml: ${releases.length} vydání`)
 console.log('dist/404.html: prázdná šablona pro SPA fallback (noindex)')

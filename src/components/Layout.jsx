@@ -2,6 +2,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import { BUY_ME_A_COFFEE_URL } from '../lib/constants'
 import { track } from '../lib/track'
+import BetaBadge from './BetaBadge'
 
 export default function Layout() {
   const { pathname } = useLocation()
@@ -64,6 +65,7 @@ export default function Layout() {
           <nav className="footer-col footer-links" aria-label="Patička">
             <Link to="/o-projektu/">O projektu a jak ověřujeme</Link>
             <Link to="/novinky/">Novinky v katalogu</Link>
+            <Link to="/ubytovani/">Ubytování pro velké rodiny <BetaBadge /></Link>
             <Link to="/tip/">Nahlásit místo</Link>
             <Link to="/tip/?oprava=">Nahlásit opravu</Link>
             <a href={`${import.meta.env.BASE_URL}rss.xml`}>Novinky přes RSS</a>

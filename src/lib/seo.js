@@ -4,6 +4,7 @@ import {
   SITE_URL, CATEGORY_LABEL, TIERS, tierOf, tierLabel, krajFull, krajLocative, krajSlug,
   familyTicketSummary, formatPrice, formatDate, monthRange,
 } from './constants'
+import { STAYS_INDEX, STAY_TYPE_LABEL, staySleeps } from './stays'
 
 export const SITE_NAME = 'Rodinné vstupné'
 export const DEFAULT_TITLE = 'Rodinné vstupné – kam na výlet, když je dětí spousta'
@@ -76,6 +77,29 @@ export function krajMeta(kraj, venues) {
     path: krajPath(kraj),
     // Prázdné krajské stránky neindexujeme (tenký obsah); zaindexují se samy, až budou mít místa.
     noindex: n === 0,
+  }
+}
+
+// Ubytování (beta): dokud STAYS_INDEX = false, stránky mají noindex a do sitemapy nejdou
+export const staysPath = () => '/ubytovani/'
+export const stayPath = (s) => `/ubytovani/${s.slug}/`
+
+export function staysMeta() {
+  return {
+    title: `Ubytování pro velké rodiny (beta) – ${SITE_NAME}`,
+    description: 'Kde se vyspí celá velká rodina: apartmány a chalupy pro 6 a víc lidí, rodinné postele a ubytování přímo v areálu výletů. Ověřeno u zdroje.',
+    path: staysPath(),
+    noindex: !STAYS_INDEX,
+  }
+}
+
+export function stayMeta(s) {
+  const sleeps = staySleeps(s)
+  return {
+    title: `${s.name} – ubytování pro velké rodiny | ${SITE_NAME}`,
+    description: clip(`${STAY_TYPE_LABEL[s.type] || 'Ubytování'} (${s.city}, ${krajFull(s.kraj)})${sleeps ? `: ${sleeps}` : ''}. ${s.sleeping} Ověřeno ${formatDate(s.verified_at)}.`),
+    path: stayPath(s),
+    noindex: !STAYS_INDEX,
   }
 }
 

@@ -20,7 +20,8 @@ function Stepper({ label, value, min, max, onChange, unit }) {
   )
 }
 
-export default function Calculator({ venue, initialKids = 4 }) {
+// embedded = uvnitř Ceníku v detailu: bez vlastního nadpisu a rámečku karty
+export default function Calculator({ venue, initialKids = 4, embedded = false }) {
   const [adults, setAdults] = useState(Math.min(2, venue.adults_in_family_ticket || 2))
   const [kids, setKids] = useState(initialKids)
   // Událost „kalkulacka“ jednou na stránku místa (VenueDetail dává komponentě key podle slugu)
@@ -43,8 +44,8 @@ export default function Calculator({ venue, initialKids = 4 }) {
   const onlyIndividual = r.familyApplies && !fam
 
   return (
-    <section className="calc" aria-labelledby="calc-h">
-      <h2 id="calc-h">Kolik zaplatíme my?</h2>
+    <section className={`calc${embedded ? ' calc--embedded' : ''}`} aria-labelledby={embedded ? undefined : 'calc-h'} aria-label={embedded ? 'Kalkulačka vstupného' : undefined}>
+      {!embedded && <h2 id="calc-h">Kolik zaplatíme my?</h2>}
       <div className="calc-inputs">
         <Stepper label="Dospělí" value={adults} min={1} max={6} onChange={(n) => { touched(); setAdults(n) }} unit={pluralAdults} />
         <Stepper label="Děti" value={kids} min={0} max={15} onChange={(n) => { touched(); kidsSettled(n); setKids(n) }} unit={pluralKids} />
