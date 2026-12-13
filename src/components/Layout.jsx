@@ -40,6 +40,7 @@ export default function Layout() {
             <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="Rodinné vstupné" width="233" height="40" />
           </Link>
           <nav className="header-nav" aria-label="Hlavní">
+            <NavLink to="/ubytovani/" className="nav-stays">Ubytování <BetaBadge /></NavLink>
             <NavLink to="/novinky/" className="nav-novinky">Novinky</NavLink>
             <NavLink to="/tip/">Poslat tip</NavLink>
             <NavLink to="/o-projektu/" className="nav-about">O projektu</NavLink>

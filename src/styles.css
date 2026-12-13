@@ -59,7 +59,8 @@ p { margin: 0 0 .75em; }
 @media (min-width: 760px) { .footer-inner { grid-template-columns: 1.4fr 1fr 1fr; } }
 @media (max-width: 640px) { .header-nav { gap: 12px; } .header-nav .nav-about { display: none; } }
 @media (max-width: 520px) { .header-nav .nav-novinky { display: none; } }
-@media (max-width: 420px) { .header-nav a:not(.btn) { display: none; } .brand img { height: 30px; } }
+@media (max-width: 420px) { .header-nav a:not(.btn):not(.nav-stays) { display: none; } .brand img { height: 30px; } }
+.header-nav .beta-badge { margin-left: 4px; padding: 0 5px; font-size: 10px; }
 
 /* ── Hero ────────────────────────────────────────────────────────────── */
 .hero { padding: 28px 0 12px; }
